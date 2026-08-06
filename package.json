@@ -1,6 +1,6 @@
 {
   "name": "ultra-live-electron",
-  "version": "6.5.0",
+  "version": "6.5.1-alpha.1",
   "description": "Tencent Cloud Living and Streaming Tool for desktop and laptop",
   "main": "main.js",
   "author": "Tencent Cloud",

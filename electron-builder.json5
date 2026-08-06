@@ -72,5 +72,8 @@
     "deleteAppDataOnUninstall": true,
     "createDesktopShortcut": true,
     "runAfterFinish": true,
+    "installerIcon": "public/icon2.ico",
+    "uninstallerIcon": "public/icon2.ico",
+    "installerHeaderIcon": "public/icon2.ico"
   }
 }

@@ -9,9 +9,44 @@ const {
 } = require('electron');
 const { exec, spawn } = require('child_process');
 const path = require('path');
+const fs = require('fs');
 const EventEmitter = require('events');
 
 const logPrefix = '[TUILiveKit.main]';
+
+// ============== Windows icon handling ==============
+// `win.icon` is intentionally not configured in electron-builder.json5, so the
+// packaged exe keeps Electron's default icon resource (see the comment there for
+// why). As a consequence the window / taskbar / Alt-Tab icon must be supplied
+// explicitly here, otherwise Windows falls back to the exe's icon and shows the
+// Electron logo. Shortcut icons are handled separately by build/installer.nsh.
+//
+// Must stay in sync with `appId` in electron-builder.json5: the NSIS shortcuts
+// get this AppUserModelID assigned (WinShell::SetLnkAUMI "${APP_ID}"), and the
+// running process must report the same ID or Windows treats the live window as a
+// different application and shows a second, unpinnable taskbar button.
+const APP_USER_MODEL_ID = 'com.tencentcloud.trtc.ultra-live-electron';
+
+/**
+ * Absolute path of the application icon, or undefined when it is missing.
+ * `public/` is copied into `dist/` by vue-cli-service build, and `dist/**` is
+ * shipped by electron-builder, so the same file is available in both modes.
+ */
+function getAppIconPath() {
+  const candidate = app.isPackaged
+    ? path.join(__dirname, 'dist', 'icon2.ico')
+    : path.join(__dirname, 'public', 'icon2.ico');
+  if (fs.existsSync(candidate)) {
+    return candidate;
+  }
+  console.warn(`${logPrefix} app icon not found at ${candidate}`);
+  return undefined;
+}
+
+if (process.platform === 'win32') {
+  app.setAppUserModelId(APP_USER_MODEL_ID);
+}
+// ============== End of Windows icon handling ==============
 
 let language = 'zh-CN';
 let lastChildWindowCommand = '';
@@ -416,6 +451,8 @@ function windowOpenHandler(details) {
 async function createWindow(width = 1366, height = 668) {
   await checkAndApplyDeviceAccessPrivilege();
 
+  const appIcon = getAppIconPath();
+
   windowMap.main = new BrowserWindow({
     width: 1200 || width,
     height: 750 || height,
@@ -423,6 +460,7 @@ async function createWindow(width = 1366, height = 668) {
     minHeight: 650,
     frame: false,
     acceptFirstMouse: true,
+    icon: appIcon,
     webPreferences: {
       preload: path.join(__dirname, 'TUILiveKit.preload.js'),
       nodeIntegration: true,
@@ -439,6 +477,7 @@ async function createWindow(width = 1366, height = 668) {
     resizable: false,
     acceptFirstMouse: true,
     parent: windowMap.main,
+    icon: appIcon,
     webPreferences: {
       preload: path.join(__dirname, 'TUILiveKit.preload.js'),
       nodeIntegration: true,
@@ -455,6 +494,7 @@ async function createWindow(width = 1366, height = 668) {
     skipTaskbar: true,
     resizable: false,
     parent: windowMap.main,
+    icon: appIcon,
     webPreferences: {
       nodeIntegration: true,
       nodeIntegrationInWorker: true,
@@ -473,6 +513,7 @@ async function createWindow(width = 1366, height = 668) {
     resizable: false,
     parent: windowMap.main,
     modal: true,
+    icon: appIcon,
     webPreferences: {
       preload: path.join(__dirname, 'TUILiveKit.preload.js'),
       nodeIntegration: true,
