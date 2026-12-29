@@ -1,0 +1,975 @@
+{
+ "object_tree_root": {
+  "children": [
+   {
+    "children": [
+     {
+      "children": [
+       {
+        "children": [
+         {
+          "children": [
+           {
+            "children": [
+             {
+              "children": [
+               {
+                "children": [],
+                "components": [
+                 {
+                  "componentID": 0,
+                  "enabled": true,
+                  "entityId": 0,
+                  "needReload": true,
+                  "objectEnabled": true,
+                  "paused": false,
+                  "position": {
+                   "x": -0.004341415595263243,
+                   "y": 0.030789155513048172,
+                   "z": 0.007018114905804396
+                  },
+                  "rotation": {
+                   "w": 1,
+                   "x": 0,
+                   "y": 0,
+                   "z": 0
+                  },
+                  "scale": {
+                   "x": 1,
+                   "y": 1,
+                   "z": 1
+                  },
+                  "skipUpdate": false,
+                  "type": "BasicTransform",
+                  "visible": true,
+                  "eEuler": {
+                   "x": 0,
+                   "y": 0,
+                   "z": 0
+                  }
+                 },
+                 {
+                  "componentID": 0,
+                  "enabled": true,
+                  "entityId": 0,
+                  "needReload": true,
+                  "paused": false,
+                  "type": "Bone3DComponent"
+                 },
+                 {
+                  "guid": "9355e7f1-49ec-46e0-b3ce-49bfbf966b96",
+                  "type": "PrefabEntityShadow",
+                  "enabled": true
+                 }
+                ],
+                "enabled": true,
+                "forbid": false,
+                "id": 0,
+                "name": "关节"
+               }
+              ],
+              "components": [
+               {
+                "componentID": 0,
+                "enabled": true,
+                "entityId": 0,
+                "needReload": true,
+                "objectEnabled": true,
+                "paused": false,
+                "position": {
+                 "x": 0,
+                 "y": 0.015637783333659172,
+                 "z": 0
+                },
+                "rotation": {
+                 "w": 1,
+                 "x": 0,
+                 "y": 0,
+                 "z": 0
+                },
+                "scale": {
+                 "x": 1,
+                 "y": 1,
+                 "z": 1
+                },
+                "skipUpdate": false,
+                "type": "BasicTransform",
+                "visible": true,
+                "eEuler": {
+                 "x": 0,
+                 "y": 0,
+                 "z": 0
+                }
+               },
+               {
+                "componentID": 0,
+                "enabled": true,
+                "entityId": 0,
+                "needReload": true,
+                "paused": false,
+                "type": "Bone3DComponent"
+               },
+               {
+                "guid": "f15aa33f-e311-4c05-858d-eaa49c190886",
+                "type": "PrefabEntityShadow",
+                "enabled": true
+               }
+              ],
+              "enabled": true,
+              "forbid": false,
+              "id": 0,
+              "name": "关节_3"
+             }
+            ],
+            "components": [
+             {
+              "componentID": 0,
+              "enabled": true,
+              "entityId": 0,
+              "needReload": true,
+              "objectEnabled": true,
+              "paused": false,
+              "position": {
+               "x": 0.09328910708427429,
+               "y": 0.007794530130922794,
+               "z": 0.05957544222474098
+              },
+              "rotation": {
+               "w": 1,
+               "x": 0,
+               "y": 0,
+               "z": 0
+              },
+              "scale": {
+               "x": 1,
+               "y": 1,
+               "z": 1
+              },
+              "skipUpdate": false,
+              "type": "BasicTransform",
+              "visible": true,
+              "eEuler": {
+               "x": 0,
+               "y": 0,
+               "z": 0
+              }
+             },
+             {
+              "componentID": 0,
+              "enabled": true,
+              "entityId": 0,
+              "needReload": true,
+              "paused": false,
+              "type": "Bone3DComponent"
+             },
+             {
+              "guid": "ca644937-cec3-428b-b4cc-c07d89477350",
+              "type": "PrefabEntityShadow",
+              "enabled": true
+             }
+            ],
+            "enabled": true,
+            "forbid": false,
+            "id": 0,
+            "name": "关节_2"
+           },
+           {
+            "children": [
+             {
+              "children": [
+               {
+                "children": [],
+                "components": [
+                 {
+                  "componentID": 0,
+                  "enabled": true,
+                  "entityId": 0,
+                  "needReload": true,
+                  "objectEnabled": true,
+                  "paused": false,
+                  "position": {
+                   "x": -0.0224081389605999,
+                   "y": 0.04115576669573784,
+                   "z": -0.012028150260448456
+                  },
+                  "rotation": {
+                   "w": 1,
+                   "x": 0,
+                   "y": 0,
+                   "z": 0
+                  },
+                  "scale": {
+                   "x": 1,
+                   "y": 1,
+                   "z": 1
+                  },
+                  "skipUpdate": false,
+                  "type": "BasicTransform",
+                  "visible": true,
+                  "eEuler": {
+                   "x": 0,
+                   "y": 0,
+                   "z": 0
+                  }
+                 },
+                 {
+                  "componentID": 0,
+                  "enabled": true,
+                  "entityId": 0,
+                  "needReload": true,
+                  "paused": false,
+                  "type": "Bone3DComponent"
+                 },
+                 {
+                  "guid": "39cd8e8c-5159-46cc-8981-45c4bd85f8c3",
+                  "type": "PrefabEntityShadow",
+                  "enabled": true
+                 }
+                ],
+                "enabled": true,
+                "forbid": false,
+                "id": 0,
+                "name": "关节_3_3"
+               }
+              ],
+              "components": [
+               {
+                "componentID": 0,
+                "enabled": true,
+                "entityId": 0,
+                "needReload": true,
+                "objectEnabled": true,
+                "paused": false,
+                "position": {
+                 "x": 0.0015947874635457993,
+                 "y": 0.01522291824221611,
+                 "z": 0.0013645450817421079
+                },
+                "rotation": {
+                 "w": 1,
+                 "x": 0,
+                 "y": 0,
+                 "z": 0
+                },
+                "scale": {
+                 "x": 1,
+                 "y": 1,
+                 "z": 1
+                },
+                "skipUpdate": false,
+                "type": "BasicTransform",
+                "visible": true,
+                "eEuler": {
+                 "x": 0,
+                 "y": 0,
+                 "z": 0
+                }
+               },
+               {
+                "componentID": 0,
+                "enabled": true,
+                "entityId": 0,
+                "needReload": true,
+                "paused": false,
+                "type": "Bone3DComponent"
+               },
+               {
+                "guid": "bae06179-d651-453f-bda2-ddc7f38f828e",
+                "type": "PrefabEntityShadow",
+                "enabled": true
+               }
+              ],
+              "enabled": true,
+              "forbid": false,
+              "id": 0,
+              "name": "关节_3_2"
+             }
+            ],
+            "components": [
+             {
+              "componentID": 0,
+              "enabled": true,
+              "entityId": 0,
+              "needReload": true,
+              "objectEnabled": true,
+              "paused": false,
+              "position": {
+               "x": -0.07317222654819489,
+               "y": -0.06665235012769699,
+               "z": 0.07824186980724335
+              },
+              "rotation": {
+               "w": 1,
+               "x": 0,
+               "y": 0,
+               "z": 0
+              },
+              "scale": {
+               "x": 1,
+               "y": 1,
+               "z": 1
+              },
+              "skipUpdate": false,
+              "type": "BasicTransform",
+              "visible": true,
+              "eEuler": {
+               "x": 0,
+               "y": 0,
+               "z": 0
+              }
+             },
+             {
+              "componentID": 0,
+              "enabled": true,
+              "entityId": 0,
+              "needReload": true,
+              "paused": false,
+              "type": "Bone3DComponent"
+             },
+             {
+              "guid": "7dbddffb-3ff5-4fd8-9091-7001878a309a",
+              "type": "PrefabEntityShadow",
+              "enabled": true
+             }
+            ],
+            "enabled": true,
+            "forbid": false,
+            "id": 0,
+            "name": "关节_2_2"
+           },
+           {
+            "children": [
+             {
+              "children": [
+               {
+                "children": [],
+                "components": [
+                 {
+                  "componentID": 0,
+                  "enabled": true,
+                  "entityId": 0,
+                  "needReload": true,
+                  "objectEnabled": true,
+                  "paused": false,
+                  "position": {
+                   "x": 0.01632654294371605,
+                   "y": 0.04491562396287918,
+                   "z": 0.010668675415217876
+                  },
+                  "rotation": {
+                   "w": 1,
+                   "x": 0,
+                   "y": 0,
+                   "z": 0
+                  },
+                  "scale": {
+                   "x": 1,
+                   "y": 1,
+                   "z": 1
+                  },
+                  "skipUpdate": false,
+                  "type": "BasicTransform",
+                  "visible": true,
+                  "eEuler": {
+                   "x": 0,
+                   "y": 0,
+                   "z": 0
+                  }
+                 },
+                 {
+                  "componentID": 0,
+                  "enabled": true,
+                  "entityId": 0,
+                  "needReload": true,
+                  "paused": false,
+                  "type": "Bone3DComponent"
+                 },
+                 {
+                  "guid": "a3d48397-0b2e-4ae0-ae95-b656cff5f1da",
+                  "type": "PrefabEntityShadow",
+                  "enabled": true
+                 }
+                ],
+                "enabled": true,
+                "forbid": false,
+                "id": 0,
+                "name": "关节_4"
+               }
+              ],
+              "components": [
+               {
+                "componentID": 0,
+                "enabled": true,
+                "entityId": 0,
+                "needReload": true,
+                "objectEnabled": true,
+                "paused": false,
+                "position": {
+                 "x": 0,
+                 "y": 0.01927345246076584,
+                 "z": 0
+                },
+                "rotation": {
+                 "w": 1,
+                 "x": 0,
+                 "y": 0,
+                 "z": 0
+                },
+                "scale": {
+                 "x": 1,
+                 "y": 1,
+                 "z": 1
+                },
+                "skipUpdate": false,
+                "type": "BasicTransform",
+                "visible": true,
+                "eEuler": {
+                 "x": 0,
+                 "y": 0,
+                 "z": 0
+                }
+               },
+               {
+                "componentID": 0,
+                "enabled": true,
+                "entityId": 0,
+                "needReload": true,
+                "paused": false,
+                "type": "Bone3DComponent"
+               },
+               {
+                "guid": "7d8287e1-fd13-4bd3-9d9a-38d3404662b6",
+                "type": "PrefabEntityShadow",
+                "enabled": true
+               }
+              ],
+              "enabled": true,
+              "forbid": false,
+              "id": 0,
+              "name": "关节_3_4"
+             }
+            ],
+            "components": [
+             {
+              "componentID": 0,
+              "enabled": true,
+              "entityId": 0,
+              "needReload": true,
+              "objectEnabled": true,
+              "paused": false,
+              "position": {
+               "x": 0.07661978900432587,
+               "y": -0.08347105979919434,
+               "z": 0.07343093305826187
+              },
+              "rotation": {
+               "w": 1,
+               "x": 0,
+               "y": 0,
+               "z": 0
+              },
+              "scale": {
+               "x": 1,
+               "y": 1,
+               "z": 1
+              },
+              "skipUpdate": false,
+              "type": "BasicTransform",
+              "visible": true,
+              "eEuler": {
+               "x": 0,
+               "y": 0,
+               "z": 0
+              }
+             },
+             {
+              "componentID": 0,
+              "enabled": true,
+              "entityId": 0,
+              "needReload": true,
+              "paused": false,
+              "type": "Bone3DComponent"
+             },
+             {
+              "guid": "c6435723-bf9c-4f28-af3b-9d40bae1e14e",
+              "type": "PrefabEntityShadow",
+              "enabled": true
+             }
+            ],
+            "enabled": true,
+            "forbid": false,
+            "id": 0,
+            "name": "关节_1_2"
+           }
+          ],
+          "components": [
+           {
+            "componentID": 0,
+            "enabled": true,
+            "entityId": 0,
+            "needReload": true,
+            "objectEnabled": true,
+            "paused": false,
+            "position": {
+             "x": 0,
+             "y": 0,
+             "z": 0
+            },
+            "rotation": {
+             "w": 1,
+             "x": 0,
+             "y": 0,
+             "z": 0
+            },
+            "scale": {
+             "x": 1,
+             "y": 1,
+             "z": 1
+            },
+            "skipUpdate": false,
+            "type": "BasicTransform",
+            "visible": true,
+            "eEuler": {
+             "x": 0,
+             "y": 0,
+             "z": 0
+            }
+           },
+           {
+            "componentID": 0,
+            "enabled": true,
+            "entityId": 0,
+            "needReload": true,
+            "paused": false,
+            "type": "Bone3DComponent"
+           },
+           {
+            "guid": "51c40458-3400-4836-bb80-2e2234695306",
+            "type": "PrefabEntityShadow",
+            "enabled": true
+           }
+          ],
+          "enabled": true,
+          "forbid": false,
+          "id": 0,
+          "name": "关节_1"
+         },
+         {
+          "children": [],
+          "components": [
+           {
+            "componentID": 0,
+            "enabled": true,
+            "entityId": 0,
+            "needReload": true,
+            "objectEnabled": true,
+            "paused": false,
+            "position": {
+             "x": 0.09124723821878433,
+             "y": 0.037773746997117996,
+             "z": 0.061934199184179306
+            },
+            "rotation": {
+             "w": 0.9656962156295776,
+             "x": 0.1143995150923729,
+             "y": -0.2328646034002304,
+             "z": 0.01084723137319088
+            },
+            "scale": {
+             "x": 1,
+             "y": 1,
+             "z": 1
+            },
+            "skipUpdate": false,
+            "type": "BasicTransform",
+            "visible": true,
+            "eEuler": {
+             "x": 14.636533574830167,
+             "y": -26.56874019878308,
+             "z": 4.760666934076619
+            }
+           },
+           {
+            "componentID": 0,
+            "enabled": true,
+            "entityId": 0,
+            "layers": 1,
+            "needReload": true,
+            "paused": false,
+            "type": "LayerSetComponent"
+           },
+           {
+            "castShadow": true,
+            "componentID": 0,
+            "enabled": true,
+            "entityId": 0,
+            "frustumCulling": true,
+            "meshIndex": 0,
+            "meshName": "Default_2",
+            "needReload": true,
+            "paused": false,
+            "primitiveConfigs": [
+             {
+              "materialResourceKey": "e2311b5d-cf16-466b-b292-c82a6f0c55f5",
+              "meshResourceKey": "57a5d511-d883-43b4-a32b-518cfffdad2e"
+             }
+            ],
+            "priority": 4,
+            "receiveShadow": true,
+            "skinned": true,
+            "type": "MeshRenderer3DComponentV2"
+           },
+           {
+            "guid": "9c7ca2b5-3d62-489a-8c48-18d151a70c5b",
+            "type": "PrefabEntityShadow",
+            "enabled": true
+           }
+          ],
+          "enabled": true,
+          "forbid": false,
+          "id": 0,
+          "name": "Default_2"
+         },
+         {
+          "children": [],
+          "components": [
+           {
+            "componentID": 0,
+            "enabled": true,
+            "entityId": 0,
+            "needReload": true,
+            "objectEnabled": true,
+            "paused": false,
+            "position": {
+             "x": 0.08485876768827438,
+             "y": -0.042916279286146164,
+             "z": 0.0743289515376091
+            },
+            "rotation": {
+             "w": 0.9559990763664246,
+             "x": 0.1818981170654297,
+             "y": -0.10470951348543167,
+             "z": -0.20497490465641022
+            },
+            "scale": {
+             "x": 1,
+             "y": 1,
+             "z": 1
+            },
+            "skipUpdate": false,
+            "type": "BasicTransform",
+            "visible": true,
+            "eEuler": {
+             "x": 18.48567407139953,
+             "y": -15.94851970670403,
+             "z": -21.591266049690507
+            }
+           },
+           {
+            "componentID": 0,
+            "enabled": true,
+            "entityId": 0,
+            "layers": 1,
+            "needReload": true,
+            "paused": false,
+            "type": "LayerSetComponent"
+           },
+           {
+            "castShadow": true,
+            "componentID": 0,
+            "enabled": true,
+            "entityId": 0,
+            "frustumCulling": true,
+            "meshIndex": 1,
+            "meshName": "Default_1",
+            "needReload": true,
+            "paused": false,
+            "primitiveConfigs": [
+             {
+              "materialResourceKey": "e2311b5d-cf16-466b-b292-c82a6f0c55f5",
+              "meshResourceKey": "b8ceaafa-6920-4076-b17b-bda56e321c07"
+             }
+            ],
+            "priority": 4,
+            "receiveShadow": true,
+            "skinned": true,
+            "type": "MeshRenderer3DComponentV2"
+           },
+           {
+            "guid": "563af6d8-4e59-4ce4-8f20-df56a0c358c1",
+            "type": "PrefabEntityShadow",
+            "enabled": true
+           }
+          ],
+          "enabled": true,
+          "forbid": false,
+          "id": 0,
+          "name": "Default_1"
+         },
+         {
+          "children": [],
+          "components": [
+           {
+            "componentID": 0,
+            "enabled": true,
+            "entityId": 0,
+            "needReload": true,
+            "objectEnabled": true,
+            "paused": false,
+            "position": {
+             "x": -0.08030183613300323,
+             "y": -0.031128937378525734,
+             "z": 0.0743289515376091
+            },
+            "rotation": {
+             "w": 0.9576494693756104,
+             "x": -0.1631973683834076,
+             "y": 0.0837099626660347,
+             "z": 0.22196117043495178
+            },
+            "scale": {
+             "x": 1,
+             "y": 1,
+             "z": 1
+            },
+            "skipUpdate": false,
+            "type": "BasicTransform",
+            "visible": true,
+            "eEuler": {
+             "x": -20.55405807128873,
+             "y": 5.041809900582081,
+             "z": 27.013598318675655
+            }
+           },
+           {
+            "componentID": 0,
+            "enabled": true,
+            "entityId": 0,
+            "layers": 1,
+            "needReload": true,
+            "paused": false,
+            "type": "LayerSetComponent"
+           },
+           {
+            "castShadow": true,
+            "componentID": 0,
+            "enabled": true,
+            "entityId": 0,
+            "frustumCulling": true,
+            "meshIndex": 2,
+            "meshName": "Default",
+            "needReload": true,
+            "paused": false,
+            "primitiveConfigs": [
+             {
+              "materialResourceKey": "e2311b5d-cf16-466b-b292-c82a6f0c55f5",
+              "meshResourceKey": "95794119-438c-419c-a1d7-32ad41e71882"
+             }
+            ],
+            "priority": 4,
+            "receiveShadow": true,
+            "skinned": true,
+            "type": "MeshRenderer3DComponentV2"
+           },
+           {
+            "guid": "329c5f52-0625-4ca5-99b8-353dd9a5745a",
+            "type": "PrefabEntityShadow",
+            "enabled": true
+           }
+          ],
+          "enabled": true,
+          "forbid": false,
+          "id": 0,
+          "name": "Default"
+         }
+        ],
+        "components": [
+         {
+          "componentID": 0,
+          "enabled": true,
+          "entityId": 0,
+          "needReload": true,
+          "objectEnabled": true,
+          "paused": false,
+          "position": {
+           "x": 0,
+           "y": 0,
+           "z": 0
+          },
+          "rotation": {
+           "w": 1,
+           "x": 0,
+           "y": 0,
+           "z": 0
+          },
+          "scale": {
+           "x": 1,
+           "y": 1,
+           "z": 1
+          },
+          "skipUpdate": false,
+          "type": "BasicTransform",
+          "visible": true,
+          "eEuler": {
+           "x": 0,
+           "y": 0,
+           "z": 0
+          }
+         },
+         {
+          "guid": "be6cf81f-b196-428c-ba9b-2ec53268f8a1",
+          "type": "PrefabEntityShadow",
+          "enabled": true
+         }
+        ],
+        "enabled": true,
+        "forbid": false,
+        "id": 0,
+        "name": "RootNode"
+       }
+      ],
+      "components": [
+       {
+        "componentID": 0,
+        "enabled": true,
+        "entityId": 0,
+        "needReload": true,
+        "objectEnabled": true,
+        "paused": false,
+        "position": {
+         "x": 0,
+         "y": 0,
+         "z": 0
+        },
+        "rotation": {
+         "w": 1,
+         "x": 0,
+         "y": 0,
+         "z": 0
+        },
+        "scale": {
+         "x": 1,
+         "y": 1,
+         "z": 1
+        },
+        "skipUpdate": false,
+        "type": "BasicTransform",
+        "visible": true,
+        "eEuler": {
+         "x": 0,
+         "y": 0,
+         "z": 0
+        }
+       },
+       {
+        "guid": "8a7c299e-e64f-4c0f-88e6-3bc998ea2bc9",
+        "type": "PrefabEntityShadow",
+        "enabled": true
+       }
+      ],
+      "enabled": true,
+      "forbid": false,
+      "id": 0,
+      "name": "Root Scene"
+     }
+    ],
+    "components": [
+     {
+      "componentID": 0,
+      "enabled": true,
+      "entityId": 0,
+      "needReload": true,
+      "objectEnabled": true,
+      "paused": false,
+      "position": {
+       "x": 0,
+       "y": 0,
+       "z": 0
+      },
+      "rotation": {
+       "w": 1,
+       "x": 0,
+       "y": 0,
+       "z": 0
+      },
+      "scale": {
+       "x": 1,
+       "y": 1,
+       "z": 1
+      },
+      "skipUpdate": false,
+      "type": "BasicTransform",
+      "visible": true,
+      "eEuler": {
+       "x": 0,
+       "y": 0,
+       "z": 0
+      }
+     },
+     {
+      "guid": "b3da17a5-b1b9-43fb-b3fb-9ffcc900a181",
+      "type": "PrefabEntityShadow",
+      "enabled": true
+     }
+    ],
+    "enabled": true,
+    "forbid": false,
+    "id": 0,
+    "name": "scenes"
+   }
+  ],
+  "components": [
+   {
+    "componentID": 0,
+    "enabled": true,
+    "entityId": 0,
+    "needReload": true,
+    "objectEnabled": true,
+    "paused": false,
+    "position": {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    "rotation": {
+     "w": 1,
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    "scale": {
+     "x": 1,
+     "y": 1,
+     "z": 1
+    },
+    "skipUpdate": false,
+    "type": "BasicTransform",
+    "visible": true,
+    "eEuler": {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    }
+   },
+   {
+    "componentID": 0,
+    "enabled": true,
+    "entityId": 0,
+    "gltfResourceKey": "98250f7e-3123-46b8-83df-d7effddc4d55",
+    "needReload": true,
+    "paused": false,
+    "type": "GlbRenderComponent"
+   },
+   {
+    "guid": "2fe2e7c6-e886-40a8-9708-5b686f06a91e",
+    "type": "PrefabEntityShadow",
+    "enabled": true
+   }
+  ],
+  "enabled": true,
+  "forbid": true,
+  "id": 0,
+  "name": "2(prefab)"
+ },
+ "initialized": true
+}

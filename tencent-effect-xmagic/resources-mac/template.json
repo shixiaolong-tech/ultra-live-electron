@@ -1,0 +1,2431 @@
+{
+  "version": 1,
+  "level": "S1-01",
+  "iconRoot": "beauty_panel/panel_icon",
+  "coreBundles": [
+    "LightCore.bundle",
+    "Light3DPlugin.bundle"
+  ],
+  "panels": {
+    "beauty_template": {
+      "category": "beautyTemplate",
+      "categoryEnum": 0,
+      "label": "美颜模板",
+      "label_en": "Template",
+      "items": [
+        {
+          "key": "TEMPLATE_NONE",
+          "label": "原图",
+          "label_en": "Original",
+          "icon": "beauty/none.png",
+          "effects": []
+        },
+        {
+          "key": "TEMPLATE_NATURE",
+          "label": "自然",
+          "label_en": "Nature",
+          "icon": "beauty_template/nature.png",
+          "effects": [
+            {
+              "effKey": "beauty.lutFoundationAlpha",
+              "effValue": 30
+            },
+            {
+              "effKey": "smooth.smooth",
+              "effValue": 50
+            },
+            {
+              "effKey": "smooth.sharpen",
+              "effValue": 30
+            },
+            {
+              "effKey": "basicV7.natureFace",
+              "effValue": 35
+            },
+            {
+              "effKey": "basicV7.enlargeEye",
+              "effValue": 35
+            }
+          ]
+        },
+        {
+          "key": "TEMPLATE_GODDESS",
+          "label": "女神",
+          "label_en": "Goddess",
+          "icon": "beauty_template/gloddess.png",
+          "effects": [
+            {
+              "effKey": "beauty.lutFoundationAlpha",
+              "effValue": 30
+            },
+            {
+              "effKey": "smooth.smooth",
+              "effValue": 60
+            },
+            {
+              "effKey": "beauty.lutClearAlpha",
+              "effValue": 30
+            },
+            {
+              "effKey": "smooth.sharpen",
+              "effValue": 40
+            },
+            {
+              "effKey": "basicV7.natureFace",
+              "effValue": 20
+            },
+            {
+              "effKey": "basicV7.enlargeEye",
+              "effValue": 20
+            },
+            {
+              "effKey": "basicV7.forehead",
+              "effValue": -60
+            },
+            {
+              "effKey": "basicV7.faceJaw",
+              "effValue": 40
+            },
+            {
+              "effKey": "basicV7.noseWing",
+              "effValue": 20
+            },
+            {
+              "effKey": "basicV7.mouthSize",
+              "effValue": 30
+            },
+            {
+              "effKey": "beauty.removeEyeBags",
+              "effValue": 80
+            },
+            {
+              "effKey": "beauty.removeLawLine",
+              "effValue": 80
+            },
+            {
+              "effKey": "beauty.toothWhiten",
+              "effValue": 20
+            },
+            {
+              "effKey": "basicV7.cheekboneThin",
+              "effValue": 40
+            }
+          ]
+        },
+        {
+          "key": "TEMPLATE_VITALITY",
+          "label": "元气",
+          "label_en": "Vitality",
+          "icon": "beauty_template/energetic.png",
+          "effects": [
+            {
+              "effKey": "beauty.lutFoundationAlpha",
+              "effValue": 30
+            },
+            {
+              "effKey": "smooth.smooth",
+              "effValue": 75
+            },
+            {
+              "effKey": "smooth.rosy",
+              "effValue": 30
+            },
+            {
+              "effKey": "smooth.sharpen",
+              "effValue": 10
+            },
+            {
+              "effKey": "basicV7.vFace",
+              "effValue": 50
+            },
+            {
+              "effKey": "basicV7.enlargeEye",
+              "effValue": 40
+            },
+            {
+              "effKey": "basicV7.chin",
+              "effValue": 20
+            },
+            {
+              "effKey": "basicV7.forehead",
+              "effValue": -20
+            },
+            {
+              "effKey": "basicV7.thinNose",
+              "effValue": 50
+            },
+            {
+              "effKey": "basicV7.mouthSize",
+              "effValue": -10
+            }
+          ]
+        },
+        {
+          "key": "TEMPLATE_CLASSIC_LIVE",
+          "label": "经典直播",
+          "label_en": "Classic Live",
+          "icon": "beauty_template/energetic.png",
+          "effects": [
+            {
+              "effKey": "beauty.lutFoundationAlpha",
+              "effValue": 50
+            },
+            {
+              "effKey": "smooth.smooth",
+              "effValue": 60
+            },
+            {
+              "effKey": "beauty.lutClearAlpha",
+              "effValue": 20
+            },
+            {
+              "effKey": "basicV7.natureFace",
+              "effValue": 30
+            },
+            {
+              "effKey": "basicV7.enlargeEye",
+              "effValue": 30
+            },
+            {
+              "effKey": "beauty.removeEyeBags",
+              "effValue": 50
+            },
+            {
+              "effKey": "basicV7.thinNose",
+              "effValue": 10
+            },
+            {
+              "effKey": "basicV7.smileFace",
+              "effValue": 20
+            },
+            {
+              "effKey": "beauty.removeLawLine",
+              "effValue": 35
+            }
+          ]
+        },
+        {
+          "key": "TEMPLATE_EXOTIC",
+          "label": "异域",
+          "label_en": "Exotic",
+          "icon": "beauty_template/energetic.png",
+          "effects": [
+            {
+              "effKey": "beauty.lutFoundationAlpha",
+              "effValue": 80
+            },
+            {
+              "effKey": "smooth.smooth",
+              "effValue": 75
+            },
+            {
+              "effKey": "basicV7.thinFace",
+              "effValue": 20
+            },
+            {
+              "effKey": "basicV7.natureFace",
+              "effValue": 35
+            },
+            {
+              "effKey": "basicV7.vFace",
+              "effValue": 30
+            },
+            {
+              "effKey": "basicV7.thinNose",
+              "effValue": 40
+            },
+            {
+              "effKey": "basicV7.noseWing",
+              "effValue": 10
+            },
+            {
+              "effKey": "beauty.toothWhiten",
+              "effValue": 40
+            },
+            {
+              "effKey": "beauty.lutClearAlpha",
+              "effValue": 60
+            },
+            {
+              "effKey": "smooth.sharpen",
+              "effValue": 15
+            }
+          ]
+        },
+        {
+          "key": "TEMPLATE_BEGINNER",
+          "label": "初级",
+          "label_en": "Beginner",
+          "icon": "beauty_template/nature.png",
+          "effects": [
+            {
+              "effKey": "beauty.lutFoundationAlpha2",
+              "effValue": 40
+            },
+            {
+              "effKey": "smooth.smooth",
+              "effValue": 40
+            },
+            {
+              "effKey": "beauty.lutClearAlpha",
+              "effValue": 70
+            },
+            {
+              "effKey": "smooth.sharpen",
+              "effValue": 30
+            },
+            {
+              "effKey": "basicV7.enlargeEye",
+              "effValue": 10
+            },
+            {
+              "effKey": "beauty.eyeLighten",
+              "effValue": 40
+            },
+            {
+              "effKey": "beauty.removeEyeBags",
+              "effValue": 50
+            },
+            {
+              "effKey": "basicV7.thinNose",
+              "effValue": 20
+            },
+            {
+              "effKey": "beauty.toothWhiten",
+              "effValue": 40
+            },
+            {
+              "effKey": "basicV7.thinFace",
+              "effValue": 20
+            },
+            {
+              "effKey": "beauty.removeLawLine",
+              "effValue": 80
+            },
+            {
+              "effKey": "basicV7.cheekboneThin",
+              "effValue": 10
+            },
+            {
+              "effKey": "basicV7.natureFace",
+              "effValue": 30
+            },
+            {
+              "effKey": "basicV7.vFace",
+              "effValue": 20
+            },
+            {
+              "effKey": "beauty.faceFeatureLipsLut",
+              "effValue": 20,
+              "resPath": "LightCore.bundle/images/beauty/lips_wenroufen.png"
+            },
+            {
+              "effKey": "beauty.faceFeatureSoftlight",
+              "effValue": 40,
+              "resPath": "LightCore.bundle/images/beauty/liti_ziran.png"
+            }
+          ]
+        },
+        {
+          "key": "TEMPLATE_INTERMEDIATE",
+          "label": "中级",
+          "label_en": "Intermediate",
+          "icon": "beauty_template/gloddess.png",
+          "effects": [
+            {
+              "effKey": "beauty.lutFoundationAlpha2",
+              "effValue": 50
+            },
+            {
+              "effKey": "smooth.smooth",
+              "effValue": 50
+            },
+            {
+              "effKey": "beauty.lutClearAlpha",
+              "effValue": 70
+            },
+            {
+              "effKey": "smooth.sharpen",
+              "effValue": 30
+            },
+            {
+              "effKey": "basicV7.enlargeEye",
+              "effValue": 20
+            },
+            {
+              "effKey": "beauty.eyeLighten",
+              "effValue": 40
+            },
+            {
+              "effKey": "beauty.removeEyeBags",
+              "effValue": 80
+            },
+            {
+              "effKey": "basicV7.thinNose",
+              "effValue": 20
+            },
+            {
+              "effKey": "beauty.toothWhiten",
+              "effValue": 40
+            },
+            {
+              "effKey": "basicV7.thinFace",
+              "effValue": 30
+            },
+            {
+              "effKey": "beauty.removeLawLine",
+              "effValue": 80
+            },
+            {
+              "effKey": "basicV7.cheekboneThin",
+              "effValue": 10
+            },
+            {
+              "effKey": "basicV7.natureFace",
+              "effValue": 40
+            },
+            {
+              "effKey": "basicV7.vFace",
+              "effValue": 30
+            },
+            {
+              "effKey": "basicV7.faceJaw",
+              "effValue": 10
+            },
+            {
+              "effKey": "beauty.faceFeatureLipsLut",
+              "effValue": 20,
+              "resPath": "LightCore.bundle/images/beauty/lips_wenroufen.png"
+            },
+            {
+              "effKey": "beauty.faceFeatureSoftlight",
+              "effValue": 50,
+              "resPath": "LightCore.bundle/images/beauty/liti_ziran.png"
+            }
+          ]
+        },
+        {
+          "key": "TEMPLATE_ADVANCED",
+          "label": "高级",
+          "label_en": "Advanced",
+          "icon": "beauty_template/gloddess.png",
+          "effects": [
+            {
+              "effKey": "beauty.lutFoundationAlpha2",
+              "effValue": 60
+            },
+            {
+              "effKey": "smooth.smooth",
+              "effValue": 80
+            },
+            {
+              "effKey": "beauty.lutClearAlpha",
+              "effValue": 70
+            },
+            {
+              "effKey": "smooth.sharpen",
+              "effValue": 30
+            },
+            {
+              "effKey": "basicV7.enlargeEye",
+              "effValue": 35
+            },
+            {
+              "effKey": "beauty.eyeLighten",
+              "effValue": 40
+            },
+            {
+              "effKey": "beauty.removeEyeBags",
+              "effValue": 100
+            },
+            {
+              "effKey": "basicV7.thinNose",
+              "effValue": 40
+            },
+            {
+              "effKey": "beauty.toothWhiten",
+              "effValue": 40
+            },
+            {
+              "effKey": "basicV7.thinFace",
+              "effValue": 40
+            },
+            {
+              "effKey": "beauty.removeLawLine",
+              "effValue": 100
+            },
+            {
+              "effKey": "basicV7.cheekboneThin",
+              "effValue": 10
+            },
+            {
+              "effKey": "basicV7.natureFace",
+              "effValue": 60
+            },
+            {
+              "effKey": "basicV7.vFace",
+              "effValue": 40
+            },
+            {
+              "effKey": "basicV7.faceJaw",
+              "effValue": 10
+            },
+            {
+              "effKey": "beauty.faceFeatureLipsLut",
+              "effValue": 20,
+              "resPath": "LightCore.bundle/images/beauty/lips_wenroufen.png"
+            },
+            {
+              "effKey": "beauty.faceFeatureSoftlight",
+              "effValue": 50,
+              "resPath": "LightCore.bundle/images/beauty/liti_ziran.png"
+            }
+          ]
+        },
+        {
+          "key": "TEMPLATE_HANDSOME",
+          "label": "英俊",
+          "label_en": "Handsome",
+          "icon": "beauty_template/handsome.png",
+          "effects": [
+            {
+              "effKey": "beauty.lutFoundationAlpha",
+              "effValue": 20
+            },
+            {
+              "effKey": "smooth.smooth",
+              "effValue": 30
+            },
+            {
+              "effKey": "smooth.rosy",
+              "effValue": 5
+            },
+            {
+              "effKey": "basicV7.maleGodFace",
+              "effValue": 60
+            },
+            {
+              "effKey": "liquefaction.basic3",
+              "effValue": 20
+            },
+            {
+              "effKey": "basicV7.forehead",
+              "effValue": -20
+            },
+            {
+              "effKey": "beauty.faceFeatureSoftlight",
+              "effValue": 60,
+              "resPath": "LightCore.bundle/images/beauty/liti_junlang.png"
+            },
+            {
+              "effKey": "basicV7.thinNose",
+              "effValue": 60
+            }
+          ]
+        },
+        {
+          "key": "TEMPLATE_CLASSIC_1",
+          "label": "经典1",
+          "label_en": "Classic 1",
+          "icon": "beauty_template/nature.png",
+          "effects": [
+            {
+              "effKey": "beauty.lutFoundationAlpha",
+              "effValue": 30
+            },
+            {
+              "effKey": "smooth.smooth",
+              "effValue": 30
+            },
+            {
+              "effKey": "beauty.imageContrastAlpha",
+              "effValue": -30
+            },
+            {
+              "effKey": "smooth.saturation",
+              "effValue": -70
+            },
+            {
+              "effKey": "beauty.lutClearAlpha",
+              "effValue": 15
+            },
+            {
+              "effKey": "smooth.sharpen",
+              "effValue": 25
+            },
+            {
+              "effKey": "basicV7.enlargeEye",
+              "effValue": 20
+            },
+            {
+              "effKey": "beauty.eyeLighten",
+              "effValue": 50
+            },
+            {
+              "effKey": "beauty.removeEyeBags",
+              "effValue": 5
+            },
+            {
+              "effKey": "basicV7.thinNose",
+              "effValue": 10
+            },
+            {
+              "effKey": "beauty.toothWhiten",
+              "effValue": 10
+            },
+            {
+              "effKey": "basicV7.thinFace",
+              "effValue": 10
+            },
+            {
+              "effKey": "basicV7.natureFace",
+              "effValue": 20
+            },
+            {
+              "effKey": "beauty.removeLawLine",
+              "effValue": 30
+            },
+            {
+              "effKey": "basicV7.vFace",
+              "effValue": 10
+            },
+            {
+              "effKey": "beauty.faceFeatureLipsLut",
+              "effValue": 30,
+              "resPath": "LightCore.bundle/images/beauty/lips_fuguhong.png"
+            },
+            {
+              "effKey": "beauty.faceFeatureSoftlight",
+              "effValue": 50,
+              "resPath": "LightCore.bundle/images/beauty/liti_ziran.png"
+            }
+          ]
+        },
+        {
+          "key": "TEMPLATE_CLASSIC_2",
+          "label": "经典2",
+          "label_en": "Classic 2",
+          "icon": "beauty_template/nature.png",
+          "effects": [
+            {
+              "effKey": "beauty.lutFoundationAlpha",
+              "effValue": 30
+            },
+            {
+              "effKey": "smooth.smooth",
+              "effValue": 40
+            },
+            {
+              "effKey": "smooth.rosy",
+              "effValue": 20
+            },
+            {
+              "effKey": "basicV7.enlargeEye",
+              "effValue": 20
+            },
+            {
+              "effKey": "basicV7.natureFace",
+              "effValue": 30
+            }
+          ]
+        },
+        {
+          "key": "TEMPLATE_CLASSIC_3",
+          "label": "经典3",
+          "label_en": "Classic 3",
+          "icon": "beauty_template/gloddess.png",
+          "effects": [
+            {
+              "effKey": "beauty.lutFoundationAlpha",
+              "effValue": 60
+            },
+            {
+              "effKey": "smooth.smooth",
+              "effValue": 70
+            },
+            {
+              "effKey": "smooth.rosy",
+              "effValue": 35
+            },
+            {
+              "effKey": "basicV7.enlargeEye",
+              "effValue": 40
+            },
+            {
+              "effKey": "basicV7.natureFace",
+              "effValue": 40
+            },
+            {
+              "effKey": "beauty.faceFeatureSoftlight",
+              "effValue": 50,
+              "resPath": "LightCore.bundle/images/beauty/liti_ziran.png"
+            },
+            {
+              "effKey": "beauty.eyeLighten",
+              "effValue": 30
+            },
+            {
+              "effKey": "basicV7.thinNose",
+              "effValue": 10
+            }
+          ]
+        },
+        {
+          "key": "TEMPLATE_CLASSIC_4",
+          "label": "经典4",
+          "label_en": "Classic 4",
+          "icon": "beauty_template/energetic.png",
+          "effects": [
+            {
+              "effKey": "beauty.lutFoundationAlpha",
+              "effValue": 60
+            },
+            {
+              "effKey": "smooth.smooth",
+              "effValue": 65
+            },
+            {
+              "effKey": "smooth.rosy",
+              "effValue": 30
+            },
+            {
+              "effKey": "beauty.imageContrastAlpha",
+              "effValue": 28
+            },
+            {
+              "effKey": "basicV7.enlargeEye",
+              "effValue": 50
+            },
+            {
+              "effKey": "beauty.eyeLighten",
+              "effValue": 60
+            },
+            {
+              "effKey": "basicV7.thinNose",
+              "effValue": 35
+            },
+            {
+              "effKey": "basicV7.godnessFace",
+              "effValue": 50
+            },
+            {
+              "effKey": "basicV7.thinFace",
+              "effValue": 25
+            },
+            {
+              "effKey": "basicV7.vFace",
+              "effValue": 40
+            },
+            {
+              "effKey": "beauty.faceFeatureLipsLut",
+              "effValue": 30,
+              "resPath": "LightCore.bundle/images/beauty/lips_fuguhong.png"
+            }
+          ]
+        }
+      ]
+    },
+    "beauty": {
+      "category": "beauty",
+      "categoryEnum": 0,
+      "label": "美颜",
+      "label_en": "Beauty",
+      "items": [
+        {
+          "key": "BEAUTY_WHITEN_0",
+          "label": "美白/靓白",
+          "label_en": "Brighten/Bright",
+          "effKey": "beauty.lutFoundationAlpha0",
+          "valueType": 1,
+          "icon": "beauty/beauty_whiten_liangbai.png"
+        },
+        {
+          "key": "BEAUTY_WHITEN",
+          "label": "美白/自然",
+          "label_en": "Brighten/Natural",
+          "effKey": "beauty.lutFoundationAlpha",
+          "valueType": 1,
+          "icon": "beauty/beauty_whiten.png"
+        },
+        {
+          "key": "BEAUTY_WHITEN_2",
+          "label": "美白/粉白",
+          "label_en": "Brighten/PinkishWhite",
+          "effKey": "beauty.lutFoundationAlpha2",
+          "valueType": 1,
+          "icon": "beauty/beauty_whiten.png"
+        },
+        {
+          "key": "BEAUTY_WHITEN_3",
+          "label": "美白/冷白",
+          "label_en": "Brighten/CoolWhite",
+          "effKey": "beauty.lutFoundationAlpha3",
+          "valueType": 1,
+          "icon": "beauty/beauty_whiten.png"
+        },
+        {
+          "key": "BEAUTY_BLACK_1",
+          "label": "美黑",
+          "label_en": "Tan",
+          "effKey": "beauty.lutBlackAlpha1",
+          "valueType": 1,
+          "icon": "beauty/beauty_black_01.png"
+        },
+        {
+          "key": "BEAUTY_BLACK_2",
+          "label": "小麦色",
+          "label_en": "Wheat",
+          "effKey": "beauty.lutBlackAlpha2",
+          "valueType": 1,
+          "icon": "beauty/beauty_black_wheat.png"
+        },
+        {
+          "key": "BEAUTY_SMOOTH",
+          "label": "磨皮/幼龄",
+          "label_en": "Smooth/Young",
+          "effKey": "smooth.smooth",
+          "valueType": 1,
+          "icon": "beauty/beauty_smooth.png"
+        },
+        {
+          "key": "BEAUTY_SMOOTH_2",
+          "label": "磨皮/质感",
+          "label_en": "Smooth/Texture",
+          "effKey": "smooth.smooth2",
+          "valueType": 1,
+          "icon": "beauty/beauty_smooth.png"
+        },
+        {
+          "key": "BEAUTY_SMOOTH_3",
+          "label": "磨皮/真实",
+          "label_en": "Smooth/Realistic",
+          "effKey": "smooth.smooth3",
+          "valueType": 1,
+          "icon": "beauty/beauty_smooth.png"
+        },
+        {
+          "key": "BEAUTY_SMOOTH_4",
+          "label": "磨皮/经典",
+          "label_en": "Smooth/Classic",
+          "effKey": "smooth.smooth4",
+          "valueType": 1,
+          "icon": "beauty/beauty_smooth.png"
+        },
+        {
+          "key": "BEAUTY_FACE_SKIN_RETOUCH",
+          "label": "AI美肌",
+          "label_en": "AI Beauty Skin",
+          "effKey": "beauty.skinRetouch",
+          "valueType": 1,
+          "icon": "beauty/beauty_smooth_gan.png"
+        },
+        {
+          "key": "BEAUTY_SKIN_HIGHLIGHT",
+          "label": "皮肤高光",
+          "label_en": "Skin Highlight",
+          "effKey": "beauty.skinHighlight",
+          "valueType": 1,
+          "icon": "beauty/beauty_skin_highlight.png"
+        },
+        {
+          "key": "BEAUTY_ROSY",
+          "label": "红润",
+          "label_en": "Rosy skin",
+          "effKey": "smooth.rosy",
+          "valueType": 1,
+          "icon": "beauty/beauty_ruddy.png"
+        }
+      ]
+    },
+    "beauty_image": {
+      "category": "imageQuality",
+      "categoryEnum": 0,
+      "label": "画质",
+      "label_en": "Image Quality",
+      "items": [
+        {
+          "key": "BEAUTY_CONTRAST",
+          "label": "对比度",
+          "label_en": "Contrast",
+          "effKey": "beauty.imageContrastAlpha",
+          "valueType": 2,
+          "icon": "beauty/beauty_image_contrast.png"
+        },
+        {
+          "key": "BEAUTY_SATURATION",
+          "label": "饱和度",
+          "label_en": "Saturation",
+          "effKey": "smooth.saturation",
+          "valueType": 2,
+          "icon": "beauty/beauty_image_saturation.png"
+        },
+        {
+          "key": "BEAUTY_CLEAR",
+          "label": "清晰度",
+          "label_en": "Sharpness",
+          "effKey": "beauty.lutClearAlpha",
+          "valueType": 1,
+          "icon": "beauty/beauty_image_sharpen.png"
+        },
+        {
+          "key": "BEAUTY_SHARPEN",
+          "label": "锐化",
+          "label_en": "Sharpen",
+          "effKey": "smooth.sharpen",
+          "valueType": 1,
+          "icon": "beauty/beauty_sharpen.png"
+        },
+        {
+          "key": "BEAUTY_IMAGE_BRIGHTNESS",
+          "label": "亮度",
+          "label_en": "Brightness",
+          "effKey": "beauty.imageBrightness",
+          "valueType": 2,
+          "icon": "beauty/beauty_image_brightness.png"
+        },
+        {
+          "key": "BEAUTY_IMAGE_WARMTH",
+          "label": "色温",
+          "label_en": "Warmth",
+          "effKey": "beauty.imageWarmth",
+          "valueType": 2,
+          "icon": "beauty/beauty_image_warmth.png"
+        },
+        {
+          "key": "BEAUTY_IMAGE_TINT",
+          "label": "色调",
+          "label_en": "Tint",
+          "effKey": "beauty.imageTint",
+          "valueType": 1,
+          "icon": "beauty/beauty_image_tint.png"
+        }
+      ]
+    },
+    "beauty_shape": {
+      "category": "advancedBeauty",
+      "categoryEnum": 0,
+      "label": "高级美型",
+      "label_en": "Advanced Beauty",
+      "items": [
+        {
+          "key": "BEAUTY_ENLARGE_EYE",
+          "label": "大眼",
+          "label_en": "Big eyes",
+          "effKey": "basicV7.enlargeEye",
+          "valueType": 1,
+          "icon": "beauty/beauty_enlarge_eye.png"
+        },
+        {
+          "key": "BEAUTY_EYE_LIGHTEN",
+          "label": "亮眼",
+          "label_en": "Bright eyes",
+          "effKey": "beauty.eyeLighten",
+          "valueType": 1,
+          "icon": "beauty/beauty_eye_lighten.png"
+        },
+        {
+          "key": "BEAUTY_EYE_DISTANCE",
+          "label": "眼距",
+          "label_en": "Eye distance",
+          "effKey": "basicV7.eyeDistance",
+          "valueType": 2,
+          "icon": "beauty/beauty_eye_distance.png"
+        },
+        {
+          "key": "BEAUTY_EYE_ANGLE",
+          "label": "眼角",
+          "label_en": "Eye corners",
+          "effKey": "basicV7.eyeAngle",
+          "valueType": 2,
+          "icon": "beauty/beauty_eye_angle.png"
+        },
+        {
+          "key": "BEAUTY_EYE_WIDTH",
+          "label": "眼宽",
+          "label_en": "Eye width",
+          "effKey": "basicV7.eyeWidth",
+          "valueType": 2,
+          "icon": "beauty/beauty_eye_width.png"
+        },
+        {
+          "key": "BEAUTY_EYE_HEIGHT",
+          "label": "眼高",
+          "label_en": "Eye height",
+          "effKey": "basicV7.eyeHeight",
+          "valueType": 2,
+          "icon": "beauty/beauty_eye_height.png"
+        },
+        {
+          "key": "BEAUTY_EYE_POSITION",
+          "label": "眼睛位置",
+          "label_en": "Eye position",
+          "effKey": "basicV7.eyePosition",
+          "valueType": 2,
+          "icon": "beauty/beauty_eye_position.png"
+        },
+        {
+          "key": "BEAUTY_EYE_OUT_CORNER",
+          "label": "外眼角",
+          "label_en": "Outer eye corner",
+          "effKey": "basicV7.eyeOutCorner",
+          "valueType": 2,
+          "icon": "beauty/beauty_eye_out_angle.png"
+        },
+        {
+          "key": "BEAUTY_FACE_REMOVE_EYE_BAGS",
+          "label": "祛眼袋",
+          "label_en": "Eye bags",
+          "effKey": "beauty.removeEyeBags",
+          "valueType": 1,
+          "icon": "beauty/beauty_remove_eye_pouch.png"
+        },
+        {
+          "key": "BEAUTY_EYEBROW_ANGLE",
+          "label": "眉毛角度",
+          "label_en": "Eyebrow angle",
+          "effKey": "basicV7.eyebrowAngle",
+          "valueType": 2,
+          "icon": "beauty/beauty_eyebrow_angle.png"
+        },
+        {
+          "key": "BEAUTY_EYEBROW_DISTANCE",
+          "label": "眉距",
+          "label_en": "Eyebrow distance",
+          "effKey": "basicV7.eyebrowDistance",
+          "valueType": 2,
+          "icon": "beauty/beauty_eyebrow_distance.png"
+        },
+        {
+          "key": "BEAUTY_EYEBROW_HEIGHT",
+          "label": "眉毛高度",
+          "label_en": "Eyebrow height",
+          "effKey": "basicV7.eyebrowHeight",
+          "valueType": 2,
+          "icon": "beauty/beauty_eyebrow_position.png"
+        },
+        {
+          "key": "BEAUTY_EYEBROW_LENGTH",
+          "label": "眉毛长度",
+          "label_en": "Eyebrow length",
+          "effKey": "basicV7.eyebrowLength",
+          "valueType": 2,
+          "icon": "beauty/beauty_eyebrow_length.png"
+        },
+        {
+          "key": "BEAUTY_EYEBROW_THICKNESS",
+          "label": "眉毛粗细",
+          "label_en": "Eyebrow thickness",
+          "effKey": "basicV7.eyebrowThickness",
+          "valueType": 2,
+          "icon": "beauty/beauty_eyebrow_thickness.png"
+        },
+        {
+          "key": "BEAUTY_EYEBROW_RIDGE",
+          "label": "眉峰",
+          "label_en": "Eyebrow ridge",
+          "effKey": "basicV7.eyebrowRidge",
+          "valueType": 2,
+          "icon": "beauty/beauty_eyebrow_ridge.png"
+        },
+        {
+          "key": "BEAUTY_NOSE_THIN",
+          "label": "瘦鼻",
+          "label_en": "Nose size",
+          "effKey": "basicV7.thinNose",
+          "valueType": 1,
+          "icon": "beauty/beauty_thin_nose.png"
+        },
+        {
+          "key": "BEAUTY_NOSE_WING",
+          "label": "鼻翼",
+          "label_en": "Nose wings",
+          "effKey": "basicV7.noseWing",
+          "valueType": 2,
+          "icon": "beauty/beauty_nose_wing.png"
+        },
+        {
+          "key": "BEAUTY_NOSE_HEIGHT",
+          "label": "鼻子位置",
+          "label_en": "Nose position",
+          "effKey": "basicV7.noseHeight",
+          "valueType": 2,
+          "icon": "beauty/beauty_nose_position.png"
+        },
+        {
+          "key": "BEAUTY_NOSE_BRIDGE_WIDTH",
+          "label": "鼻梁",
+          "label_en": "Nose bridge width",
+          "effKey": "basicV7.noseBridgeWidth",
+          "valueType": 2,
+          "icon": "beauty/nose_bridge_width.png"
+        },
+        {
+          "key": "BEAUTY_NASION",
+          "label": "山根",
+          "label_en": "Nasion",
+          "effKey": "basicV7.nasion",
+          "valueType": 2,
+          "icon": "beauty/nasion.png"
+        },
+        {
+          "key": "BEAUTY_TOOTH_WHITEN",
+          "label": "白牙",
+          "label_en": "White teeth",
+          "effKey": "beauty.toothWhiten",
+          "valueType": 1,
+          "icon": "beauty/beauty_tooth_beauty.png"
+        },
+        {
+          "key": "BEAUTY_MOUTH_SIZE",
+          "label": "嘴型",
+          "label_en": "Lip shape",
+          "effKey": "basicV7.mouthSize",
+          "valueType": 2,
+          "icon": "beauty/beauty_mouth_size.png"
+        },
+        {
+          "key": "BEAUTY_MOUTH_HEIGHT",
+          "label": "嘴唇厚度",
+          "label_en": "Lip height",
+          "effKey": "basicV7.mouthHeight",
+          "valueType": 2,
+          "icon": "beauty/beauty_mouth_height.png"
+        },
+        {
+          "key": "BEAUTY_MOUTH_WIDTH",
+          "label": "嘴唇宽度",
+          "label_en": "Lip width",
+          "effKey": "basicV7.mouthWidth",
+          "valueType": 2,
+          "icon": "beauty/beauty_mouth_width.png"
+        },
+        {
+          "key": "BEAUTY_MOUTH_POSITION",
+          "label": "嘴唇位置",
+          "label_en": "Lip position",
+          "effKey": "basicV7.mouthPosition",
+          "valueType": 2,
+          "icon": "beauty/beauty_mouth_position.png"
+        },
+        {
+          "key": "BEAUTY_SMILE_FACE",
+          "label": "微笑唇",
+          "label_en": "Smile face",
+          "effKey": "basicV7.smileFace",
+          "valueType": 2,
+          "icon": "beauty/beauty_mouth_smile.png"
+        },
+        {
+          "key": "BEAUTY_FACE_THIN",
+          "label": "窄脸",
+          "label_en": "Face width",
+          "effKey": "basicV7.thinFace",
+          "valueType": 1,
+          "icon": "beauty/beauty_narrow_face.png"
+        },
+        {
+          "key": "AUTY_FACE_NATURE",
+          "label": "瘦脸/自然",
+          "label_en": "Thinface/Natural",
+          "effKey": "basicV7.natureFace",
+          "valueType": 1,
+          "icon": "beauty/beauty_thin_face1.png",
+          "extraKey": "reshape.basicFaceSubType",
+          "extraValue": "nature"
+        },
+        {
+          "key": "AUTY_FACE_GODNESS",
+          "label": "瘦脸/女神",
+          "label_en": "Thinface/Woman",
+          "effKey": "basicV7.godnessFace",
+          "valueType": 1,
+          "icon": "beauty/beauty_thin_face2.png",
+          "extraKey": "reshape.basicFaceSubType",
+          "extraValue": "femaleGod"
+        },
+        {
+          "key": "AUTY_FACE_MALE_GOD",
+          "label": "瘦脸/英俊",
+          "label_en": "Thinface/Man",
+          "effKey": "basicV7.maleGodFace",
+          "valueType": 1,
+          "icon": "beauty/beauty_thin_face3.png",
+          "extraKey": "reshape.basicFaceSubType",
+          "extraValue": "maleGod"
+        },
+        {
+          "key": "BEAUTY_FACE_V",
+          "label": "V脸",
+          "label_en": "V-shape",
+          "effKey": "basicV7.vFace",
+          "valueType": 1,
+          "icon": "beauty/beauty_v_face.png"
+        },
+        {
+          "key": "BEAUTY_FACE_JAW",
+          "label": "收下颌",
+          "label_en": "Slim jaw",
+          "effKey": "basicV7.faceJaw",
+          "valueType": 1,
+          "icon": "beauty/beauty_face_jaw.png"
+        },
+        {
+          "key": "BEAUTY_FACE_SHORT",
+          "label": "短脸",
+          "label_en": "Face length",
+          "effKey": "basicV7.shortFace",
+          "valueType": 1,
+          "icon": "beauty/beauty_short_face.png"
+        },
+        {
+          "key": "BEAUTY_FACE_BASIC",
+          "label": "脸型",
+          "label_en": "Face shape",
+          "effKey": "liquefaction.basic3",
+          "valueType": 1,
+          "icon": "beauty/beauty_basic_face.png"
+        },
+        {
+          "key": "BEAUTY_FACE_THIN_CHIN",
+          "label": "下巴",
+          "label_en": "Chin",
+          "effKey": "basicV7.chin",
+          "valueType": 2,
+          "icon": "beauty/beauty_chin.png"
+        },
+        {
+          "key": "BEAUTY_FACE_FOREHEAD",
+          "label": "额头",
+          "label_en": "Forehead",
+          "effKey": "basicV7.forehead",
+          "valueType": 2,
+          "icon": "beauty/beauty_forehead.png"
+        },
+        {
+          "key": "BEAUTY_FACE_FOREHEAD2",
+          "label": "额头宽度",
+          "label_en": "Forehead width",
+          "effKey": "basicV7.forehead2",
+          "valueType": 2,
+          "icon": "beauty/beauty_forehead.png"
+        },
+        {
+          "key": "BEAUTY_FACE_REMOVE_WRINKLE",
+          "label": "祛皱",
+          "label_en": "Wrinkles",
+          "effKey": "beauty.removeWrinkle",
+          "valueType": 1,
+          "icon": "beauty/beauty_remove_pounch.png"
+        },
+        {
+          "key": "BEAUTY_FACE_REMOVE_LAW_LINE",
+          "label": "祛法令纹",
+          "label_en": "Smile lines",
+          "effKey": "beauty.removeLawLine",
+          "valueType": 1,
+          "icon": "beauty/beauty_wrinkle_smooth.png"
+        },
+        {
+          "key": "BEAUTY_FACE_THIN_CHEEKBONE",
+          "label": "瘦颧骨",
+          "label_en": "Cheek bones",
+          "effKey": "basicV7.cheekboneThin",
+          "valueType": 1,
+          "icon": "beauty/beauty_thin_cheek.png"
+        }
+      ]
+    },
+    "lut": {
+      "category": "lut",
+      "categoryEnum": 2,
+      "label": "滤镜",
+      "label_en": "Filters",
+      "resPrefixMode": "slash",
+      "items": [
+        {
+          "key": "EFFECT_LUT_NONE",
+          "label": "无",
+          "label_en": "None",
+          "effKey": "lut",
+          "valueType": 0,
+          "resPath": "",
+          "icon": "beauty/none.png"
+        },
+        {
+          "key": "LUT_BAINEN",
+          "label": "白嫩",
+          "label_en": "Fair",
+          "effKey": "lut",
+          "valueType": 1,
+          "resPath": "lut.bundle/bainen_lf.png",
+          "icon": "lut_icon/bainen_lf.png"
+        },
+        {
+          "key": "LUT_FUGU",
+          "label": "复古",
+          "label_en": "Harajuku",
+          "effKey": "lut",
+          "valueType": 1,
+          "resPath": "lut.bundle/fugu_lf.png",
+          "icon": "lut_icon/fugu_lf.png"
+        },
+        {
+          "key": "LUT_WEIFENG",
+          "label": "微风",
+          "label_en": "Breeze",
+          "effKey": "lut",
+          "valueType": 1,
+          "resPath": "lut.bundle/weifeng_lf.png",
+          "icon": "lut_icon/weifeng_lf.png"
+        },
+        {
+          "key": "LUT_QINGTOU",
+          "label": "清透",
+          "label_en": "Clear",
+          "effKey": "lut",
+          "valueType": 1,
+          "resPath": "lut.bundle/qingtou_lf.png",
+          "icon": "lut_icon/qingtou_lf.png"
+        },
+        {
+          "key": "LUT_RIXI",
+          "label": "日系",
+          "label_en": "Japanese",
+          "effKey": "lut",
+          "valueType": 1,
+          "resPath": "lut.bundle/rixi_lf.png",
+          "icon": "lut_icon/rixi_lf.png"
+        },
+        {
+          "key": "LUT_QINGCHE",
+          "label": "清澈",
+          "label_en": "Lucid",
+          "effKey": "lut",
+          "valueType": 1,
+          "resPath": "lut.bundle/qingche_lf.png",
+          "icon": "lut_icon/qingche_lf.png"
+        },
+        {
+          "key": "LUT_XINDONG",
+          "label": "心动",
+          "label_en": "Allure",
+          "effKey": "lut",
+          "valueType": 1,
+          "resPath": "lut.bundle/xindong_lf.png",
+          "icon": "lut_icon/xindong_lf.png"
+        },
+        {
+          "key": "LUT_HEIBAI",
+          "label": "黑白",
+          "label_en": "BW",
+          "effKey": "lut",
+          "valueType": 1,
+          "resPath": "lut.bundle/heibai_lf.png",
+          "icon": "lut_icon/heibai_lf.png"
+        },
+        {
+          "key": "LUT_JIAOPIAN",
+          "label": "胶片",
+          "label_en": "Film",
+          "effKey": "lut",
+          "valueType": 1,
+          "resPath": "lut.bundle/jiaopian_lf.png",
+          "icon": "lut_icon/jiaopian_lf.png"
+        },
+        {
+          "key": "LUT_QINGJIAOPIAN",
+          "label": "轻胶片",
+          "label_en": "Light Film",
+          "effKey": "lut",
+          "valueType": 1,
+          "resPath": "lut.bundle/qingjiaopian_lf.png",
+          "icon": "lut_icon/qingjiaopian_lf.png"
+        },
+        {
+          "key": "LUT_JIUDIAO",
+          "label": "旧调",
+          "label_en": "Old Tune",
+          "effKey": "lut",
+          "valueType": 1,
+          "resPath": "lut.bundle/jiudiao_lf.png",
+          "icon": "lut_icon/jiudiao_lf.png"
+        },
+        {
+          "key": "LUT_YINGTAOBUDING",
+          "label": "樱桃布丁",
+          "label_en": "Cherry",
+          "effKey": "lut",
+          "valueType": 1,
+          "resPath": "lut.bundle/yingtaobuding_lf.png",
+          "icon": "lut_icon/yingtaobuding_lf.png"
+        },
+        {
+          "key": "LUT_SHUIGUO",
+          "label": "水果",
+          "label_en": "Fruit",
+          "effKey": "lut",
+          "valueType": 1,
+          "resPath": "lut.bundle/shuiguo_lf.png",
+          "icon": "lut_icon/shuiguo_lf.png"
+        },
+        {
+          "key": "LUT_TIANBOHE",
+          "label": "甜薄荷",
+          "label_en": "Minty",
+          "effKey": "lut",
+          "valueType": 1,
+          "resPath": "lut.bundle/tianbohe_lf.png",
+          "icon": "lut_icon/tianbohe_lf.png"
+        },
+        {
+          "key": "LUT_QIPAO",
+          "label": "气泡",
+          "label_en": "Bubble",
+          "effKey": "lut",
+          "valueType": 1,
+          "resPath": "lut.bundle/qipao_lf.png",
+          "icon": "lut_icon/qipao_lf.png"
+        },
+        {
+          "key": "LUT_QINGYI",
+          "label": "清逸",
+          "label_en": "Crystal",
+          "effKey": "lut",
+          "valueType": 1,
+          "resPath": "lut.bundle/qingyi_lf.png",
+          "icon": "lut_icon/qingyi_lf.png"
+        },
+        {
+          "key": "LUT_YUEDONG",
+          "label": "悦动",
+          "label_en": "Delight",
+          "effKey": "lut",
+          "valueType": 1,
+          "resPath": "lut.bundle/yuedong_lf.png",
+          "icon": "lut_icon/yuedong_lf.png"
+        },
+        {
+          "key": "LUT_NUANXIN",
+          "label": "暖心",
+          "label_en": "Heart Warming",
+          "effKey": "lut",
+          "valueType": 1,
+          "resPath": "lut.bundle/nuanxin_lf.png",
+          "icon": "lut_icon/nuanxin_lf.png"
+        },
+        {
+          "key": "LUT_FENNEN",
+          "label": "粉嫩",
+          "label_en": "Rosy",
+          "effKey": "lut",
+          "valueType": 1,
+          "resPath": "lut.bundle/fennen_lf.png",
+          "icon": "lut_icon/fennen_lf.png"
+        },
+        {
+          "key": "LUT_NENYA",
+          "label": "嫩芽",
+          "label_en": "Sprout",
+          "effKey": "lut",
+          "valueType": 1,
+          "resPath": "lut.bundle/nenya_lf.png",
+          "icon": "lut_icon/nenya_lf.png"
+        }
+      ]
+    },
+    "beauty_makeup": {
+      "category": "makeup",
+      "categoryEnum": 0,
+      "label": "单点美妆",
+      "label_en": "Point Makeup",
+      "items": [
+        {
+          "key": "BEAUTY_MOUTH_LIPSTICK",
+          "label": "口红",
+          "label_en": "Lip stick",
+          "effKey": "beauty.faceFeatureLipsLut",
+          "valueType": 1,
+          "extraKey": "beauty.lips.lipsMask",
+          "icon": "beauty/beauty_lips.png",
+          "options": [
+            {
+              "label": "复古红",
+              "label_en": "Retrored",
+              "extraValue": "images/beauty/lips_fuguhong.png",
+              "icon": "beauty/beauty_lips.png"
+            },
+            {
+              "label": "蜜桃色",
+              "label_en": "Peachy",
+              "extraValue": "images/beauty/lips_mitaose.png",
+              "icon": "beauty/beauty_lips.png"
+            },
+            {
+              "label": "珊瑚橘",
+              "label_en": "Coral",
+              "extraValue": "images/beauty/lips_shanhuju.png",
+              "icon": "beauty/beauty_lips.png"
+            },
+            {
+              "label": "温柔粉",
+              "label_en": "Pink",
+              "extraValue": "images/beauty/lips_wenroufen.png",
+              "icon": "beauty/beauty_lips.png"
+            },
+            {
+              "label": "活力橙",
+              "label_en": "Orange",
+              "extraValue": "images/beauty/lips_huolicheng.png",
+              "icon": "beauty/beauty_lips.png"
+            }
+          ]
+        },
+        {
+          "key": "BEAUTY_FACE_RED_CHEEK",
+          "label": "腮红",
+          "label_en": "Blush",
+          "effKey": "beauty.faceFeatureRedCheek",
+          "valueType": 1,
+          "extraKey": "beauty.makeupMultiply.multiplyMask",
+          "icon": "beauty/beauty_redcheeks.png",
+          "options": [
+            {
+              "label": "简约",
+              "label_en": "Simple",
+              "extraValue": "images/beauty/saihong_jianyue.png",
+              "icon": "beauty/beauty_redcheeks.png"
+            },
+            {
+              "label": "盛夏",
+              "label_en": "Summer",
+              "extraValue": "images/beauty/saihong_shengxia.png",
+              "icon": "beauty/beauty_redcheeks.png"
+            },
+            {
+              "label": "害羞",
+              "label_en": "Shy",
+              "extraValue": "images/beauty/saihong_haixiu.png",
+              "icon": "beauty/beauty_redcheeks.png"
+            },
+            {
+              "label": "成熟",
+              "label_en": "Mature",
+              "extraValue": "images/beauty/saihong_chengshu.png",
+              "icon": "beauty/beauty_redcheeks.png"
+            },
+            {
+              "label": "雀斑",
+              "label_en": "Freckles",
+              "extraValue": "images/beauty/saihong_queban.png",
+              "icon": "beauty/beauty_redcheeks.png"
+            }
+          ]
+        },
+        {
+          "key": "BEAUTY_FACE_SOFTLIGHT",
+          "label": "立体",
+          "label_en": "Contour",
+          "effKey": "beauty.faceFeatureSoftlight",
+          "valueType": 1,
+          "extraKey": "beauty.softLight.softLightMask",
+          "icon": "beauty/beauty_liti.png",
+          "options": [
+            {
+              "label": "自然",
+              "label_en": "Natural",
+              "extraValue": "images/beauty/liti_ziran.png",
+              "icon": "beauty/beauty_liti.png"
+            },
+            {
+              "label": "俊朗",
+              "label_en": "Smart",
+              "extraValue": "images/beauty/liti_junlang.png",
+              "icon": "beauty/beauty_liti.png"
+            },
+            {
+              "label": "光芒",
+              "label_en": "Glow",
+              "extraValue": "images/beauty/liti_guangmang.png",
+              "icon": "beauty/beauty_liti.png"
+            },
+            {
+              "label": "清新",
+              "label_en": "Fresh",
+              "extraValue": "images/beauty/liti_qingxin.png",
+              "icon": "beauty/beauty_liti.png"
+            }
+          ]
+        },
+        {
+          "key": "BEAUTY_FACE_MAKEUP_EYE_SHADOW",
+          "label": "眼影",
+          "label_en": "Eye shadow",
+          "effKey": "beauty.faceFeatureEyesMakeup.eyeShadow",
+          "valueType": 1,
+          "extraKey": "beauty.eyesMakeup.mask.eyeShadow",
+          "icon": "beauty/eyes_makeup/eyes_makeup_eye_shadow_0-albatross.png",
+          "options": [
+            {
+              "label": "裸色",
+              "label_en": "Nude color",
+              "extraValue": "images/beauty/eyes_makeup_eye_shadow_0-albatross.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eye_shadow_0-albatross.png"
+            },
+            {
+              "label": "C位",
+              "label_en": "C position",
+              "extraValue": "images/beauty/eyes_makeup_eye_shadow_1-falcon.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eye_shadow_1-falcon.png"
+            },
+            {
+              "label": "日常",
+              "label_en": "Daily",
+              "extraValue": "images/beauty/eyes_makeup_eye_shadow_2-flamingo.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eye_shadow_2-flamingo.png"
+            },
+            {
+              "label": "橘棕",
+              "label_en": "Orange Brown",
+              "extraValue": "images/beauty/eyes_makeup_eye_shadow_3-hawk.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eye_shadow_3-hawk.png"
+            },
+            {
+              "label": "哭包",
+              "label_en": "Crying",
+              "extraValue": "images/beauty/eyes_makeup_eye_shadow_4-kingfisher.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eye_shadow_4-kingfisher.png"
+            },
+            {
+              "label": "扩眼",
+              "label_en": "Eye-widening",
+              "extraValue": "images/beauty/eyes_makeup_eye_shadow_5-owl.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eye_shadow_5-owl.png"
+            },
+            {
+              "label": "钓系",
+              "label_en": "Fishing series",
+              "extraValue": "images/beauty/eyes_makeup_eye_shadow_6-parrot.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eye_shadow_6-parrot.png"
+            },
+            {
+              "label": "莫兰迪",
+              "label_en": "Morandi",
+              "extraValue": "images/beauty/eyes_makeup_eye_shadow_7-peacock.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eye_shadow_7-peacock.png"
+            },
+            {
+              "label": "温柔",
+              "label_en": "Tenderness",
+              "extraValue": "images/beauty/eyes_makeup_eye_shadow_8-robin.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eye_shadow_8-robin.png"
+            },
+            {
+              "label": "浅粉",
+              "label_en": "Light pink",
+              "extraValue": "images/beauty/eyes_makeup_eye_shadow_9-swan.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eye_shadow_9-swan.png"
+            },
+            {
+              "label": "紫韵",
+              "label_en": "Purple",
+              "extraValue": "images/beauty/eyes_makeup_eye_shadow_10-grapes.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eye_shadow_10-grapes.png"
+            },
+            {
+              "label": "绽放",
+              "label_en": "Blossom",
+              "extraValue": "images/beauty/eyes_makeup_eye_shadow_11-blossom.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eye_shadow_11-blossom.png"
+            },
+            {
+              "label": "日初",
+              "label_en": "Sunrise",
+              "extraValue": "images/beauty/eyes_makeup_eye_shadow_12-raised.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eye_shadow_12-raised.png"
+            },
+            {
+              "label": "日落",
+              "label_en": "Sunset",
+              "extraValue": "images/beauty/eyes_makeup_eye_shadow_13-sunset.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eye_shadow_13-sunset.png"
+            },
+            {
+              "label": "烟熏",
+              "label_en": "Smudging",
+              "extraValue": "images/beauty/eyes_makeup_eye_shadow_14-smudging.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eye_shadow_14-smudging.png"
+            },
+            {
+              "label": "醉意",
+              "label_en": "Tipsy",
+              "extraValue": "images/beauty/eyes_makeup_eye_shadow_15-tipsy.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eye_shadow_15-tipsy.png"
+            }
+          ]
+        },
+        {
+          "key": "BEAUTY_FACE_MAKEUP_EYE_LINER",
+          "label": "眼线",
+          "label_en": "Eye liner",
+          "effKey": "beauty.faceFeatureEyesMakeup.eyeLiner",
+          "valueType": 1,
+          "extraKey": "beauty.eyesMakeup.mask.eyeLiner",
+          "icon": "beauty/eyes_makeup/eyes_makeup_eye_liner_0.png",
+          "options": [
+            {
+              "label": "御姐",
+              "label_en": "Queen",
+              "extraValue": "images/beauty/eyes_makeup_eye_liner_0.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eye_liner_0.png"
+            },
+            {
+              "label": "猫眼",
+              "label_en": "Cat Eyes",
+              "extraValue": "images/beauty/eyes_makeup_eye_liner_1.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eye_liner_1.png"
+            },
+            {
+              "label": "狗狗眼",
+              "label_en": "Dog Eyes",
+              "extraValue": "images/beauty/eyes_makeup_eye_liner_2.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eye_liner_2.png"
+            }
+          ]
+        },
+        {
+          "key": "BEAUTY_FACE_MAKEUP_EYELASH",
+          "label": "睫毛",
+          "label_en": "Eyelash",
+          "effKey": "beauty.faceFeatureEyesMakeup.eyelash",
+          "valueType": 1,
+          "extraKey": "beauty.eyesMakeup.mask.eyelash",
+          "icon": "beauty/eyes_makeup/eyes_makeup_eyelash_0.png",
+          "options": [
+            {
+              "label": "甜心",
+              "label_en": "Sweetheart",
+              "extraValue": "images/beauty/eyes_makeup_eyelash_0.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eyelash_0.png"
+            },
+            {
+              "label": "无辜眼",
+              "label_en": "Innocent",
+              "extraValue": "images/beauty/eyes_makeup_eyelash_1.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eyelash_1.png"
+            },
+            {
+              "label": "下睫毛",
+              "label_en": "Lower Eyelashes",
+              "extraValue": "images/beauty/eyes_makeup_eyelash_2.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eyelash_2.png"
+            },
+            {
+              "label": "自然",
+              "label_en": "Natural",
+              "extraValue": "images/beauty/eyes_makeup_eyelash_3.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eyelash_3.png"
+            },
+            {
+              "label": "异域",
+              "label_en": "Exotic",
+              "extraValue": "images/beauty/eyes_makeup_eyelash_4.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eyelash_4.png"
+            },
+            {
+              "label": "纯欲",
+              "label_en": "Pure desire",
+              "extraValue": "images/beauty/eyes_makeup_eyelash_5.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eyelash_5.png"
+            },
+            {
+              "label": "二次元",
+              "label_en": "Second Dimension",
+              "extraValue": "images/beauty/eyes_makeup_eyelash_6.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eyelash_6.png"
+            },
+            {
+              "label": "倒置",
+              "label_en": "Inverted",
+              "extraValue": "images/beauty/eyes_makeup_eyelash_7.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eyelash_7.png"
+            },
+            {
+              "label": "婴儿弯",
+              "label_en": "Baby Bend",
+              "extraValue": "images/beauty/eyes_makeup_eyelash_8.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eyelash_8.png"
+            },
+            {
+              "label": "毛绒",
+              "label_en": "Fluffy",
+              "extraValue": "images/beauty/eyes_makeup_eyelash_9.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eyelash_9.png"
+            },
+            {
+              "label": "狐系",
+              "label_en": "Fox",
+              "extraValue": "images/beauty/eyes_makeup_eyelash_10.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eyelash_10.png"
+            }
+          ]
+        },
+        {
+          "key": "BEAUTY_FACE_MAKEUP_EYEBROW",
+          "label": "眉毛",
+          "label_en": "Eyebrow",
+          "effKey": "beauty.faceFeatureEyesMakeup.eyebrow",
+          "valueType": 1,
+          "extraKey": "beauty.eyesMakeup.mask.eyebrow",
+          "icon": "beauty/eyes_makeup/eyes_makeup_eyebrow_0.png",
+          "options": [
+            {
+              "label": "素眉",
+              "label_en": "Plain",
+              "extraValue": "images/beauty/eyes_makeup_eyebrow_0.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eyebrow_0.png"
+            },
+            {
+              "label": "粗平眉",
+              "label_en": "Thick flat",
+              "extraValue": "images/beauty/eyes_makeup_eyebrow_1.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eyebrow_1.png"
+            },
+            {
+              "label": "落尾眉",
+              "label_en": "Falling",
+              "extraValue": "images/beauty/eyes_makeup_eyebrow_2.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eyebrow_2.png"
+            },
+            {
+              "label": "远山眉",
+              "label_en": "Distant mountain",
+              "extraValue": "images/beauty/eyes_makeup_eyebrow_3.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eyebrow_3.png"
+            }
+          ]
+        },
+        {
+          "key": "BEAUTY_FACE_MAKEUP_EYEBALL",
+          "label": "美瞳",
+          "label_en": "Eyeball",
+          "effKey": "beauty.faceFeatureEyesMakeup.eyeball",
+          "valueType": 1,
+          "extraKey": "beauty.eyesMakeup.mask.eyeball",
+          "icon": "beauty/eyes_makeup/eyes_makeup_eyeball_0.png",
+          "options": [
+            {
+              "label": "琥珀流",
+              "label_en": "Amber Flow",
+              "extraValue": "images/beauty/eyes_makeup_eyeball_0.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eyeball_0.png"
+            },
+            {
+              "label": "树影棕",
+              "label_en": "Tree Shadow Brown",
+              "extraValue": "images/beauty/eyes_makeup_eyeball_1.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eyeball_1.png"
+            },
+            {
+              "label": "焦糖奶咖",
+              "label_en": "Caramel Milk Coffee",
+              "extraValue": "images/beauty/eyes_makeup_eyeball_2.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eyeball_2.png"
+            },
+            {
+              "label": "榛子脆",
+              "label_en": "Hazelnut Crisp",
+              "extraValue": "images/beauty/eyes_makeup_eyeball_3.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eyeball_3.png"
+            },
+            {
+              "label": "暮色漫",
+              "label_en": "Twilight Manga",
+              "extraValue": "images/beauty/eyes_makeup_eyeball_4.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eyeball_4.png"
+            },
+            {
+              "label": "蓝宝石",
+              "label_en": "Sapphire",
+              "extraValue": "images/beauty/eyes_makeup_eyeball_5.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eyeball_5.png"
+            },
+            {
+              "label": "可可碎冰",
+              "label_en": "Cocoa Crushed Ice",
+              "extraValue": "images/beauty/eyes_makeup_eyeball_6.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eyeball_6.png"
+            },
+            {
+              "label": "灰瞳",
+              "label_en": "Gray",
+              "extraValue": "images/beauty/eyes_makeup_eyeball_7.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eyeball_7.png"
+            },
+            {
+              "label": "棕糖雾",
+              "label_en": "Brown Sugar Mist",
+              "extraValue": "images/beauty/eyes_makeup_eyeball_8.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eyeball_8.png"
+            },
+            {
+              "label": "栗木浅棕",
+              "label_en": "Chestnut Light Brown",
+              "extraValue": "images/beauty/eyes_makeup_eyeball_9.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eyeball_9.png"
+            }
+          ]
+        },
+        {
+          "key": "BEAUTY_FACE_MAKEUP_EYELIDS",
+          "label": "双眼皮",
+          "label_en": "Eyelids",
+          "effKey": "beauty.faceFeatureEyesMakeup.eyelids",
+          "valueType": 1,
+          "extraKey": "beauty.eyesMakeup.mask.eyelids",
+          "icon": "beauty/eyes_makeup/eyelids.png",
+          "options": [
+            {
+              "label": "开扇",
+              "label_en": "Folded",
+              "extraValue": "images/beauty/eyes_makeup_eyelids_kaishan.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eyelids_kaishan_icon.png"
+            },
+            {
+              "label": "平扇",
+              "label_en": "Flat",
+              "extraValue": "images/beauty/eyes_makeup_eyelids_pingshan.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eyelids_pingshan_icon.png"
+            },
+            {
+              "label": "新月",
+              "label_en": "Crescent",
+              "extraValue": "images/beauty/eyes_makeup_eyelids_xinyue.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eyelids_xinyue_icon.png"
+            }
+          ]
+        },
+        {
+          "key": "BEAUTY_FACE_MAKEUP_EYEWOCAN",
+          "label": "卧蚕",
+          "label_en": "Lower Eyelids",
+          "effKey": "beauty.faceFeatureEyesMakeup.eyewocan",
+          "valueType": 1,
+          "extraKey": "beauty.eyesMakeup.mask.eyewocan",
+          "icon": "beauty/eyes_makeup/wocan.png",
+          "options": [
+            {
+              "label": "可爱",
+              "label_en": "Cute",
+              "extraValue": "images/beauty/eyes_makeup_eye_wocan_keai.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eye_wocan_keai_icon.png"
+            },
+            {
+              "label": "素颜",
+              "label_en": "Plain",
+              "extraValue": "images/beauty/eyes_makeup_eye_wocan_suyan.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eye_wocan_suyan_icon.png"
+            },
+            {
+              "label": "甜丧",
+              "label_en": "Pitiful",
+              "extraValue": "images/beauty/eyes_makeup_eye_wocan_tiansang.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eye_wocan_tiansang_icon.png"
+            },
+            {
+              "label": "自然",
+              "label_en": "Natural",
+              "extraValue": "images/beauty/eyes_makeup_eye_wocan_ziran.png",
+              "icon": "beauty/eyes_makeup/eyes_makeup_eye_wocan_ziran_icon.png"
+            }
+          ]
+        },
+        {
+          "key": "BEAUTY_HAIR_COLOR",
+          "label": "染发",
+          "label_en": "Hair Color",
+          "effKey": "beauty.hairColorLut",
+          "valueType": 1,
+          "icon": "beauty/hair_color.png",
+          "options": [
+            {
+              "label": "红色",
+              "label_en": "Red",
+              "extraValue": "images/hair_color/red.png",
+              "icon": "beauty/hair_color_red.png"
+            },
+            {
+              "label": "紫色",
+              "label_en": "Purple",
+              "extraValue": "images/hair_color/purple.png",
+              "icon": "beauty/hair_color_purple.png"
+            },
+            {
+              "label": "蓝色",
+              "label_en": "Blue",
+              "extraValue": "images/hair_color/blue.png",
+              "icon": "beauty/hair_color_blue.png"
+            },
+            {
+              "label": "黄色",
+              "label_en": "Yellow",
+              "extraValue": "images/hair_color/yellow.png",
+              "icon": "beauty/hair_color_yellow.png"
+            },
+            {
+              "label": "灰色",
+              "label_en": "Gray",
+              "extraValue": "images/hair_color/gray.png",
+              "icon": "beauty/hair_color_gray.png"
+            },
+            {
+              "label": "绿色",
+              "label_en": "Green",
+              "extraValue": "images/hair_color/green.png",
+              "icon": "beauty/hair_color_green.png"
+            }
+          ]
+        }
+      ]
+    },
+    "light_makeup": {
+      "category": "lightMakeup",
+      "categoryEnum": 5,
+      "label": "轻美妆",
+      "label_en": "Light Makeup",
+      "resPrefixMode": "slash",
+      "items": [
+        {
+          "key": "EFFECT_LIGHT_MAKEUP_NONE",
+          "label": "无",
+          "label_en": "None",
+          "effKey": "None",
+          "valueType": 0,
+          "resPath": "LightCore.bundle/template.json",
+          "icon": "beauty/none.png"
+        },
+        {
+          "key": "LIGHT_MAKEUP_BAIXI",
+          "label": "白皙",
+          "label_en": "Fair",
+          "effKey": "light.makeup",
+          "valueType": 1,
+          "resPath": "lightMakeupRes.bundle/light_baixi",
+          "icon": "light_makeup_icon/light_baixi.png",
+          "extraInfo": {
+            "markupLutSupport": true
+          }
+        },
+        {
+          "key": "LIGHT_MAKEUP_DANYAN",
+          "label": "淡颜",
+          "label_en": "Light",
+          "effKey": "light.makeup",
+          "valueType": 1,
+          "resPath": "lightMakeupRes.bundle/light_danyan",
+          "icon": "light_makeup_icon/light_danyan.png",
+          "extraInfo": {
+            "markupLutSupport": false
+          }
+        }
+      ]
+    },
+    "motion_2d": {
+      "category": "motion",
+      "categoryEnum": 3,
+      "label": "2D动效",
+      "label_en": "2D Motion",
+      "motionGroup": "2d",
+      "resPrefixMode": "slash",
+      "items": [
+        {
+          "key": "EFFECT_MOTION_2D_NONE",
+          "label": "无",
+          "label_en": "None",
+          "effKey": "naught",
+          "valueType": 0,
+          "resPath": "LightCore.bundle/template.json",
+          "icon": "beauty/none.png"
+        },
+        {
+          "key": "MOTION_TONGZHUANGGOU_260819",
+          "label": "桶装狗",
+          "label_en": "Bucket Dog",
+          "effKey": "video_tongzhuanggou_260819",
+          "valueType": 0,
+          "resPath": "2dMotionRes.bundle/video_tongzhuanggou_260819/template.json",
+          "icon": "motions_icon/video_tongzhuanggou_260819.png"
+        },
+        {
+          "key": "MOTION_SHEJIAO_TOUTOUXUEXI",
+          "label": "乖萌脸",
+          "label_en": "Cute Face",
+          "effKey": "video_shejiao_toutouxuexi",
+          "valueType": 0,
+          "resPath": "2dMotionRes.bundle/video_shejiao_toutouxuexi/template.json",
+          "icon": "motions_icon/video_shejiao_toutouxuexi.png"
+        },
+        {
+          "key": "MOTION_KAOLACHUSHI_260528",
+          "label": "考拉厨师",
+          "label_en": "Koala chef",
+          "effKey": "video_kaolachushi_260528",
+          "valueType": 0,
+          "resPath": "2dMotionRes.bundle/video_kaolachushi_260528/template.json",
+          "icon": "motions_icon/video_kaolachushi_260528.png"
+        },
+        {
+          "key": "MOTION_MAOMAOTOUXIANG_260528",
+          "label": "猫猫头像",
+          "label_en": "Cat profile picture",
+          "effKey": "video_maomaotouxiang_260528",
+          "valueType": 0,
+          "resPath": "2dMotionRes.bundle/video_maomaotouxiang_260528/template.json",
+          "icon": "motions_icon/video_maomaotouxiang_260528.png"
+        },
+        {
+          "key": "MOTION_TIANSHIGUANGHUAN_260528",
+          "label": "天使光环",
+          "label_en": "Angel halo",
+          "effKey": "video_tianshiguanghuan_260528",
+          "valueType": 0,
+          "resPath": "2dMotionRes.bundle/video_tianshiguanghuan_260528/template.json",
+          "icon": "motions_icon/video_tianshiguanghuan_260528.png"
+        },
+        {
+          "key": "MOTION_XIAOZHUWANOU_260528",
+          "label": "小猪玩偶",
+          "label_en": "Piggy plushie",
+          "effKey": "video_xiaozhuwanou_260528",
+          "valueType": 0,
+          "resPath": "2dMotionRes.bundle/video_xiaozhuwanou_260528/template.json",
+          "icon": "motions_icon/video_xiaozhuwanou_260528.png"
+        },
+        {
+          "key": "MOTION_TUTUJIANG",
+          "label": "兔兔酱",
+          "label_en": "Bunny 1",
+          "effKey": "video_tutujiang",
+          "valueType": 0,
+          "resPath": "2dMotionRes.bundle/video_tutujiang/template.json",
+          "icon": "motions_icon/video_tutujiang.png"
+        },
+        {
+          "key": "MOTION_YAOGUNYUE",
+          "label": "摇摇乐",
+          "label_en": "Shake",
+          "effKey": "video_yaogunyue",
+          "valueType": 0,
+          "resPath": "2dMotionRes.bundle/video_yaogunyue/template.json",
+          "icon": "motions_icon/video_yaogunyue.png"
+        },
+        {
+          "key": "MOTION_LIULEI_260528",
+          "label": "流泪",
+          "label_en": "Crying",
+          "effKey": "video_liulei_260528",
+          "valueType": 0,
+          "resPath": "2dMotionRes.bundle/video_liulei_260528/template.json",
+          "icon": "motions_icon/video_liulei_260528.png"
+        },
+        {
+          "key": "MOTION_BEILEIXIAOYANG",
+          "label": "贝雷小羊",
+          "label_en": "Bailey The Lamb",
+          "effKey": "video_beileixiaoyang",
+          "valueType": 0,
+          "resPath": "2dMotionRes.bundle/video_beileixiaoyang/template.json",
+          "icon": "motions_icon/video_beileixiaoyang.png"
+        },
+        {
+          "key": "MOTION_XIANGSUMAOERDUO",
+          "label": "像素猫耳",
+          "label_en": "Pixel Cat Ears",
+          "effKey": "video_XiangSuMaoErDuo",
+          "valueType": 0,
+          "resPath": "2dMotionRes.bundle/video_XiangSuMaoErDuo/template.json",
+          "icon": "motions_icon/video_XiangSuMaoErDuo.png"
+        },
+        {
+          "key": "MOTION_GOUTOU",
+          "label": "柯基",
+          "label_en": "Corgi",
+          "effKey": "video_GouTou",
+          "valueType": 0,
+          "resPath": "2dMotionRes.bundle/video_GouTou/template.json",
+          "icon": "motions_icon/video_GouTou.png"
+        },
+        {
+          "key": "MOTION_XIANGSUCANGSHU_260528",
+          "label": "像素仓鼠",
+          "label_en": "Pixel hamster",
+          "effKey": "video_xiangsucangshu_260528",
+          "valueType": 0,
+          "resPath": "2dMotionRes.bundle/video_xiangsucangshu_260528/template.json",
+          "icon": "motions_icon/video_xiangsucangshu_260528.png"
+        },
+        {
+          "key": "MOTION_KEAIXIAOZHU_260819",
+          "label": "粉色猪头",
+          "label_en": "Cute Piggy",
+          "effKey": "video_keaixiaozhu_260819",
+          "valueType": 0,
+          "resPath": "2dMotionRes.bundle/video_keaixiaozhu_260819/template.json",
+          "icon": "motions_icon/video_keaixiaozhu_260819.png"
+        },
+        {
+          "key": "MOTION_LANSEHUDIE_260528",
+          "label": "蓝色蝴蝶",
+          "label_en": "Blue butterfly",
+          "effKey": "video_lansehudie_260528",
+          "valueType": 0,
+          "resPath": "2dMotionRes.bundle/video_lansehudie_260528/template.json",
+          "icon": "motions_icon/video_lansehudie_260528.png"
+        },
+        {
+          "key": "MOTION_STAREAR",
+          "label": "闪光猫咪",
+          "label_en": "Glitter Cat",
+          "effKey": "video_starear",
+          "valueType": 0,
+          "resPath": "2dMotionRes.bundle/video_starear/template.json",
+          "icon": "motions_icon/video_starear.png"
+        },
+        {
+          "key": "MOTION_TE_AIXINZHUANGSHI",
+          "label": "爱心装饰",
+          "label_en": "Love Decoration",
+          "effKey": "video_te_aixinzhuangshi",
+          "valueType": 0,
+          "resPath": "2dMotionRes.bundle/video_te_aixinzhuangshi/template.json",
+          "icon": "motions_icon/video_te_aixinzhuangshi.png"
+        },
+        {
+          "key": "MOTION_XIAOXIONG_260528",
+          "label": "小熊",
+          "label_en": "Little bear",
+          "effKey": "video_xiaoxiong_260528",
+          "valueType": 0,
+          "resPath": "2dMotionRes.bundle/video_xiaoxiong_260528/template.json",
+          "icon": "motions_icon/video_xiaoxiong_260528.png"
+        },
+        {
+          "key": "MOTION_LOVELY_260528",
+          "label": "可爱表情",
+          "label_en": "Cute expression",
+          "effKey": "video_lovely_260528",
+          "valueType": 0,
+          "resPath": "2dMotionRes.bundle/video_lovely_260528/template.json",
+          "icon": "motions_icon/video_lovely_260528.png"
+        },
+        {
+          "key": "MOTION_NONGMINFANGZHUANG_260819",
+          "label": "叫地主",
+          "label_en": "Farmer Makeup Look",
+          "effKey": "video_nongminfangzhuang_260819",
+          "valueType": 0,
+          "resPath": "2dMotionRes.bundle/video_nongminfangzhuang_260819/template.json",
+          "icon": "motions_icon/video_nongminfangzhuang_260819.png"
+        },
+        {
+          "key": "MOTION_TONGHUALIAN",
+          "label": "动漫脸",
+          "label_en": "Anime Face",
+          "effKey": "video_tonghualian",
+          "valueType": 0,
+          "resPath": "2dMotionRes.bundle/video_tonghualian/template.json",
+          "icon": "motions_icon/video_tonghualian.png"
+        },
+        {
+          "key": "MOTION_KONGBUTEXIAOTIEZI",
+          "label": "恐怖夜",
+          "label_en": "Night of Terror",
+          "effKey": "video_KongBuTeXiaoTieZi",
+          "valueType": 0,
+          "resPath": "2dMotionRes.bundle/video_KongBuTeXiaoTieZi/template.json",
+          "icon": "motions_icon/video_KongBuTeXiaoTieZi.png"
+        },
+        {
+          "key": "MOTION_RWFGH_ZISEYANJING",
+          "label": "阳光少女",
+          "label_en": "Sunshine Girl",
+          "effKey": "video_RWFGH_ziseyanjing",
+          "valueType": 0,
+          "resPath": "2dMotionRes.bundle/video_RWFGH_ziseyanjing/template.json",
+          "icon": "motions_icon/video_RWFGH_ziseyanjing.png"
+        },
+        {
+          "key": "MOTION_EMV_GAN_HUDEIJIE",
+          "label": "恶女",
+          "label_en": "Villain",
+          "effKey": "video_emv_gan_hudeijie",
+          "valueType": 0,
+          "resPath": "2dMotionRes.bundle/video_emv_gan_hudeijie/template.json",
+          "icon": "motions_icon/video_emv_gan_hudeijie.png"
+        },
+        {
+          "key": "MOTION_GAN_SHENGQI",
+          "label": "太生气了",
+          "label_en": "So angry",
+          "effKey": "video_gan_ShengQi",
+          "valueType": 0,
+          "resPath": "2dMotionRes.bundle/video_gan_ShengQi/template.json",
+          "icon": "motions_icon/video_gan_ShengQi.png"
+        }
+      ]
+    },
+    "motion_3d": {
+      "category": "motion",
+      "categoryEnum": 3,
+      "label": "3D动效",
+      "label_en": "3D Motion",
+      "motionGroup": "3d",
+      "resPrefixMode": "slash",
+      "items": [
+        {
+          "key": "EFFECT_MOTION_3D_NONE",
+          "label": "无",
+          "label_en": "None",
+          "effKey": "naught",
+          "valueType": 0,
+          "resPath": "LightCore.bundle/template.json",
+          "icon": "beauty/none.png"
+        },
+        {
+          "key": "MOTION_HANBAO",
+          "label": "汉堡",
+          "label_en": "Hamburger",
+          "effKey": "video_hanbao",
+          "valueType": 0,
+          "resPath": "3dMotionRes.bundle/video_hanbao/template.json",
+          "icon": "motions_icon/video_hanbao.png"
+        },
+        {
+          "key": "MOTION_3D_YOULINGCHUANGDAN_0410SC",
+          "label": "幽灵床单",
+          "label_en": "Ghost sheet",
+          "effKey": "video_3D_youlingchuangdan_0410sc",
+          "valueType": 0,
+          "resPath": "3dMotionRes.bundle/video_3D_youlingchuangdan_0410sc/template.json",
+          "icon": "motions_icon/video_3D_youlingchuangdan_0410sc.png"
+        },
+        {
+          "key": "MOTION_DONGBEIDAMIANAO",
+          "label": "东北大棉袄",
+          "label_en": "Dongbei",
+          "effKey": "video_dongbeidamianao",
+          "valueType": 0,
+          "resPath": "3dMotionRes.bundle/video_dongbeidamianao/template.json",
+          "icon": "motions_icon/video_dongbeidamianao.png"
+        },
+        {
+          "key": "MOTION_XIAOMAO",
+          "label": "飞天猫咪",
+          "label_en": "Flying Cat",
+          "effKey": "video_xiaomao",
+          "valueType": 0,
+          "resPath": "3dMotionRes.bundle/video_xiaomao/template.json",
+          "icon": "motions_icon/video_xiaomao.png"
+        },
+        {
+          "key": "MOTION_XIAOZHU",
+          "label": "粉色小猪",
+          "label_en": "Pink Pig",
+          "effKey": "video_xiaozhu",
+          "valueType": 0,
+          "resPath": "3dMotionRes.bundle/video_xiaozhu/template.json",
+          "icon": "motions_icon/video_xiaozhu.png"
+        },
+        {
+          "key": "MOTION_TUDOU_261110",
+          "label": "圆脸土豆",
+          "label_en": "Round-faced Potato",
+          "effKey": "video_TuDou_261110",
+          "valueType": 0,
+          "resPath": "3dMotionRes.bundle/video_TuDou_261110/template.json",
+          "icon": "motions_icon/video_TuDou_261110.png"
+        },
+        {
+          "key": "MOTION_XINGXINGZHUANQUAN",
+          "label": "星星光环",
+          "label_en": "Star Halo",
+          "effKey": "video_XingXingZhuanQuan",
+          "valueType": 0,
+          "resPath": "3dMotionRes.bundle/video_XingXingZhuanQuan/template.json",
+          "icon": "motions_icon/video_XingXingZhuanQuan.png"
+        },
+        {
+          "key": "MOTION_PANDAHEAD",
+          "label": "熊猫头套",
+          "label_en": "Panda Hood",
+          "effKey": "video_PandaHead",
+          "valueType": 0,
+          "resPath": "3dMotionRes.bundle/video_PandaHead/template.json",
+          "icon": "motions_icon/video_PandaHead.png"
+        },
+        {
+          "key": "MOTION_FAQIAXIAOGOU_GENSUI",
+          "label": "发卡小狗",
+          "label_en": "Puppy",
+          "effKey": "video_faqiaxiaogou-gensui",
+          "valueType": 0,
+          "resPath": "3dMotionRes.bundle/video_faqiaxiaogou-gensui/template.json",
+          "icon": "motions_icon/video_faqiaxiaogou-gensui.png"
+        },
+        {
+          "key": "MOTION_DIEJIA_TE_MOGUTOU1",
+          "label": "蘑菇头",
+          "label_en": "Mushroom",
+          "effKey": "video_diejia_te_mogutou1",
+          "valueType": 0,
+          "resPath": "3dMotionRes.bundle/video_diejia_te_mogutou1/template.json",
+          "icon": "motions_icon/video_diejia_te_mogutou1.png"
+        },
+        {
+          "key": "MOTION_DIEJIA_XIAOYANGTOUTAO",
+          "label": "小羊头套",
+          "label_en": "Lamb",
+          "effKey": "video_diejia_xiaoyangtoutao",
+          "valueType": 0,
+          "resPath": "3dMotionRes.bundle/video_diejia_xiaoyangtoutao/template.json",
+          "icon": "motions_icon/video_diejia_xiaoyangtoutao.png"
+        },
+        {
+          "key": "MOTION_XIAOQINGXINHUADUO_GENSUI",
+          "label": "耳边花朵",
+          "label_en": "Ear Flowers",
+          "effKey": "video_xiaoqingxinhuaduo-gensui",
+          "valueType": 0,
+          "resPath": "3dMotionRes.bundle/video_xiaoqingxinhuaduo-gensui/template.json",
+          "icon": "motions_icon/video_xiaoqingxinhuaduo-gensui.png"
+        },
+        {
+          "key": "MOTION_GANFAMAOYANJING",
+          "label": "时尚浴帽",
+          "label_en": "shower cap",
+          "effKey": "video_ganfamaoyanjing",
+          "valueType": 0,
+          "resPath": "3dMotionRes.bundle/video_ganfamaoyanjing/template.json",
+          "icon": "motions_icon/video_ganfamaoyanjing.png"
+        },
+        {
+          "key": "MOTION_3D_MIAOZUTOUSHI_0418SC",
+          "label": "民族银冠",
+          "label_en": "Ethnic headpiece",
+          "effKey": "video_3D_miaozutoushi_0418sc",
+          "valueType": 0,
+          "resPath": "3dMotionRes.bundle/video_3D_miaozutoushi_0418sc/template.json",
+          "icon": "motions_icon/video_3D_miaozutoushi_0418sc.png"
+        },
+        {
+          "key": "MOTION_MAOXINVHAI",
+          "label": "猫系女孩",
+          "label_en": "Kitty Girl",
+          "effKey": "video_maoxinvhai",
+          "valueType": 0,
+          "resPath": "3dMotionRes.bundle/video_maoxinvhai/template.json",
+          "icon": "motions_icon/video_maoxinvhai.png"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,614 @@
+{
+ "initialized": true,
+ "version": 2,
+ "object_tree_root": {
+  "id": 0,
+  "name": "美容型捏脸",
+  "children": [],
+  "enabled": true,
+  "version": 0,
+  "components": [
+   {
+    "type": "ScreenTransform",
+    "position": {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    "rotation": {
+     "x": 0,
+     "y": 0,
+     "z": 0,
+     "w": 1
+    },
+    "scale": {
+     "x": 1,
+     "y": 1,
+     "z": 1,
+     "eKeepRatio": true
+    },
+    "eEuler": {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    "anchor": {
+     "left": 0,
+     "right": 0,
+     "top": 0,
+     "bottom": 0
+    },
+    "offset": {
+     "left": -360,
+     "right": 360,
+     "top": 640,
+     "bottom": -640
+    },
+    "pivot": {
+     "x": 0,
+     "y": 0
+    },
+    "ePinToEdge": 0,
+    "eFixSize": 3,
+    "eEditingMode": 0,
+    "eKeepRatio": true,
+    "objectEnabled": true,
+    "enabled": true,
+    "entityId": 0,
+    "componentID": 0,
+    "level": 1
+   },
+   {
+    "cheekboneThin": 0,
+    "chin": 1,
+    "componentID": 0,
+    "editMode": true,
+    "enabled": true,
+    "enlargeEye": 1,
+    "entityId": 0,
+    "eyeAngle": 0,
+    "eyeDistance": 0,
+    "faceJaw": 0.2,
+    "facejaw": 0,
+    "foreHead": 0,
+    "height": 2048,
+    "lastPoints": [],
+    "level": 4,
+    "mouthHeight": 0,
+    "mouthPosition": 1,
+    "mouthSize": 0,
+    "mouthWidth": 0,
+    "noseHeight": -0.5,
+    "noseSize": 0.6000000000000001,
+    "noseWing": 0,
+    "overallFactor": 1,
+    "pinchFaceEnabled": true,
+    "points": [
+     {
+      "fixed": false,
+      "positionX": 365,
+      "positionY": 975
+     },
+     {
+      "fixed": false,
+      "positionX": 397,
+      "positionY": 1171
+     },
+     {
+      "fixed": false,
+      "positionX": 457,
+      "positionY": 1323
+     },
+     {
+      "fixed": false,
+      "positionX": 559,
+      "positionY": 1446
+     },
+     {
+      "fixed": false,
+      "positionX": 623,
+      "positionY": 1491
+     },
+     {
+      "fixed": true,
+      "positionX": 768,
+      "positionY": 1538
+     },
+     {
+      "fixed": false,
+      "positionX": 913,
+      "positionY": 1491
+     },
+     {
+      "fixed": false,
+      "positionX": 977,
+      "positionY": 1446
+     },
+     {
+      "fixed": false,
+      "positionX": 1079,
+      "positionY": 1323
+     },
+     {
+      "fixed": false,
+      "positionX": 1139,
+      "positionY": 1171
+     },
+     {
+      "fixed": false,
+      "positionX": 1171,
+      "positionY": 975
+     },
+     {
+      "fixed": true,
+      "positionX": 420,
+      "positionY": 855
+     },
+     {
+      "fixed": false,
+      "positionX": 506,
+      "positionY": 843
+     },
+     {
+      "fixed": false,
+      "positionX": 700,
+      "positionY": 864
+     },
+     {
+      "fixed": true,
+      "positionX": 499,
+      "positionY": 806
+     },
+     {
+      "fixed": true,
+      "positionX": 1116,
+      "positionY": 855
+     },
+     {
+      "fixed": false,
+      "positionX": 1030,
+      "positionY": 843
+     },
+     {
+      "fixed": false,
+      "positionX": 836,
+      "positionY": 864
+     },
+     {
+      "fixed": true,
+      "positionX": 1037,
+      "positionY": 806
+     },
+     {
+      "fixed": true,
+      "positionX": 512,
+      "positionY": 939
+     },
+     {
+      "fixed": false,
+      "positionX": 544,
+      "positionY": 962
+     },
+     {
+      "fixed": false,
+      "positionX": 582,
+      "positionY": 971
+     },
+     {
+      "fixed": false,
+      "positionX": 623,
+      "positionY": 969
+     },
+     {
+      "fixed": false,
+      "positionX": 666,
+      "positionY": 966
+     },
+     {
+      "fixed": false,
+      "positionX": 634,
+      "positionY": 926
+     },
+     {
+      "fixed": false,
+      "positionX": 595,
+      "positionY": 907
+     },
+     {
+      "fixed": false,
+      "positionX": 550,
+      "positionY": 913
+     },
+     {
+      "fixed": true,
+      "positionX": 1024,
+      "positionY": 939
+     },
+     {
+      "fixed": false,
+      "positionX": 992,
+      "positionY": 962
+     },
+     {
+      "fixed": false,
+      "positionX": 954,
+      "positionY": 971
+     },
+     {
+      "fixed": false,
+      "positionX": 913,
+      "positionY": 969
+     },
+     {
+      "fixed": false,
+      "positionX": 870,
+      "positionY": 966
+     },
+     {
+      "fixed": false,
+      "positionX": 902,
+      "positionY": 926
+     },
+     {
+      "fixed": false,
+      "positionX": 941,
+      "positionY": 907
+     },
+     {
+      "fixed": false,
+      "positionX": 986,
+      "positionY": 913
+     },
+     {
+      "fixed": false,
+      "positionX": 719,
+      "positionY": 966
+     },
+     {
+      "fixed": false,
+      "positionX": 708,
+      "positionY": 1092
+     },
+     {
+      "fixed": false,
+      "positionX": 661,
+      "positionY": 1188
+     },
+     {
+      "fixed": false,
+      "positionX": 704,
+      "positionY": 1210
+     },
+     {
+      "fixed": false,
+      "positionX": 768,
+      "positionY": 1218
+     },
+     {
+      "fixed": false,
+      "positionX": 832,
+      "positionY": 1210
+     },
+     {
+      "fixed": false,
+      "positionX": 875,
+      "positionY": 1188
+     },
+     {
+      "fixed": false,
+      "positionX": 828,
+      "positionY": 1092
+     },
+     {
+      "fixed": false,
+      "positionX": 817,
+      "positionY": 966
+     },
+     {
+      "fixed": false,
+      "positionX": 768,
+      "positionY": 1148
+     },
+     {
+      "fixed": true,
+      "positionX": 612,
+      "positionY": 1295
+     },
+     {
+      "fixed": true,
+      "positionX": 924,
+      "positionY": 1295
+     },
+     {
+      "fixed": false,
+      "positionX": 768,
+      "positionY": 1404
+     },
+     {
+      "fixed": false,
+      "positionX": 847,
+      "positionY": 1331
+     },
+     {
+      "fixed": false,
+      "positionX": 768,
+      "positionY": 1348
+     },
+     {
+      "fixed": false,
+      "positionX": 689,
+      "positionY": 1331
+     },
+     {
+      "fixed": false,
+      "positionX": 666,
+      "positionY": 1286
+     },
+     {
+      "fixed": false,
+      "positionX": 723,
+      "positionY": 1278
+     },
+     {
+      "fixed": false,
+      "positionX": 813,
+      "positionY": 1278
+     },
+     {
+      "fixed": false,
+      "positionX": 870,
+      "positionY": 1286
+     },
+     {
+      "fixed": false,
+      "positionX": 845,
+      "positionY": 1310
+     },
+     {
+      "fixed": false,
+      "positionX": 768,
+      "positionY": 1316
+     },
+     {
+      "fixed": false,
+      "positionX": 691,
+      "positionY": 1310
+     },
+     {
+      "fixed": false,
+      "positionX": 768,
+      "positionY": 966
+     },
+     {
+      "fixed": true,
+      "positionX": 768,
+      "positionY": 864
+     },
+     {
+      "fixed": false,
+      "positionX": 580,
+      "positionY": 550
+     },
+     {
+      "fixed": false,
+      "positionX": 956,
+      "positionY": 550
+     },
+     {
+      "fixed": false,
+      "positionX": 768,
+      "positionY": 538
+     },
+     {
+      "fixed": false,
+      "positionX": 418,
+      "positionY": 655
+     },
+     {
+      "fixed": false,
+      "positionX": 1118,
+      "positionY": 655
+     },
+     {
+      "fixed": true,
+      "positionX": 529,
+      "positionY": 1148
+     },
+     {
+      "fixed": true,
+      "positionX": 1007,
+      "positionY": 1148
+     },
+     {
+      "fixed": false,
+      "positionX": 591,
+      "positionY": 1350
+     },
+     {
+      "fixed": false,
+      "positionX": 945,
+      "positionY": 1350
+     },
+     {
+      "fixed": false,
+      "positionX": 768,
+      "positionY": 1056
+     },
+     {
+      "fixed": true,
+      "positionX": 670,
+      "positionY": 683
+     },
+     {
+      "fixed": true,
+      "positionX": 866,
+      "positionY": 683
+     },
+     {
+      "fixed": false,
+      "positionX": 559,
+      "positionY": 721
+     },
+     {
+      "fixed": false,
+      "positionX": 977,
+      "positionY": 721
+     },
+     {
+      "fixed": true,
+      "positionX": 674,
+      "positionY": 1372
+     },
+     {
+      "fixed": true,
+      "positionX": 862,
+      "positionY": 1372
+     },
+     {
+      "fixed": false,
+      "positionX": 768,
+      "positionY": 1278
+     },
+     {
+      "fixed": false,
+      "positionX": 657,
+      "positionY": 1412
+     },
+     {
+      "fixed": false,
+      "positionX": 879,
+      "positionY": 1412
+     },
+     {
+      "fixed": false,
+      "positionX": 768,
+      "positionY": 1449
+     },
+     {
+      "fixed": false,
+      "positionX": 378,
+      "positionY": 1094
+     },
+     {
+      "fixed": false,
+      "positionX": 416,
+      "positionY": 1248
+     },
+     {
+      "fixed": false,
+      "positionX": 497,
+      "positionY": 1385
+     },
+     {
+      "fixed": false,
+      "positionX": 437,
+      "positionY": 956
+     },
+     {
+      "fixed": false,
+      "positionX": 454,
+      "positionY": 1054
+     },
+     {
+      "fixed": false,
+      "positionX": 1158,
+      "positionY": 1094
+     },
+     {
+      "fixed": false,
+      "positionX": 1120,
+      "positionY": 1248
+     },
+     {
+      "fixed": false,
+      "positionX": 1039,
+      "positionY": 1385
+     },
+     {
+      "fixed": false,
+      "positionX": 1099,
+      "positionY": 956
+     },
+     {
+      "fixed": false,
+      "positionX": 1082,
+      "positionY": 1054
+     },
+     {
+      "fixed": false,
+      "positionX": 361,
+      "positionY": 890
+     },
+     {
+      "fixed": false,
+      "positionX": 1175,
+      "positionY": 890
+     },
+     {
+      "fixed": false,
+      "positionX": 420,
+      "positionY": 787
+     },
+     {
+      "fixed": false,
+      "positionX": 1116,
+      "positionY": 787
+     }
+    ],
+    "strength": 100,
+    "stretchEnabled": true,
+    "symmetry": true,
+    "thinFace": 0,
+    "type": "FacialReform",
+    "vFace": 0,
+    "version": 44,
+    "width": 1536
+   },
+   {
+    "alignPoints": [
+     64
+    ],
+    "scalePivotPoint1": 0,
+    "scalePivotPoint2": 18,
+    "faceIndex": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "isRefine": true,
+    "isWaitFirstFrameDetect": false,
+    "isAllFrameFaceDetect": false,
+    "xAxisTrack": true,
+    "yAxisTrack": true,
+    "xAxisRotateTrack": true,
+    "yAxisRotateTrack": true,
+    "zAxisRotateTrack": true,
+    "xAxisScale": true,
+    "yAxisScale": true,
+    "genderBinding": "",
+    "zOffset": 0,
+    "type": "FaceTracking",
+    "enabled": true,
+    "entityId": 0,
+    "componentID": 0,
+    "level": 2
+   },
+   {
+    "type": "EntityIdentifier",
+    "name": "美容型捏脸",
+    "id": 77,
+    "componentID": 0,
+    "entityId": 0
+   },
+   {
+    "guid": "3abd00a8-1c0d-40e8-b66c-3a37ebd6092e",
+    "type": "PrefabEntityShadow",
+    "enabled": true
+   }
+  ],
+  "parentId": 17
+ },
+ "resources": []
+}

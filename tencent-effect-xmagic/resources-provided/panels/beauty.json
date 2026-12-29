@@ -1,0 +1,21 @@
+{
+  "category": "beauty",
+  "categoryEnum": 0,
+  "label": "美颜",
+  "label_en": "Beauty",
+  "items": [
+    { "key": "BEAUTY_WHITEN_0", "label": "美白/靓白", "label_en": "Brighten/Bright", "effKey": "beauty.lutFoundationAlpha0", "valueType": 1, "icon": "beauty/beauty_whiten_liangbai.png" },
+    { "key": "BEAUTY_WHITEN", "label": "美白/自然", "label_en": "Brighten/Natural", "effKey": "beauty.lutFoundationAlpha", "valueType": 1, "icon": "beauty/beauty_whiten.png" },
+    { "key": "BEAUTY_WHITEN_2", "label": "美白/粉白", "label_en": "Brighten/PinkishWhite", "effKey": "beauty.lutFoundationAlpha2", "valueType": 1, "icon": "beauty/beauty_whiten.png" },
+    { "key": "BEAUTY_WHITEN_3", "label": "美白/冷白", "label_en": "Brighten/CoolWhite", "effKey": "beauty.lutFoundationAlpha3", "valueType": 1, "icon": "beauty/beauty_whiten.png" },
+    { "key": "BEAUTY_BLACK_1", "label": "美黑", "label_en": "Tan", "effKey": "beauty.lutBlackAlpha1", "valueType": 1, "icon": "beauty/beauty_black_01.png" },
+    { "key": "BEAUTY_BLACK_2", "label": "小麦色", "label_en": "Wheat", "effKey": "beauty.lutBlackAlpha2", "valueType": 1, "icon": "beauty/beauty_black_wheat.png" },
+    { "key": "BEAUTY_SMOOTH", "label": "磨皮/幼龄", "label_en": "Smooth/Young", "effKey": "smooth.smooth", "valueType": 1, "icon": "beauty/beauty_smooth.png" },
+    { "key": "BEAUTY_SMOOTH_2", "label": "磨皮/质感", "label_en": "Smooth/Texture", "effKey": "smooth.smooth2", "valueType": 1, "icon": "beauty/beauty_smooth.png" },
+    { "key": "BEAUTY_SMOOTH_3", "label": "磨皮/真实", "label_en": "Smooth/Realistic", "effKey": "smooth.smooth3", "valueType": 1, "icon": "beauty/beauty_smooth.png" },
+    { "key": "BEAUTY_SMOOTH_4", "label": "磨皮/经典", "label_en": "Smooth/Classic", "effKey": "smooth.smooth4", "valueType": 1, "icon": "beauty/beauty_smooth.png" },
+    { "key": "BEAUTY_FACE_SKIN_RETOUCH", "label": "AI美肌", "label_en": "AI Beauty Skin", "effKey": "beauty.skinRetouch", "valueType": 1, "icon": "beauty/beauty_smooth_gan.png" },
+    { "key": "BEAUTY_SKIN_HIGHLIGHT", "label": "皮肤高光", "label_en": "Skin Highlight", "effKey": "beauty.skinHighlight", "valueType": 1, "icon": "beauty/beauty_skin_highlight.png" },
+    { "key": "BEAUTY_ROSY", "label": "红润", "label_en": "Rosy skin", "effKey": "smooth.rosy", "valueType": 1, "icon": "beauty/beauty_ruddy.png" }
+  ]
+}

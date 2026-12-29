@@ -1,0 +1,51 @@
+{
+    "id": "style_child",
+    "imageSize": [320, 320],
+    "modelName": "tiny16_grid_smooth_nomask_glasses_alien_epoch174.4k_320",
+    "libraryPath": "gan",
+    "faceExpandFactor": 1.428,
+    "faceCropType": 1,
+    "textureMaterials":["mattenew_320.png"],
+    "cropBorderColorRGBA":"#00000000",
+    "outputRenderTargets":["gan_warptexture"],
+    "preprocess":{
+        "function":"gy_gan_age_style_preprocess",
+        "scale": [
+            2,
+            2,
+            2,
+            0
+        ],
+        "bias": [
+            -1,
+            -1,
+            -1,
+            0
+        ]
+    },
+    "postprocess": {
+        "blobNames": [
+            "output_array1",
+            "output_array2"
+        ],
+        "function": "gy_gan_age_postGLWarp",
+        "scale": [
+            0.5,
+            0.5,
+            0.5,
+            1
+        ],
+        "bias": [
+            0.5,
+            0.5,
+            0.5,
+            0
+        ]
+    },
+    "postRender": {
+        "faceRectFeatherMask": 1
+    },
+    "warp":{
+        "inputRenderTarget":"gan_warptexture"
+    }
+}

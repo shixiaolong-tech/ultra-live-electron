@@ -1,0 +1,295 @@
+{
+   "componentLevel": 280,
+   "madeIn": "LightStudio",
+   "root": {
+      "id": 1,
+      "name": "自定义模板",
+      "children": [
+         {
+            "id": 17,
+            "name": "用户素材",
+            "children": [],
+            "enabled": true,
+            "version": 0,
+            "components": [
+               {
+                  "type": "ScreenTransform",
+                  "position": {
+                     "x": 0,
+                     "y": 0,
+                     "z": 0
+                  },
+                  "rotation": {
+                     "x": 0,
+                     "y": 0,
+                     "z": 0,
+                     "w": 1
+                  },
+                  "scale": {
+                     "x": 1,
+                     "y": 1,
+                     "z": 1,
+                     "eKeepRatio": true
+                  },
+                  "eEuler": {
+                     "x": 0,
+                     "y": 0,
+                     "z": 0
+                  },
+                  "anchor": {
+                     "top": 1,
+                     "bottom": -1,
+                     "left": -1,
+                     "right": 1
+                  },
+                  "offset": {
+                     "top": 0,
+                     "bottom": 0,
+                     "left": 0,
+                     "right": 0
+                  },
+                  "pivot": {
+                     "x": 0,
+                     "y": 0
+                  },
+                  "ePinToEdge": 15,
+                  "eFixSize": 0,
+                  "eEditingMode": 1,
+                  "eKeepRatio": true,
+                  "objectEnabled": true,
+                  "enabled": true,
+                  "entityId": 17,
+                  "componentID": 17001,
+                  "level": 1
+               },
+               {
+                  "backgroundColor": "#1F1F1Fff",
+                  "backgroundFillMode": 1,
+                  "componentID": 17002,
+                  "enabled": true,
+                  "entityId": 17,
+                  "fillScale": 0,
+                  "fixedBackground": false,
+                  "imageEffect": false,
+                  "level": 1,
+                  "scaleMode": 2,
+                  "size": {
+                     "height": 1280,
+                     "width": 720
+                  },
+                  "speed": 1,
+                  "src": "videoSource",
+                  "type": "MultiMedia",
+                  "version": 14,
+                  "volume": 1,
+                  "volumeEffects": [],
+                  "imageDurations": {
+                     "maxDuration": 5000000,
+                     "minDuration": 4000000
+                  },
+                  "maxSourceCount": 10,
+                  "minDuration": 1000000,
+                  "minSourceCount": 0
+               },
+               {
+                  "type": "EntityIdentifier",
+                  "name": "用户素材",
+                  "id": 17,
+                  "enabled": true
+               }
+            ]
+         }
+      ],
+      "components": [
+         {
+            "anchor": {
+               "bottom": -1,
+               "left": -1,
+               "right": 1,
+               "top": 1
+            },
+            "offset": {
+               "bottom": 0,
+               "left": 0,
+               "right": 0,
+               "top": 0
+            },
+            "pivot": {
+               "x": 0,
+               "y": 0
+            },
+            "ePinToEdge": 15,
+            "eFixSize": 0,
+            "eEditingMode": 1,
+            "position": {
+               "x": 0,
+               "y": 0,
+               "z": 0
+            },
+            "scale": {
+               "x": 1,
+               "y": 1,
+               "z": 1
+            },
+            "rotation": {
+               "w": 1,
+               "x": 0,
+               "y": 0,
+               "z": 0
+            },
+            "entityId": 1,
+            "componentID": 1001,
+            "type": "ScreenTransform",
+            "enabled": true,
+            "version": 16,
+            "level": 1,
+            "objectEnabled": true
+         },
+         {
+            "componentID": 1002,
+            "entityId": 1,
+            "type": "ExtraSetting",
+            "enabled": true,
+            "version": 1,
+            "enableRotation": true,
+            "resetWhenStartRecord": true,
+            "defaultCameraPosition": 0,
+            "supportCameraPosition": 0,
+            "sync3dRenderEnable": false,
+            "needVoiceDecibel": false,
+            "needAutoBeauty": false,
+            "enableDowngradeAsset": true,
+            "level": 4,
+            "requireAbility": []
+         },
+         {
+            "coverTime": 1000000,
+            "entityId": 1,
+            "type": "PreferredCoverTime",
+            "version": 2,
+            "enabled": true,
+            "componentID": 1003,
+            "level": 1
+         },
+         {
+            "enabled": true,
+            "entityId": 1,
+            "renderTargetKey": "RenderTarget",
+            "type": "Camera",
+            "version": 3,
+            "componentID": 1004,
+            "level": 2
+         },
+         {
+            "type": "EntityIdentifier",
+            "name": "自定义模板",
+            "id": 1,
+            "enabled": true
+         }
+      ],
+      "enabled": true,
+      "version": 0
+   },
+   "inputSources": {
+      "RenderTarget": {
+         "type": "RenderTarget",
+         "commandMap": {},
+         "inputColor": "#ffffffff",
+         "sizeType": 0,
+         "compatibilityMode": true,
+         "depthType": "DEPTH24",
+         "textureOptions": {
+            "wrapS": "REPEAT",
+            "wrapT": "REPEAT",
+            "magFilter": "NEAREST",
+            "minFilter": "NEAREST",
+            "sRGB": true,
+            "samplerType": "SAMPLER_2D"
+         },
+         "width": 0,
+         "height": 0,
+         "key": "RenderTarget",
+         "path": "RenderTarget.rdt",
+         "label": "RenderTarget.rdt",
+         "inputKey": "DeviceCameraTexture",
+         "input": "DeviceCameraTexture",
+         "level": 2
+      },
+      "DeviceCameraTexture": {
+         "type": "TextureData",
+         "commandMap": {},
+         "key": "DeviceCameraTexture",
+         "path": "DeviceCameraTexture.tex",
+         "label": "DeviceCameraTexture.tex",
+         "level": 2
+      },
+      "8e4c2b64-0e9b-4f8c-81b0-d2126cd74f0e": {
+         "type": "PAGFileData",
+         "commandMap": {},
+         "loopCount": 0,
+         "textureOptions": {
+            "wrapS": "REPEAT",
+            "wrapT": "REPEAT",
+            "magFilter": "LINEAR",
+            "minFilter": "LINEAR_MIPMAP_LINEAR",
+            "sRGB": false,
+            "mipmap": true,
+            "samplerType": "SAMPLER_2D"
+         },
+         "key": "8e4c2b64-0e9b-4f8c-81b0-d2126cd74f0e",
+         "label": "background-gaussian-portrait.pag",
+         "path": "background-gaussian-portrait.pag",
+         "duration": 15000000,
+         "timeRange": {
+            "startTime": 0,
+            "duration": 0
+         },
+         "level": 2,
+         "actualSize": 1934,
+         "resolution": {
+            "width": 720,
+            "height": 1280
+         },
+         "frameRate": 24,
+         "hasAudio": false,
+         "timeStretchMode": 2,
+         "videoAmount": 0
+      },
+      "2f38ecdd-01d4-44b7-8b3d-6e288fd44a73": {
+         "type": "folder",
+         "commandMap": {},
+         "key": "2f38ecdd-01d4-44b7-8b3d-6e288fd44a73",
+         "label": "root",
+         "path": "./",
+         "level": 2
+      }
+   },
+   "preset": {},
+   "properties": {
+      "layout": {
+         "width": 720,
+         "height": 1280
+      },
+      "boundsTrackerPlaceHolders": [],
+      "musicIDs": [],
+      "fonts": [],
+      "movieConfig": {
+         "sourceType": 2,
+         "minClipAssetCount": 1,
+         "maxClipAssetCount": 999,
+         "minImageDuration": 1000000,
+         "maxImageDuration": 10000000,
+         "minVideoDuration": 2000000,
+         "preferredCoverTime": 1000000,
+         "originVolume": 1,
+         "cropEvents": [
+            "SlowRhythmTrail"
+         ],
+         "imageCropSpace": 0,
+         "videoCropSpace": -1,
+         "disableEventsWhileTransition": true
+      },
+      "materialConfigs": [],
+      "resourceIDs": []
+   }
+}

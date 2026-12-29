@@ -9,6 +9,8 @@ const {
 } = require('electron');
 const { exec, spawn } = require('child_process');
 const path = require('path');
+const fs = require('fs');
+const { pathToFileURL } = require('url');
 const EventEmitter = require('events');
 
 const logPrefix = '[TUILiveKit.main]';
@@ -36,6 +38,41 @@ const coverWindowRelativeBounds = {
 
 const liveKitEmitter = new EventEmitter();
 let isQuitting = false;
+
+// ============== XMagic resource package (dev: project dir, prod: userData) ==============
+const XMAGIC_PACKAGE_ID = 's1-01-v1';
+const XMAGIC_DEV_RES_DIR = path.join(app.getAppPath(), 'tencent-effect-xmagic',
+  process.platform === 'darwin' ? 'resources-mac' : 'resources-win');
+const XMAGIC_PROD_RES_DIR = path.join(app.getPath('userData'), 'xmagic-res', XMAGIC_PACKAGE_ID);
+
+/**
+ * The library does not manage resources. The main process decides whether the
+ * package is present/valid and hands the parsed template plus path bases to the
+ * renderer. Production download/merge is owned by the app; until the package
+ * exists, this returns null and beauty stays disabled.
+ */
+function getXmagicConfig() {
+  const resDir = app.isPackaged ? XMAGIC_PROD_RES_DIR : XMAGIC_DEV_RES_DIR;
+  const templateFile = path.join(resDir, 'template.json');
+  if (!fs.existsSync(templateFile)) return null;
+  const template = JSON.parse(fs.readFileSync(templateFile, 'utf8'));
+  for (const bundle of template.coreBundles || []) {
+    if (!fs.existsSync(path.join(resDir, bundle))) return null;
+  }
+  const iconDir = path.join(resDir, 'beauty_panel', 'panel_icon');
+  return {
+    libBasePath: app.isPackaged
+      ? app.getAppPath()
+      : path.join(app.getAppPath(), 'node_modules', 'trtc-electron-plugin-xmagic'),
+    resBasePath: resDir,
+    // The dev page is http://localhost:8080 (devServer.static maps the icon
+    // directory); the packaged page is file:// and can load file:// icons.
+    iconBaseUrl: app.isPackaged
+      ? pathToFileURL(iconDir).href.replace(/\/$/, '') + '/'
+      : 'http://localhost:8080/xmagic-icons/',
+    template,
+  };
+}
 
 // ============== App Quit Race Condition Fix ==============
 // Handles the race condition when user quickly closes the window before
@@ -510,6 +547,7 @@ function bindIPCEvent() {
   ipcMain.handle('app-path', () => {
     return app.getAppPath();
   });
+  ipcMain.handle('xmagic-config', () => getXmagicConfig());
   ipcMain.handle('get-language', () => {
     return language;
   });
@@ -975,6 +1013,7 @@ function bindIPCEvent() {
 
 function unbindIPCMainEvent() {
   ipcMain.removeHandler('app-path');
+  ipcMain.removeHandler('xmagic-config');
   ipcMain.removeHandler('get-language');
   ipcMain.removeHandler('window-type');
   ipcMain.removeAllListeners('window-message'); // V2 IPC message router

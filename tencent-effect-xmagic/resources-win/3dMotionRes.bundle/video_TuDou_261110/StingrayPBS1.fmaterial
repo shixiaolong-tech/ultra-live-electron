@@ -1,0 +1,95 @@
+{
+    "renderState": {
+        "colorWrite": true,
+        "cullingMode": "BACK",
+        "depthCulling": true,
+        "depthWrite": true,
+        "doubleSided": false,
+        "maskThreshold": 0.5
+    },
+    "shaderResourceKey": "internal:lit_opaque",
+    "values": {
+        "aoEnableTexture": false,
+        "aoSamplingChannel": 0,
+        "aoStrength": 1,
+        "baseColorEnableTexture": true,
+        "baseColorFactor": [
+            1,
+            1,
+            1,
+            1
+        ],
+        "baseColorIndex": 0,
+        "baseColorMap": {
+            "uri": "540fd32a-c46c-41e0-8212-133ebb5bbca2"
+        },
+        "baseColorTexturePremultiplied": false,
+        "baseColorUvMatrix": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+        ],
+        "clearCoatEnableTexture": false,
+        "clearCoatFactor": 0,
+        "clearCoatNormalEnableTexture": false,
+        "clearCoatNormalScale": 0,
+        "clearCoatRoughnessEnableTexture": false,
+        "clearCoatRoughnessFactor": 0,
+        "emissiveEnableTexture": true,
+        "emissiveEnableTextureColorMultiply": false,
+        "emissiveFactor": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "emissiveStrength": 0.2,
+        "metallicFactor": 0,
+        "metallicRoughnessEnableTexture": true,
+        "metallicRoughnessIndex": 0,
+        "metallicRoughnessMap": {
+            "uri": "2d2d7ded-fea4-4c6d-a1b2-562b0eb601e2"
+        },
+        "metallicRoughnessUvMatrix": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+        ],
+        "metallicSamplingChannel": 2,
+        "normalEnableGReverse": false,
+        "normalEnableTexture": true,
+        "normalIndex": 0,
+        "normalMap": {
+            "uri": "844802c9-ec49-4c3a-91be-6517f8403ed6"
+        },
+        "normalScale": 1,
+        "normalUvMatrix": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+        ],
+        "roughnessFactor": 1,
+        "roughnessSamplingChannel": 1,
+        "emissiveMap": {
+            "uri": "540fd32a-c46c-41e0-8212-133ebb5bbca2"
+        }
+    }
+}

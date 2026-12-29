@@ -1,0 +1,346 @@
+{
+    "name": {
+        "zh": "动效",
+        "en": "Motions"
+    },
+    "downloadPath": "MotionRes/motions/",
+    "uiCategory": "MOTION",
+    "hasSubTitle": true,
+    "propertyList": [
+        {
+            "name": {
+                "zh": "贴纸",
+                "en": "Stickers"
+            },
+            "propertyList": [
+                {
+                    "name": {
+                        "zh": "无",
+                        "en": "None"
+                    },
+                    "icon": "beauty_panel/panel_icon/beauty/none.png"
+                },
+                {
+                    "name": {
+                        "zh": "桶装狗",
+                        "en": "Bucket Dog"
+                    },
+                    "icon": "beauty_panel/panel_icon/motions_icon/video_tongzhuanggou_260819.png",
+                    "resourceUri": "MotionRes/2dMotionRes/video_tongzhuanggou_260819"
+                },
+                {
+                    "name": {
+                        "zh": "乖萌脸",
+                        "en": "Cute Face"
+                    },
+                    "icon": "beauty_panel/panel_icon/motions_icon/video_shejiao_toutouxuexi.png",
+                    "resourceUri": "MotionRes/2dMotionRes/video_shejiao_toutouxuexi"
+                },
+                {
+                    "name": {
+                        "zh": "考拉厨师",
+                        "en": "Koala chef"
+                    },
+                    "icon": "beauty_panel/panel_icon/motions_icon/video_kaolachushi_260528.png",
+                    "resourceUri": "MotionRes/2dMotionRes/video_kaolachushi_260528"
+                },
+                {
+                    "name": {
+                        "zh": "猫猫头像",
+                        "en": "Cat profile picture"
+                    },
+                    "icon": "beauty_panel/panel_icon/motions_icon/video_maomaotouxiang_260528.png",
+                    "resourceUri": "MotionRes/2dMotionRes/video_maomaotouxiang_260528"
+                },
+                {
+                    "name": {
+                        "zh": "天使光环",
+                        "en": "Angel halo"
+                    },
+                    "icon": "beauty_panel/panel_icon/motions_icon/video_tianshiguanghuan_260528.png",
+                    "resourceUri": "MotionRes/2dMotionRes/video_tianshiguanghuan_260528"
+                },
+                {
+                    "name": {
+                        "zh": "小猪玩偶",
+                        "en": "Piggy plushie"
+                    },
+                    "icon": "beauty_panel/panel_icon/motions_icon/video_xiaozhuwanou_260528.png",
+                    "resourceUri": "MotionRes/2dMotionRes/video_xiaozhuwanou_260528"
+                },
+                {
+                    "name": {
+                        "zh": "兔兔酱",
+                        "en": "Bunny 1"
+                    },
+                    "icon": "beauty_panel/panel_icon/motions_icon/video_tutujiang.png",
+                    "resourceUri": "MotionRes/2dMotionRes/video_tutujiang"
+                },
+                {
+                    "name": {
+                        "zh": "摇摇乐",
+                        "en": "Shake"
+                    },
+                    "icon": "beauty_panel/panel_icon/motions_icon/video_yaogunyue.png",
+                    "resourceUri": "MotionRes/2dMotionRes/video_yaogunyue"
+                },
+                {
+                    "name": {
+                        "zh": "流泪",
+                        "en": "Crying"
+                    },
+                    "icon": "beauty_panel/panel_icon/motions_icon/video_liulei_260528.png",
+                    "resourceUri": "MotionRes/2dMotionRes/video_liulei_260528"
+                },
+                {
+                    "name": {
+                        "zh": "贝雷小羊",
+                        "en": "Bailey The Lamb"
+                    },
+                    "icon": "beauty_panel/panel_icon/motions_icon/video_beileixiaoyang.png",
+                    "resourceUri": "MotionRes/2dMotionRes/video_beileixiaoyang"
+                },
+                {
+                    "name": {
+                        "zh": "像素猫耳",
+                        "en": "Pixel Cat Ears"
+                    },
+                    "icon": "beauty_panel/panel_icon/motions_icon/video_XiangSuMaoErDuo.png",
+                    "resourceUri": "MotionRes/2dMotionRes/video_XiangSuMaoErDuo"
+                },
+                {
+                    "name": {
+                        "zh": "柯基",
+                        "en": "Corgi"
+                    },
+                    "icon": "beauty_panel/panel_icon/motions_icon/video_GouTou.png",
+                    "resourceUri": "MotionRes/2dMotionRes/video_GouTou"
+                },
+                {
+                    "name": {
+                        "zh": "像素仓鼠",
+                        "en": "Pixel hamster"
+                    },
+                    "icon": "beauty_panel/panel_icon/motions_icon/video_xiangsucangshu_260528.png",
+                    "resourceUri": "MotionRes/2dMotionRes/video_xiangsucangshu_260528"
+                },
+                {
+                    "name": {
+                        "zh": "粉色猪头",
+                        "en": "Cute Piggy"
+                    },
+                    "icon": "beauty_panel/panel_icon/motions_icon/video_keaixiaozhu_260819.png",
+                    "resourceUri": "MotionRes/2dMotionRes/video_keaixiaozhu_260819"
+                },
+                {
+                    "name": {
+                        "zh": "蓝色蝴蝶",
+                        "en": "Blue butterfly"
+                    },
+                    "icon": "beauty_panel/panel_icon/motions_icon/video_lansehudie_260528.png",
+                    "resourceUri": "MotionRes/2dMotionRes/video_lansehudie_260528"
+                },
+                {
+                    "name": {
+                        "zh": "闪光猫咪",
+                        "en": "Glitter Cat"
+                    },
+                    "icon": "beauty_panel/panel_icon/motions_icon/video_starear.png",
+                    "resourceUri": "MotionRes/2dMotionRes/video_starear"
+                },
+                {
+                    "name": {
+                        "zh": "爱心装饰",
+                        "en": "Love Decoration"
+                    },
+                    "icon": "beauty_panel/panel_icon/motions_icon/video_te_aixinzhuangshi.png",
+                    "resourceUri": "MotionRes/2dMotionRes/video_te_aixinzhuangshi"
+                },
+                {
+                    "name": {
+                        "zh": "小熊",
+                        "en": "Little bear"
+                    },
+                    "icon": "beauty_panel/panel_icon/motions_icon/video_xiaoxiong_260528.png",
+                    "resourceUri": "MotionRes/2dMotionRes/video_xiaoxiong_260528"
+                },
+                {
+                    "name": {
+                        "zh": "可爱表情",
+                        "en": "Cute expression"
+                    },
+                    "icon": "beauty_panel/panel_icon/motions_icon/video_lovely_260528.png",
+                    "resourceUri": "MotionRes/2dMotionRes/video_lovely_260528"
+                },
+                {
+                    "name": {
+                        "zh": "叫地主",
+                        "en": "Farmer Makeup Look"
+                    },
+                    "icon": "beauty_panel/panel_icon/motions_icon/video_nongminfangzhuang_260819.png",
+                    "resourceUri": "MotionRes/2dMotionRes/video_nongminfangzhuang_260819"
+                },
+                {
+                    "name": {
+                        "zh": "动漫脸",
+                        "en": "Anime Face"
+                    },
+                    "icon": "beauty_panel/panel_icon/motions_icon/video_tonghualian.png",
+                    "resourceUri": "MotionRes/2dMotionRes/video_tonghualian"
+                },
+                {
+                    "name": {
+                        "zh": "恐怖夜",
+                        "en": "Night of Terror"
+                    },
+                    "icon": "beauty_panel/panel_icon/motions_icon/video_KongBuTeXiaoTieZi.png",
+                    "resourceUri": "MotionRes/2dMotionRes/video_KongBuTeXiaoTieZi"
+                },
+                {
+                    "name": {
+                        "zh": "阳光少女",
+                        "en": "Sunshine Girl"
+                    },
+                    "icon": "beauty_panel/panel_icon/motions_icon/video_RWFGH_ziseyanjing.png",
+                    "resourceUri": "MotionRes/2dMotionRes/video_RWFGH_ziseyanjing"
+                },
+                {
+                    "name": {
+                        "zh": "恶女",
+                        "en": "Villain"
+                    },
+                    "icon": "beauty_panel/panel_icon/motions_icon/video_emv_gan_hudeijie.png",
+                    "resourceUri": "MotionRes/2dMotionRes/video_emv_gan_hudeijie"
+                },
+                {
+                    "name": {
+                        "zh": "太生气了",
+                        "en": "So angry"
+                    },
+                    "icon": "beauty_panel/panel_icon/motions_icon/video_gan_ShengQi.png",
+                    "resourceUri": "MotionRes/2dMotionRes/video_gan_ShengQi"
+                },
+                {
+                    "name": {
+                        "zh": "汉堡",
+                        "en": "Hamburger"
+                    },
+                    "icon": "beauty_panel/panel_icon/motions_icon/video_hanbao.png",
+                    "resourceUri": "MotionRes/3dMotionRes/video_hanbao"
+                },
+                {
+                    "name": {
+                        "zh": "幽灵床单",
+                        "en": "Ghost sheet"
+                    },
+                    "icon": "beauty_panel/panel_icon/motions_icon/video_3D_youlingchuangdan_0410sc.png",
+                    "resourceUri": "MotionRes/3dMotionRes/video_3D_youlingchuangdan_0410sc"
+                },
+                {
+                    "name": {
+                        "zh": "东北大棉袄",
+                        "en": "Dongbei"
+                    },
+                    "icon": "beauty_panel/panel_icon/motions_icon/video_dongbeidamianao.png",
+                    "resourceUri": "MotionRes/3dMotionRes/video_dongbeidamianao"
+                },
+                {
+                    "name": {
+                        "zh": "飞天猫咪",
+                        "en": "Flying Cat"
+                    },
+                    "icon": "beauty_panel/panel_icon/motions_icon/video_xiaomao.png",
+                    "resourceUri": "MotionRes/3dMotionRes/video_xiaomao"
+                },
+                {
+                    "name": {
+                        "zh": "粉色小猪",
+                        "en": "Pink Pig"
+                    },
+                    "icon": "beauty_panel/panel_icon/motions_icon/video_xiaozhu.png",
+                    "resourceUri": "MotionRes/3dMotionRes/video_xiaozhu"
+                },
+                {
+                    "name": {
+                        "zh": "圆脸土豆",
+                        "en": "Round-faced Potato"
+                    },
+                    "icon": "beauty_panel/panel_icon/motions_icon/video_TuDou_261110.png",
+                    "resourceUri": "MotionRes/3dMotionRes/video_TuDou_261110"
+                },
+                {
+                    "name": {
+                        "zh": "星星光环",
+                        "en": "Star Halo"
+                    },
+                    "icon": "beauty_panel/panel_icon/motions_icon/video_XingXingZhuanQuan.png",
+                    "resourceUri": "MotionRes/3dMotionRes/video_XingXingZhuanQuan"
+                },
+                {
+                    "name": {
+                        "zh": "熊猫头套",
+                        "en": "Panda Hood"
+                    },
+                    "icon": "beauty_panel/panel_icon/motions_icon/video_PandaHead.png",
+                    "resourceUri": "MotionRes/3dMotionRes/video_PandaHead"
+                },
+                {
+                    "name": {
+                        "zh": "发卡小狗",
+                        "en": "Puppy"
+                    },
+                    "icon": "beauty_panel/panel_icon/motions_icon/video_faqiaxiaogou-gensui.png",
+                    "resourceUri": "MotionRes/3dMotionRes/video_faqiaxiaogou-gensui"
+                },
+                {
+                    "name": {
+                        "zh": "蘑菇头",
+                        "en": "Mushroom"
+                    },
+                    "icon": "beauty_panel/panel_icon/motions_icon/video_diejia_te_mogutou1.png",
+                    "resourceUri": "MotionRes/3dMotionRes/video_diejia_te_mogutou1"
+                },
+                {
+                    "name": {
+                        "zh": "小羊头套",
+                        "en": "Lamb"
+                    },
+                    "icon": "beauty_panel/panel_icon/motions_icon/video_diejia_xiaoyangtoutao.png",
+                    "resourceUri": "MotionRes/3dMotionRes/video_diejia_xiaoyangtoutao"
+                },
+                {
+                    "name": {
+                        "zh": "耳边花朵",
+                        "en": "Ear Flowers"
+                    },
+                    "icon": "beauty_panel/panel_icon/motions_icon/video_xiaoqingxinhuaduo-gensui.png",
+                    "resourceUri": "MotionRes/3dMotionRes/video_xiaoqingxinhuaduo-gensui"
+                },
+                {
+                    "name": {
+                        "zh": "时尚浴帽",
+                        "en": "shower cap"
+                    },
+                    "icon": "beauty_panel/panel_icon/motions_icon/video_ganfamaoyanjing.png",
+                    "resourceUri": "MotionRes/3dMotionRes/video_ganfamaoyanjing"
+                },
+                {
+                    "name": {
+                        "zh": "民族银冠",
+                        "en": "Ethnic headpiece"
+                    },
+                    "icon": "beauty_panel/panel_icon/motions_icon/video_3D_miaozutoushi_0418sc.png",
+                    "resourceUri": "MotionRes/3dMotionRes/video_3D_miaozutoushi_0418sc"
+                },
+                {
+                    "name": {
+                        "zh": "猫系女孩",
+                        "en": "Kitty Girl"
+                    },
+                    "icon": "beauty_panel/panel_icon/motions_icon/video_maoxinvhai.png",
+                    "resourceUri": "MotionRes/3dMotionRes/video_maoxinvhai"
+                }
+            ]
+        }
+    ]
+}

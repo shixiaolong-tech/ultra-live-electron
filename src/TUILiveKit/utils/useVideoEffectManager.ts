@@ -1,6 +1,6 @@
 import TRTCCloud, { TRTCVideoPixelFormat, TRTCPluginType, TRTCPluginInfo, TRTCVideoProcessPluginOptions, } from 'trtc-electron-sdk';
 import trtcCloud from './trtcCloud';
-import { TRTCXmagicFactory, XmagicLicense, TRTCXmagicEffectProperty, hasEffectiveBeautyProperties } from './beauty';
+import { TRTCXmagicFactory, XmagicLicense, TRTCXmagicEffectProperty, hasEffectiveBeautyProperties, isBeautyResourceReady } from './beauty';
 import logger from '../utils/logger';
 
 export enum TUIVideoEffectEvents {
@@ -118,6 +118,9 @@ class TUIVideoEffectManager {
 
   async init() {
     if (!this.inited) {
+      // The app owns resource readiness; never create a native plugin with an
+      // incomplete resource package (createXmagic failure cannot be retried).
+      if (!isBeautyResourceReady()) return;
       if (videoEffectPluginManager) {
         videoEffectPluginManager.setPluginParams(TRTCPluginType.TRTCPluginTypeVideoProcess, {
           pixelFormat: TRTCVideoPixelFormat.TRTCVideoPixelFormat_I420,
@@ -140,6 +143,7 @@ class TUIVideoEffectManager {
     if (!this.inited) {
       await this.init();
     }
+    if (!this.inited) return;
 
     let plugin = this.beautyPluginMap.get(cameraId) || null;
     if (!plugin) {

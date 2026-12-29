@@ -1,0 +1,15 @@
+{
+  "category": "imageQuality",
+  "categoryEnum": 0,
+  "label": "画质",
+  "label_en": "Image Quality",
+  "items": [
+    { "key": "BEAUTY_CONTRAST", "label": "对比度", "label_en": "Contrast", "effKey": "beauty.imageContrastAlpha", "valueType": 2, "icon": "beauty/beauty_image_contrast.png" },
+    { "key": "BEAUTY_SATURATION", "label": "饱和度", "label_en": "Saturation", "effKey": "smooth.saturation", "valueType": 2, "icon": "beauty/beauty_image_saturation.png" },
+    { "key": "BEAUTY_CLEAR", "label": "清晰度", "label_en": "Sharpness", "effKey": "beauty.lutClearAlpha", "valueType": 1, "icon": "beauty/beauty_image_sharpen.png" },
+    { "key": "BEAUTY_SHARPEN", "label": "锐化", "label_en": "Sharpen", "effKey": "smooth.sharpen", "valueType": 1, "icon": "beauty/beauty_sharpen.png" },
+    { "key": "BEAUTY_IMAGE_BRIGHTNESS", "label": "亮度", "label_en": "Brightness", "effKey": "beauty.imageBrightness", "valueType": 2, "icon": "beauty/beauty_image_brightness.png" },
+    { "key": "BEAUTY_IMAGE_WARMTH", "label": "色温", "label_en": "Warmth", "effKey": "beauty.imageWarmth", "valueType": 2, "icon": "beauty/beauty_image_warmth.png" },
+    { "key": "BEAUTY_IMAGE_TINT", "label": "色调", "label_en": "Tint", "effKey": "beauty.imageTint", "valueType": 1, "icon": "beauty/beauty_image_tint.png" }
+  ]
+}

@@ -1,0 +1,1399 @@
+{
+ "initialized": true,
+ "object_tree_root": {
+  "children": [
+   {
+    "children": [
+     {
+      "children": [
+       {
+        "children": [],
+        "components": [
+         {
+          "componentID": 0,
+          "enabled": true,
+          "entityId": 0,
+          "needReload": true,
+          "objectEnabled": true,
+          "paused": false,
+          "position": {
+           "x": 0,
+           "y": 0,
+           "z": 0
+          },
+          "rotation": {
+           "w": 1,
+           "x": 0,
+           "y": 0,
+           "z": 0
+          },
+          "scale": {
+           "x": 1,
+           "y": 1,
+           "z": 1
+          },
+          "skipUpdate": false,
+          "type": "BasicTransform",
+          "visible": true,
+          "eEuler": {
+           "x": 0,
+           "y": 0,
+           "z": 0
+          }
+         },
+         {
+          "castShadow": true,
+          "componentID": 0,
+          "enabled": true,
+          "entityId": 0,
+          "frustumCulling": true,
+          "meshResourceKey": "7ff94979-3166-4476-a210-7933b3ee492b",
+          "needReload": true,
+          "paused": false,
+          "priority": 4,
+          "receiveShadow": true,
+          "skinInfoResourceKey": "2b17ee71-0ba4-4fec-8c36-8f0b2ab5ca39",
+          "subMeshConfigs": [
+           {
+            "materialResourceKeys": [
+             "3b3e4e33-92fd-4bd2-908b-612a2b4fb7c9"
+            ]
+           }
+          ],
+          "type": "MeshRenderer3DComponentV3"
+         },
+         {
+          "componentID": 0,
+          "enabled": true,
+          "entityId": 0,
+          "layers": 1,
+          "needReload": true,
+          "paused": false,
+          "type": "LayerSetComponent"
+         },
+         {
+          "guid": "01933d0c-0419-49d8-b3f7-6c698102da19",
+          "type": "PrefabEntityShadow",
+          "enabled": true
+         }
+        ],
+        "enabled": true,
+        "forbid": false,
+        "id": 0,
+        "name": "pCube1"
+       },
+       {
+        "children": [
+         {
+          "children": [
+           {
+            "children": [
+             {
+              "children": [
+               {
+                "children": [],
+                "components": [
+                 {
+                  "componentID": 0,
+                  "enabled": true,
+                  "entityId": 0,
+                  "needReload": true,
+                  "objectEnabled": true,
+                  "paused": false,
+                  "position": {
+                   "x": 0.027233263477683067,
+                   "y": -3.773560575126567e-9,
+                   "z": -1.9502224835044046e-10
+                  },
+                  "rotation": {
+                   "w": 0.552293598651886,
+                   "x": -0.4463528096675873,
+                   "y": 0.5231925249099731,
+                   "z": 0.47117990255355835
+                  },
+                  "scale": {
+                   "x": 1,
+                   "y": 0.9999999403953552,
+                   "z": 1
+                  },
+                  "skipUpdate": false,
+                  "type": "BasicTransform",
+                  "visible": true,
+                  "eEuler": {
+                   "x": -86.86098308826108,
+                   "y": 9.04945024614409,
+                   "z": 89.50580630796252
+                  }
+                 },
+                 {
+                  "bone_uuid_": 1113878812,
+                  "componentID": 0,
+                  "enabled": true,
+                  "entityId": 0,
+                  "needReload": true,
+                  "paused": false,
+                  "type": "Bone3DComponent"
+                 },
+                 {
+                  "guid": "787c4bcc-6c3e-4f7a-a749-71f6cc38499b",
+                  "type": "PrefabEntityShadow",
+                  "enabled": true
+                 }
+                ],
+                "enabled": true,
+                "forbid": false,
+                "id": 0,
+                "name": "joint5"
+               }
+              ],
+              "components": [
+               {
+                "componentID": 0,
+                "enabled": true,
+                "entityId": 0,
+                "needReload": true,
+                "objectEnabled": true,
+                "paused": false,
+                "position": {
+                 "x": 0.027233263477683067,
+                 "y": -3.725814767818747e-9,
+                 "z": -1.0877836409406427e-9
+                },
+                "rotation": {
+                 "w": 1,
+                 "x": 0,
+                 "y": 0,
+                 "z": 0
+                },
+                "scale": {
+                 "x": 1,
+                 "y": 1,
+                 "z": 1
+                },
+                "skipUpdate": false,
+                "type": "BasicTransform",
+                "visible": true,
+                "eEuler": {
+                 "x": 0,
+                 "y": 0,
+                 "z": 0
+                }
+               },
+               {
+                "bone_uuid_": 987277923,
+                "componentID": 0,
+                "enabled": true,
+                "entityId": 0,
+                "needReload": true,
+                "paused": false,
+                "type": "Bone3DComponent"
+               },
+               {
+                "guid": "05f97d92-d23d-441c-8a7b-ace27d95bbbd",
+                "type": "PrefabEntityShadow",
+                "enabled": true
+               }
+              ],
+              "enabled": true,
+              "forbid": false,
+              "id": 0,
+              "name": "joint4"
+             }
+            ],
+            "components": [
+             {
+              "componentID": 0,
+              "enabled": true,
+              "entityId": 0,
+              "needReload": true,
+              "objectEnabled": true,
+              "paused": false,
+              "position": {
+               "x": 0.040849924087524414,
+               "y": -8.881783998477905e-18,
+               "z": -6.245004244682806e-19
+              },
+              "rotation": {
+               "w": 1,
+               "x": 0,
+               "y": 0,
+               "z": 0
+              },
+              "scale": {
+               "x": 1,
+               "y": 1,
+               "z": 1
+              },
+              "skipUpdate": false,
+              "type": "BasicTransform",
+              "visible": true,
+              "eEuler": {
+               "x": 0,
+               "y": 0,
+               "z": 0
+              }
+             },
+             {
+              "bone_uuid_": 860545731,
+              "componentID": 0,
+              "enabled": true,
+              "entityId": 0,
+              "needReload": true,
+              "paused": false,
+              "type": "Bone3DComponent"
+             },
+             {
+              "guid": "c0f827a2-7193-428d-8e04-03331e94fd31",
+              "type": "PrefabEntityShadow",
+              "enabled": true
+             }
+            ],
+            "enabled": true,
+            "forbid": false,
+            "id": 0,
+            "name": "joint3"
+           }
+          ],
+          "components": [
+           {
+            "componentID": 0,
+            "enabled": true,
+            "entityId": 0,
+            "needReload": true,
+            "objectEnabled": true,
+            "paused": false,
+            "position": {
+             "x": 0.2268747091293335,
+             "y": -4.069662770184137e-17,
+             "z": 7.955814859728895e-18
+            },
+            "rotation": {
+             "w": 0.9817033410072327,
+             "x": -0.020683394744992256,
+             "y": 0.007515118457376957,
+             "z": -0.18914088606834412
+            },
+            "scale": {
+             "x": 1,
+             "y": 1,
+             "z": 1
+            },
+            "skipUpdate": false,
+            "type": "BasicTransform",
+            "visible": true,
+            "eEuler": {
+             "x": -2.1649618737092897,
+             "y": 1.2938136875036406,
+             "z": -21.78620645921151
+            }
+           },
+           {
+            "bone_uuid_": 2136105500,
+            "componentID": 0,
+            "enabled": true,
+            "entityId": 0,
+            "needReload": true,
+            "paused": false,
+            "type": "Bone3DComponent"
+           },
+           {
+            "guid": "c0ae7e97-c789-4651-9bd8-fc7adddd1835",
+            "type": "PrefabEntityShadow",
+            "enabled": true
+           }
+          ],
+          "enabled": true,
+          "forbid": false,
+          "id": 0,
+          "name": "joint2"
+         },
+         {
+          "children": [
+           {
+            "children": [
+             {
+              "children": [
+               {
+                "children": [],
+                "components": [
+                 {
+                  "componentID": 0,
+                  "enabled": true,
+                  "entityId": 0,
+                  "needReload": true,
+                  "objectEnabled": true,
+                  "paused": false,
+                  "position": {
+                   "x": 0.024690715596079826,
+                   "y": -2.418953704008686e-9,
+                   "z": 2.423708123089341e-9
+                  },
+                  "rotation": {
+                   "w": 0.885453999042511,
+                   "x": -0.4019061028957367,
+                   "y": 0.1371118575334549,
+                   "z": 0.18879370391368866
+                  },
+                  "scale": {
+                   "x": 1,
+                   "y": 1,
+                   "z": 0.9999999403953552
+                  },
+                  "skipUpdate": false,
+                  "type": "BasicTransform",
+                  "visible": true,
+                  "eEuler": {
+                   "x": -50.05808636170453,
+                   "y": 5.224465636547995,
+                   "z": 26.51314257524922
+                  }
+                 },
+                 {
+                  "bone_uuid_": 280305971,
+                  "componentID": 0,
+                  "enabled": true,
+                  "entityId": 0,
+                  "needReload": true,
+                  "paused": false,
+                  "type": "Bone3DComponent"
+                 },
+                 {
+                  "guid": "5c387f46-60bd-4b46-aa4b-d4b792b1c427",
+                  "type": "PrefabEntityShadow",
+                  "enabled": true
+                 }
+                ],
+                "enabled": true,
+                "forbid": false,
+                "id": 0,
+                "name": "joint9"
+               }
+              ],
+              "components": [
+               {
+                "componentID": 0,
+                "enabled": true,
+                "entityId": 0,
+                "needReload": true,
+                "objectEnabled": true,
+                "paused": false,
+                "position": {
+                 "x": 0.024690743535757065,
+                 "y": 1.4129035719179228e-9,
+                 "z": 8.594625455771165e-9
+                },
+                "rotation": {
+                 "w": 1,
+                 "x": 0,
+                 "y": 0,
+                 "z": 0
+                },
+                "scale": {
+                 "x": 1,
+                 "y": 1,
+                 "z": 1
+                },
+                "skipUpdate": false,
+                "type": "BasicTransform",
+                "visible": true,
+                "eEuler": {
+                 "x": 0,
+                 "y": 0,
+                 "z": 0
+                }
+               },
+               {
+                "bone_uuid_": 153573779,
+                "componentID": 0,
+                "enabled": true,
+                "entityId": 0,
+                "needReload": true,
+                "paused": false,
+                "type": "Bone3DComponent"
+               },
+               {
+                "guid": "803f8a4e-db5b-4723-9b1c-154a8a205f08",
+                "type": "PrefabEntityShadow",
+                "enabled": true
+               }
+              ],
+              "enabled": true,
+              "forbid": false,
+              "id": 0,
+              "name": "joint8"
+             }
+            ],
+            "components": [
+             {
+              "componentID": 0,
+              "enabled": true,
+              "entityId": 0,
+              "needReload": true,
+              "objectEnabled": true,
+              "paused": false,
+              "position": {
+               "x": 0.037036068737506866,
+               "y": -2.3314682789209348e-17,
+               "z": 3.302913326206273e-17
+              },
+              "rotation": {
+               "w": 1,
+               "x": 0,
+               "y": 0,
+               "z": 0
+              },
+              "scale": {
+               "x": 1,
+               "y": 1,
+               "z": 1
+              },
+              "skipUpdate": false,
+              "type": "BasicTransform",
+              "visible": true,
+              "eEuler": {
+               "x": 0,
+               "y": 0,
+               "z": 0
+              }
+             },
+             {
+              "bone_uuid_": 1429133548,
+              "componentID": 0,
+              "enabled": true,
+              "entityId": 0,
+              "needReload": true,
+              "paused": false,
+              "type": "Bone3DComponent"
+             },
+             {
+              "guid": "261ba403-bcff-4b21-89a8-f0fdedd90cac",
+              "type": "PrefabEntityShadow",
+              "enabled": true
+             }
+            ],
+            "enabled": true,
+            "forbid": false,
+            "id": 0,
+            "name": "joint7"
+           }
+          ],
+          "components": [
+           {
+            "componentID": 0,
+            "enabled": true,
+            "entityId": 0,
+            "needReload": true,
+            "objectEnabled": true,
+            "paused": false,
+            "position": {
+             "x": 0.20947480201721191,
+             "y": -0.039802756160497665,
+             "z": 0.06698490679264069
+            },
+            "rotation": {
+             "w": 0.885453999042511,
+             "x": 0.4019061028957367,
+             "y": -0.1371118426322937,
+             "z": -0.18879370391368866
+            },
+            "scale": {
+             "x": 1,
+             "y": 1,
+             "z": 1
+            },
+            "skipUpdate": false,
+            "type": "BasicTransform",
+            "visible": true,
+            "eEuler": {
+             "x": 45.90936326937175,
+             "y": -23.238985409398577,
+             "z": -14.11763786579149
+            }
+           },
+           {
+            "bone_uuid_": 1302532659,
+            "componentID": 0,
+            "enabled": true,
+            "entityId": 0,
+            "needReload": true,
+            "paused": false,
+            "type": "Bone3DComponent"
+           },
+           {
+            "guid": "8eb0af97-8c8e-4e3c-be95-af884fa7b43f",
+            "type": "PrefabEntityShadow",
+            "enabled": true
+           }
+          ],
+          "enabled": true,
+          "forbid": false,
+          "id": 0,
+          "name": "joint6"
+         },
+         {
+          "children": [
+           {
+            "children": [
+             {
+              "children": [
+               {
+                "children": [],
+                "components": [
+                 {
+                  "componentID": 0,
+                  "enabled": true,
+                  "entityId": 0,
+                  "needReload": true,
+                  "objectEnabled": true,
+                  "paused": false,
+                  "position": {
+                   "x": 0.0244351364672184,
+                   "y": 6.629486737352863e-9,
+                   "z": -1.5896275407101257e-9
+                  },
+                  "rotation": {
+                   "w": 0.6947942972183228,
+                   "x": -0.658807098865509,
+                   "y": 0.2680266797542572,
+                   "z": 0.10675090551376343
+                  },
+                  "scale": {
+                   "x": 0.9999999403953552,
+                   "y": 1,
+                   "z": 0.9999999403953552
+                  },
+                  "skipUpdate": false,
+                  "type": "BasicTransform",
+                  "visible": true,
+                  "eEuler": {
+                   "x": -90.69094227626874,
+                   "y": 13.402500422728965,
+                   "z": 31.0332831874663
+                  }
+                 },
+                 {
+                  "bone_uuid_": 1594085475,
+                  "componentID": 0,
+                  "enabled": true,
+                  "entityId": 0,
+                  "needReload": true,
+                  "paused": false,
+                  "type": "Bone3DComponent"
+                 },
+                 {
+                  "guid": "9e381587-bb32-4d41-ad59-bf43f243abb9",
+                  "type": "PrefabEntityShadow",
+                  "enabled": true
+                 }
+                ],
+                "enabled": true,
+                "forbid": false,
+                "id": 0,
+                "name": "joint13"
+               }
+              ],
+              "components": [
+               {
+                "componentID": 0,
+                "enabled": true,
+                "entityId": 0,
+                "needReload": true,
+                "objectEnabled": true,
+                "paused": false,
+                "position": {
+                 "x": 0.03665274381637573,
+                 "y": 5.073718883723786e-16,
+                 "z": 2.3939183885761877e-18
+                },
+                "rotation": {
+                 "w": 1,
+                 "x": 0,
+                 "y": 0,
+                 "z": 0
+                },
+                "scale": {
+                 "x": 1,
+                 "y": 1,
+                 "z": 1
+                },
+                "skipUpdate": false,
+                "type": "BasicTransform",
+                "visible": true,
+                "eEuler": {
+                 "x": 0,
+                 "y": 0,
+                 "z": 0
+                }
+               },
+               {
+                "bone_uuid_": 1467353283,
+                "componentID": 0,
+                "enabled": true,
+                "entityId": 0,
+                "needReload": true,
+                "paused": false,
+                "type": "Bone3DComponent"
+               },
+               {
+                "guid": "9ebbbfd9-7efb-4241-a5cb-8659abafe16d",
+                "type": "PrefabEntityShadow",
+                "enabled": true
+               }
+              ],
+              "enabled": true,
+              "forbid": false,
+              "id": 0,
+              "name": "joint12"
+             }
+            ],
+            "components": [
+             {
+              "componentID": 0,
+              "enabled": true,
+              "entityId": 0,
+              "needReload": true,
+              "objectEnabled": true,
+              "paused": false,
+              "position": {
+               "x": 0.047778185456991196,
+               "y": 2.2204459996194763e-18,
+               "z": -4.8745728682331544e-18
+              },
+              "rotation": {
+               "w": 0.9999997615814209,
+               "x": -1.9299344344858582e-9,
+               "y": 0.000003101604079347453,
+               "z": 0.0006222375086508691
+              },
+              "scale": {
+               "x": 1,
+               "y": 1,
+               "z": 1
+              },
+              "skipUpdate": false,
+              "type": "BasicTransform",
+              "visible": true,
+              "eEuler": {
+               "x": -4.423084261258859e-7,
+               "y": 0.0003554174985305209,
+               "z": 0.07130318244187873
+              }
+             },
+             {
+              "bone_uuid_": 533639052,
+              "componentID": 0,
+              "enabled": true,
+              "entityId": 0,
+              "needReload": true,
+              "paused": false,
+              "type": "Bone3DComponent"
+             },
+             {
+              "guid": "f08ff528-3e45-486c-8097-5092c9204967",
+              "type": "PrefabEntityShadow",
+              "enabled": true
+             }
+            ],
+            "enabled": true,
+            "forbid": false,
+            "id": 0,
+            "name": "joint11"
+           }
+          ],
+          "components": [
+           {
+            "componentID": 0,
+            "enabled": true,
+            "entityId": 0,
+            "needReload": true,
+            "objectEnabled": true,
+            "paused": false,
+            "position": {
+             "x": 0.14776025712490082,
+             "y": -0.08816836029291153,
+             "z": 0.1177624985575676
+            },
+            "rotation": {
+             "w": 0.6947269439697266,
+             "x": 0.6589734554290771,
+             "y": -0.26761889457702637,
+             "z": -0.1071852594614029
+            },
+            "scale": {
+             "x": 1,
+             "y": 1,
+             "z": 1
+            },
+            "skipUpdate": false,
+            "type": "BasicTransform",
+            "visible": true,
+            "eEuler": {
+             "x": 90.78317571034519,
+             "y": -30.871120872878016,
+             "z": 13.733996658483356
+            }
+           },
+           {
+            "bone_uuid_": 406906860,
+            "componentID": 0,
+            "enabled": true,
+            "entityId": 0,
+            "needReload": true,
+            "paused": false,
+            "type": "Bone3DComponent"
+           },
+           {
+            "guid": "33ba8786-878c-467d-93aa-7dc60d3fbbab",
+            "type": "PrefabEntityShadow",
+            "enabled": true
+           }
+          ],
+          "enabled": true,
+          "forbid": false,
+          "id": 0,
+          "name": "joint10"
+         },
+         {
+          "children": [
+           {
+            "children": [
+             {
+              "children": [
+               {
+                "children": [],
+                "components": [
+                 {
+                  "componentID": 0,
+                  "enabled": true,
+                  "entityId": 0,
+                  "needReload": true,
+                  "objectEnabled": true,
+                  "paused": false,
+                  "position": {
+                   "x": 0.03565315529704094,
+                   "y": 1.4068941567302318e-8,
+                   "z": 1.4629619737860367e-9
+                  },
+                  "rotation": {
+                   "w": 0.6779989004135132,
+                   "x": 0.6679787039756775,
+                   "y": -0.2951681613922119,
+                   "z": 0.08365219831466675
+                  },
+                  "scale": {
+                   "x": 1,
+                   "y": 1,
+                   "z": 0.9999999403953552
+                  },
+                  "skipUpdate": false,
+                  "type": "BasicTransform",
+                  "visible": true,
+                  "eEuler": {
+                   "x": 93.99096096996028,
+                   "y": -16.767675556953648,
+                   "z": 32.0265353023713
+                  }
+                 },
+                 {
+                  "bone_uuid_": 698459676,
+                  "componentID": 0,
+                  "enabled": true,
+                  "entityId": 0,
+                  "needReload": true,
+                  "paused": false,
+                  "type": "Bone3DComponent"
+                 },
+                 {
+                  "guid": "d548b006-be9b-4857-aaf4-d097db29a31a",
+                  "type": "PrefabEntityShadow",
+                  "enabled": true
+                 }
+                ],
+                "enabled": true,
+                "forbid": false,
+                "id": 0,
+                "name": "joint17"
+               }
+              ],
+              "components": [
+               {
+                "componentID": 0,
+                "enabled": true,
+                "entityId": 0,
+                "needReload": true,
+                "objectEnabled": true,
+                "paused": false,
+                "position": {
+                 "x": 0.03565313667058945,
+                 "y": 1.7319478548877732e-16,
+                 "z": -3.032296688947018e-16
+                },
+                "rotation": {
+                 "w": 1,
+                 "x": 0,
+                 "y": 0,
+                 "z": 0
+                },
+                "scale": {
+                 "x": 1,
+                 "y": 1,
+                 "z": 1
+                },
+                "skipUpdate": false,
+                "type": "BasicTransform",
+                "visible": true,
+                "eEuler": {
+                 "x": 0,
+                 "y": 0,
+                 "z": 0
+                }
+               },
+               {
+                "bone_uuid_": 1974150748,
+                "componentID": 0,
+                "enabled": true,
+                "entityId": 0,
+                "needReload": true,
+                "paused": false,
+                "type": "Bone3DComponent"
+               },
+               {
+                "guid": "a7177b18-e433-4fa0-aece-ce498d2631d5",
+                "type": "PrefabEntityShadow",
+                "enabled": true
+               }
+              ],
+              "enabled": true,
+              "forbid": false,
+              "id": 0,
+              "name": "joint16"
+             }
+            ],
+            "components": [
+             {
+              "componentID": 0,
+              "enabled": true,
+              "entityId": 0,
+              "needReload": true,
+              "objectEnabled": true,
+              "paused": false,
+              "position": {
+               "x": 0.035112593322992325,
+               "y": -1.2212453204702273e-17,
+               "z": -3.091277181251111e-17
+              },
+              "rotation": {
+               "w": 0.9998321533203125,
+               "x": -0.01725349761545658,
+               "y": 0.005147748161107302,
+               "z": 0.0033705795649439096
+              },
+              "scale": {
+               "x": 1,
+               "y": 0.9999999403953552,
+               "z": 0.9999999403953552
+              },
+              "skipUpdate": false,
+              "type": "BasicTransform",
+              "visible": true,
+              "eEuler": {
+               "x": -1.9792581333419637,
+               "y": 0.5831356746223095,
+               "z": 0.39637655072849465
+              }
+             },
+             {
+              "bone_uuid_": 1847418556,
+              "componentID": 0,
+              "enabled": true,
+              "entityId": 0,
+              "needReload": true,
+              "paused": false,
+              "type": "Bone3DComponent"
+             },
+             {
+              "guid": "494a416e-a80d-43b8-935b-d0d1d4449351",
+              "type": "PrefabEntityShadow",
+              "enabled": true
+             }
+            ],
+            "enabled": true,
+            "forbid": false,
+            "id": 0,
+            "name": "joint15"
+           }
+          ],
+          "components": [
+           {
+            "componentID": 0,
+            "enabled": true,
+            "entityId": 0,
+            "needReload": true,
+            "objectEnabled": true,
+            "paused": false,
+            "position": {
+             "x": 0.15060199797153473,
+             "y": -0.09118053317070007,
+             "z": -0.11837348341941833
+            },
+            "rotation": {
+             "w": 0.690647542476654,
+             "x": -0.6575943827629089,
+             "y": 0.28793370723724365,
+             "z": -0.08757752180099487
+            },
+            "scale": {
+             "x": 1,
+             "y": 1,
+             "z": 1
+            },
+            "skipUpdate": false,
+            "type": "BasicTransform",
+            "visible": true,
+            "eEuler": {
+             "x": -92.04763807313765,
+             "y": 30.857356847557895,
+             "z": 17.470389564424305
+            }
+           },
+           {
+            "bone_uuid_": 1720817667,
+            "componentID": 0,
+            "enabled": true,
+            "entityId": 0,
+            "needReload": true,
+            "paused": false,
+            "type": "Bone3DComponent"
+           },
+           {
+            "guid": "22fbb2f8-b038-49bf-a9e9-6a73c9d3709c",
+            "type": "PrefabEntityShadow",
+            "enabled": true
+           }
+          ],
+          "enabled": true,
+          "forbid": false,
+          "id": 0,
+          "name": "joint14"
+         },
+         {
+          "children": [
+           {
+            "children": [
+             {
+              "children": [
+               {
+                "children": [],
+                "components": [
+                 {
+                  "componentID": 0,
+                  "enabled": true,
+                  "entityId": 0,
+                  "needReload": true,
+                  "objectEnabled": true,
+                  "paused": false,
+                  "position": {
+                   "x": 0.02499561198055744,
+                   "y": -6.721314060875727e-10,
+                   "z": 4.4782666464016074e-9
+                  },
+                  "rotation": {
+                   "w": 0.9253714680671692,
+                   "x": 0.31611815094947815,
+                   "y": -0.1165795773267746,
+                   "z": 0.17368438839912415
+                  },
+                  "scale": {
+                   "x": 1,
+                   "y": 0.9999999403953552,
+                   "z": 1
+                  },
+                  "skipUpdate": false,
+                  "type": "BasicTransform",
+                  "visible": true,
+                  "eEuler": {
+                   "x": 38.98304913940009,
+                   "y": -6.081861144541841,
+                   "z": 23.414975460272018
+                  }
+                 },
+                 {
+                  "bone_uuid_": 1267178796,
+                  "componentID": 0,
+                  "enabled": true,
+                  "entityId": 0,
+                  "needReload": true,
+                  "paused": false,
+                  "type": "Bone3DComponent"
+                 },
+                 {
+                  "guid": "11b705d3-f4fb-48f9-96cc-22db836e3bdb",
+                  "type": "PrefabEntityShadow",
+                  "enabled": true
+                 }
+                ],
+                "enabled": true,
+                "forbid": false,
+                "id": 0,
+                "name": "joint21"
+               }
+              ],
+              "components": [
+               {
+                "componentID": 0,
+                "enabled": true,
+                "entityId": 0,
+                "needReload": true,
+                "objectEnabled": true,
+                "paused": false,
+                "position": {
+                 "x": 0.024995625019073486,
+                 "y": 1.098146462652494e-8,
+                 "z": 3.2929039495144252e-9
+                },
+                "rotation": {
+                 "w": 1,
+                 "x": 0,
+                 "y": 0,
+                 "z": 0
+                },
+                "scale": {
+                 "x": 1,
+                 "y": 1,
+                 "z": 1
+                },
+                "skipUpdate": false,
+                "type": "BasicTransform",
+                "visible": true,
+                "eEuler": {
+                 "x": 0,
+                 "y": 0,
+                 "z": 0
+                }
+               },
+               {
+                "bone_uuid_": 1140446604,
+                "componentID": 0,
+                "enabled": true,
+                "entityId": 0,
+                "needReload": true,
+                "paused": false,
+                "type": "Bone3DComponent"
+               },
+               {
+                "guid": "9993fb1b-aa50-4a46-9931-e6c3af582abc",
+                "type": "PrefabEntityShadow",
+                "enabled": true
+               }
+              ],
+              "enabled": true,
+              "forbid": false,
+              "id": 0,
+              "name": "joint20"
+             }
+            ],
+            "components": [
+             {
+              "componentID": 0,
+              "enabled": true,
+              "entityId": 0,
+              "needReload": true,
+              "objectEnabled": true,
+              "paused": false,
+              "position": {
+               "x": 0.03749340772628784,
+               "y": -2.4980017392321532e-17,
+               "z": -3.88578060273166e-18
+              },
+              "rotation": {
+               "w": 1,
+               "x": 0,
+               "y": 0,
+               "z": 0
+              },
+              "scale": {
+               "x": 1,
+               "y": 1,
+               "z": 1
+              },
+              "skipUpdate": false,
+              "type": "BasicTransform",
+              "visible": true,
+              "eEuler": {
+               "x": 0,
+               "y": 0,
+               "z": 0
+              }
+             },
+             {
+              "bone_uuid_": 1013845715,
+              "componentID": 0,
+              "enabled": true,
+              "entityId": 0,
+              "needReload": true,
+              "paused": false,
+              "type": "Bone3DComponent"
+             },
+             {
+              "guid": "d16617a3-dd73-44b5-a7bd-e1b298ac93f2",
+              "type": "PrefabEntityShadow",
+              "enabled": true
+             }
+            ],
+            "enabled": true,
+            "forbid": false,
+            "id": 0,
+            "name": "joint19"
+           }
+          ],
+          "components": [
+           {
+            "componentID": 0,
+            "enabled": true,
+            "entityId": 0,
+            "needReload": true,
+            "objectEnabled": true,
+            "paused": false,
+            "position": {
+             "x": 0.21138642728328705,
+             "y": -0.032361388206481934,
+             "z": -0.0824315994977951
+            },
+            "rotation": {
+             "w": 0.9253714680671692,
+             "x": -0.31611815094947815,
+             "y": 0.1165795773267746,
+             "z": -0.17368441820144653
+            },
+            "scale": {
+             "x": 0.9999999403953552,
+             "y": 0.9999999403953552,
+             "z": 1
+            },
+            "skipUpdate": false,
+            "type": "BasicTransform",
+            "visible": true,
+            "eEuler": {
+             "x": -35.16515331316831,
+             "y": 19.00002025585642,
+             "z": -15.189620562981288
+            }
+           },
+           {
+            "bone_uuid_": 887113523,
+            "componentID": 0,
+            "enabled": true,
+            "entityId": 0,
+            "needReload": true,
+            "paused": false,
+            "type": "Bone3DComponent"
+           },
+           {
+            "guid": "7474d9b3-963e-4948-bce9-78e6b5641502",
+            "type": "PrefabEntityShadow",
+            "enabled": true
+           }
+          ],
+          "enabled": true,
+          "forbid": false,
+          "id": 0,
+          "name": "joint18"
+         }
+        ],
+        "components": [
+         {
+          "componentID": 0,
+          "enabled": true,
+          "entityId": 0,
+          "needReload": true,
+          "objectEnabled": true,
+          "paused": false,
+          "position": {
+           "x": 0.0000014719739738211501,
+           "y": 0.13940928876399994,
+           "z": 0.025261837989091873
+          },
+          "rotation": {
+           "w": 0.6181439161300659,
+           "x": 0.3471112847328186,
+           "y": -0.6119396090507507,
+           "z": -0.35063061118125916
+          },
+          "scale": {
+           "x": 1,
+           "y": 1,
+           "z": 0.9999999403953552
+          },
+          "skipUpdate": false,
+          "type": "BasicTransform",
+          "visible": true,
+          "eEuler": {
+           "x": -0.0003436359000082613,
+           "y": -89.42235975029358,
+           "z": -59.12715687247459
+          }
+         },
+         {
+          "bone_uuid_": 2009504611,
+          "componentID": 0,
+          "enabled": true,
+          "entityId": 0,
+          "needReload": true,
+          "paused": false,
+          "type": "Bone3DComponent"
+         },
+         {
+          "guid": "f55483b5-ad57-423c-9aab-bd780184e683",
+          "type": "PrefabEntityShadow",
+          "enabled": true
+         }
+        ],
+        "enabled": true,
+        "forbid": false,
+        "id": 0,
+        "name": "joint1"
+       }
+      ],
+      "components": [
+       {
+        "componentID": 0,
+        "enabled": true,
+        "entityId": 0,
+        "needReload": true,
+        "objectEnabled": true,
+        "paused": false,
+        "position": {
+         "x": 0,
+         "y": 0,
+         "z": 0
+        },
+        "rotation": {
+         "w": 1,
+         "x": 0,
+         "y": 0,
+         "z": 0
+        },
+        "scale": {
+         "x": 1,
+         "y": 1,
+         "z": 1
+        },
+        "skipUpdate": false,
+        "type": "BasicTransform",
+        "visible": true,
+        "eEuler": {
+         "x": 0,
+         "y": 0,
+         "z": 0
+        }
+       },
+       {
+        "componentID": 0,
+        "enabled": true,
+        "entityId": 0,
+        "needReload": true,
+        "paused": false,
+        "type": "SkeletonSkinComponent"
+       },
+       {
+        "guid": "c3aee1e3-43b7-46e5-9ff3-b5f0be20a2df",
+        "type": "PrefabEntityShadow",
+        "enabled": true
+       }
+      ],
+      "enabled": true,
+      "forbid": false,
+      "id": 0,
+      "name": "Scene"
+     }
+    ],
+    "components": [
+     {
+      "componentID": 0,
+      "enabled": true,
+      "entityId": 0,
+      "needReload": true,
+      "objectEnabled": true,
+      "paused": false,
+      "position": {
+       "x": 0,
+       "y": 0,
+       "z": 0
+      },
+      "rotation": {
+       "w": 1,
+       "x": 0,
+       "y": 0,
+       "z": 0
+      },
+      "scale": {
+       "x": 1,
+       "y": 1,
+       "z": 1
+      },
+      "skipUpdate": false,
+      "type": "BasicTransform",
+      "visible": true,
+      "eEuler": {
+       "x": 0,
+       "y": 0,
+       "z": 0
+      }
+     },
+     {
+      "guid": "505bafde-74e1-42aa-bb38-f09c65a30524",
+      "type": "PrefabEntityShadow",
+      "enabled": true
+     }
+    ],
+    "enabled": true,
+    "forbid": false,
+    "id": 0,
+    "name": "Scenes"
+   }
+  ],
+  "components": [
+   {
+    "componentID": 0,
+    "enabled": true,
+    "entityId": 0,
+    "needReload": true,
+    "objectEnabled": true,
+    "paused": false,
+    "position": {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    "rotation": {
+     "w": 1,
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    "scale": {
+     "x": 1,
+     "y": 1,
+     "z": 1
+    },
+    "skipUpdate": false,
+    "type": "BasicTransform",
+    "visible": true,
+    "eEuler": {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    }
+   },
+   {
+    "guid": "45ffd8df-e8b4-4c36-8a71-7fffa1599211",
+    "type": "PrefabEntityShadow",
+    "enabled": true
+   }
+  ],
+  "enabled": true,
+  "forbid": false,
+  "id": 0,
+  "name": "YouLingChuangDan_banggu(prefab)"
+ }
+}

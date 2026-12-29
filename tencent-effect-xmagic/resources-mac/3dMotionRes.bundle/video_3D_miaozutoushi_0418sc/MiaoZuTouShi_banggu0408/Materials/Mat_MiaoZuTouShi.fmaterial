@@ -1,0 +1,60 @@
+{
+    "renderState": {
+        "colorWrite": true,
+        "depthWrite": true,
+        "depthCulling": true,
+        "doubleSided": true,
+        "cullingMode": "BACK"
+    },
+    "shaderResourceKey": "internal:lit_opaque",
+    "values": {
+        "baseColorFactor": [
+            1,
+            1,
+            1,
+            1
+        ],
+        "baseColorEnableTexture": true,
+        "baseColorMap": {
+            "uri": "c64b8a6e-59d1-4cbc-b318-0f027949922e"
+        },
+        "baseColorIndex": 0,
+        "baseColorTexturePremultiplied": false,
+        "metallicFactor": 1,
+        "roughnessFactor": 0,
+        "metallicRoughnessEnableTexture": true,
+        "metallicRoughnessMap": {
+            "uri": "e789bcaf-3be6-4e77-a498-77a7962ee213"
+        },
+        "metallicRoughnessIndex": 0,
+        "metallicSamplingChannel": 2,
+        "roughnessSamplingChannel": 1,
+        "aoEnableTexture": true,
+        "occlusionMap": {
+            "uri": "e789bcaf-3be6-4e77-a498-77a7962ee213"
+        },
+        "aoIndex": 0,
+        "aoSamplingChannel": 0,
+        "aoStrength": 1,
+        "normalEnableTexture": true,
+        "normalMap": {
+            "uri": "7539ffae-1b5b-47f0-9ca1-0b4460da1b14"
+        },
+        "normalIndex": 1,
+        "normalScale": 1,
+        "normalEnableGReverse": false,
+        "emissiveFactor": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "emissiveEnableTexture": true,
+        "emissiveMap": {
+            "uri": "a5944327-a86f-4403-b5ea-ff3401405e5a"
+        },
+        "emissiveIndex": 0,
+        "emissiveStrength": 1,
+        "emissiveEnableTextureColorMultiply": false
+    }
+}

@@ -1,0 +1,5 @@
+# Resource packages contain platform-specific model files, shaders, scripts
+# and binary assets. Keep them byte-for-byte identical on Windows and macOS:
+# no CRLF normalization on add, no conversion on checkout.
+tencent-effect-xmagic/** -text
+.gitattributes -text

@@ -1,0 +1,206 @@
+{
+  "accessors": [
+    {
+      "bufferView": 0,
+      "byteOffset": 0,
+      "componentType": 5123,
+      "count": 8607,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "count": 1649,
+      "max": [
+        0.0762699395418167,
+        0.104629434645176,
+        0.0071254214271903
+      ],
+      "min": [
+        -0.0723109543323517,
+        -0.135676860809326,
+        -0.0171405915170908
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "count": 1649,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 3,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "count": 1649,
+      "type": "VEC2"
+    }
+  ],
+  "asset": {
+    "generator": "FBX2glTF v0.9.7",
+    "version": "2.0"
+  },
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 17216,
+      "byteOffset": 0,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteLength": 19788,
+      "byteOffset": 17216,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 19788,
+      "byteOffset": 37004,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 13192,
+      "byteOffset": 56792,
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 69984,
+      "uri": "90be2c42-649a-4e20-a3c4-da18bb711a6a"
+    }
+  ],
+  "cameras": [
+    {
+      "name": "",
+      "perspective": {
+        "aspectRatio": 1.77777779102325,
+        "yfov": 0.548334896564484,
+        "zfar": 10000.0,
+        "znear": 0.00100000004749745
+      },
+      "type": "perspective"
+    }
+  ],
+  "materials": [
+    {
+      "alphaMode": "OPAQUE",
+      "extras": {
+        "fromFBX": {
+          "isTruePBR": false,
+          "shadingModel": "Phong"
+        }
+      },
+      "name": "maskPlane",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "metallicFactor": 0.400000005960464,
+        "roughnessFactor": 0.242535620927811
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "maskface",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 2,
+            "POSITION": 1,
+            "TEXCOORD_0": 3
+          },
+          "indices": 0,
+          "material": 0,
+          "mode": 4
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "children": [
+        1,
+        2
+      ],
+      "name": "RootNode",
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "camera": 0,
+      "name": "Cinema_4D_编辑器",
+      "rotation": [
+        -0.0431095771491528,
+        0.392354011535645,
+        0.0184126570820808,
+        0.91861891746521
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        0.197534278035164,
+        0.0390469953417778,
+        0.35439532995224
+      ]
+    },
+    {
+      "mesh": 0,
+      "name": "maskface",
+      "rotation": [
+        8.14603424714733e-08,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        10.0,
+        10.0,
+        8.60391807556152
+      ],
+      "translation": [
+        0.0,
+        0.0220072008669376,
+        0.0711347460746765
+      ]
+    }
+  ],
+  "samplers": [
+    {}
+  ],
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Root Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ]
+}

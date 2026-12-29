@@ -1,0 +1,322 @@
+{
+ "object_tree_root": {
+  "children": [
+   {
+    "children": [
+     {
+      "children": [
+       {
+        "children": [
+         {
+          "children": [],
+          "components": [
+           {
+            "componentID": 0,
+            "enabled": true,
+            "entityId": 0,
+            "needReload": true,
+            "objectEnabled": true,
+            "paused": false,
+            "position": {
+             "x": 0.19753427803516388,
+             "y": 0.0390469953417778,
+             "z": 0.35439532995224
+            },
+            "rotation": {
+             "w": 0.91861891746521,
+             "x": -0.043109577149152756,
+             "y": 0.39235401153564453,
+             "z": 0.01841265708208084
+            },
+            "scale": {
+             "x": 1,
+             "y": 1,
+             "z": 1
+            },
+            "skipUpdate": false,
+            "type": "BasicTransform",
+            "visible": true,
+            "eEuler": {
+             "x": -7.747060318342842,
+             "y": 45.9934371379229,
+             "z": 5.588568892521466
+            }
+           },
+           {
+            "guid": "15ce54bf-070a-46cf-951f-7dce227ab8b2",
+            "type": "PrefabEntityShadow",
+            "enabled": true
+           }
+          ],
+          "enabled": true,
+          "forbid": false,
+          "id": 0,
+          "name": "Cinema_4D_编辑器"
+         },
+         {
+          "children": [],
+          "components": [
+           {
+            "componentID": 0,
+            "enabled": true,
+            "entityId": 0,
+            "needReload": true,
+            "objectEnabled": true,
+            "paused": false,
+            "position": {
+             "x": 0,
+             "y": 0.022007200866937637,
+             "z": 0.07113474607467651
+            },
+            "rotation": {
+             "w": 1,
+             "x": 8.146034247147327e-8,
+             "y": 0,
+             "z": 0
+            },
+            "scale": {
+             "x": 10,
+             "y": 10,
+             "z": 8.603918075561523
+            },
+            "skipUpdate": false,
+            "type": "BasicTransform",
+            "visible": true,
+            "eEuler": {
+             "x": 0.000009334669584634321,
+             "y": 0,
+             "z": 0
+            }
+           },
+           {
+            "componentID": 0,
+            "enabled": true,
+            "entityId": 0,
+            "layers": 1,
+            "needReload": true,
+            "paused": false,
+            "type": "LayerSetComponent"
+           },
+           {
+            "castShadow": true,
+            "componentID": 0,
+            "enabled": true,
+            "entityId": 0,
+            "frustumCulling": true,
+            "meshIndex": 0,
+            "meshName": "maskface",
+            "needReload": true,
+            "paused": false,
+            "primitiveConfigs": [
+             {
+              "materialResourceKey": "0e3057af-e28d-4965-8f97-fbf60b222c3a",
+              "meshResourceKey": "6a0fc187-bd0d-4183-8435-3f53f7a268ae"
+             }
+            ],
+            "priority": 4,
+            "receiveShadow": true,
+            "skinned": false,
+            "type": "MeshRenderer3DComponentV2"
+           },
+           {
+            "guid": "34253ccc-bc62-4be6-b819-9199098f773f",
+            "type": "PrefabEntityShadow",
+            "enabled": true
+           }
+          ],
+          "enabled": true,
+          "forbid": false,
+          "id": 0,
+          "name": "maskface"
+         }
+        ],
+        "components": [
+         {
+          "componentID": 0,
+          "enabled": true,
+          "entityId": 0,
+          "needReload": true,
+          "objectEnabled": true,
+          "paused": false,
+          "position": {
+           "x": 0,
+           "y": 0,
+           "z": 0
+          },
+          "rotation": {
+           "w": 1,
+           "x": 0,
+           "y": 0,
+           "z": 0
+          },
+          "scale": {
+           "x": 1,
+           "y": 1,
+           "z": 1
+          },
+          "skipUpdate": false,
+          "type": "BasicTransform",
+          "visible": true,
+          "eEuler": {
+           "x": 0,
+           "y": 0,
+           "z": 0
+          }
+         },
+         {
+          "guid": "3aaf7ab8-7eba-4f6c-9bbf-1b43f113a1a9",
+          "type": "PrefabEntityShadow",
+          "enabled": true
+         }
+        ],
+        "enabled": true,
+        "forbid": false,
+        "id": 0,
+        "name": "RootNode"
+       }
+      ],
+      "components": [
+       {
+        "componentID": 0,
+        "enabled": true,
+        "entityId": 0,
+        "needReload": true,
+        "objectEnabled": true,
+        "paused": false,
+        "position": {
+         "x": 0,
+         "y": 0,
+         "z": 0
+        },
+        "rotation": {
+         "w": 1,
+         "x": 0,
+         "y": 0,
+         "z": 0
+        },
+        "scale": {
+         "x": 1,
+         "y": 1,
+         "z": 1
+        },
+        "skipUpdate": false,
+        "type": "BasicTransform",
+        "visible": true,
+        "eEuler": {
+         "x": 0,
+         "y": 0,
+         "z": 0
+        }
+       },
+       {
+        "guid": "5f7ddf73-6929-4167-9a01-5b471005af18",
+        "type": "PrefabEntityShadow",
+        "enabled": true
+       }
+      ],
+      "enabled": true,
+      "forbid": false,
+      "id": 0,
+      "name": "Root Scene"
+     }
+    ],
+    "components": [
+     {
+      "componentID": 0,
+      "enabled": true,
+      "entityId": 0,
+      "needReload": true,
+      "objectEnabled": true,
+      "paused": false,
+      "position": {
+       "x": 0,
+       "y": 0,
+       "z": 0
+      },
+      "rotation": {
+       "w": 1,
+       "x": 0,
+       "y": 0,
+       "z": 0
+      },
+      "scale": {
+       "x": 1,
+       "y": 1,
+       "z": 1
+      },
+      "skipUpdate": false,
+      "type": "BasicTransform",
+      "visible": true,
+      "eEuler": {
+       "x": 0,
+       "y": 0,
+       "z": 0
+      }
+     },
+     {
+      "guid": "31442e53-9d28-49a1-9d8c-4d5578edce61",
+      "type": "PrefabEntityShadow",
+      "enabled": true
+     }
+    ],
+    "enabled": true,
+    "forbid": false,
+    "id": 0,
+    "name": "scenes"
+   }
+  ],
+  "components": [
+   {
+    "componentID": 0,
+    "enabled": true,
+    "entityId": 0,
+    "needReload": true,
+    "objectEnabled": true,
+    "paused": false,
+    "position": {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    "rotation": {
+     "w": 1,
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    "scale": {
+     "x": 1,
+     "y": 1,
+     "z": 1
+    },
+    "skipUpdate": false,
+    "type": "BasicTransform",
+    "visible": true,
+    "eEuler": {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    }
+   },
+   {
+    "componentID": 0,
+    "enabled": true,
+    "entityId": 0,
+    "gltfResourceKey": "61ff7015-51e9-442f-b0eb-70e0035eea81",
+    "needReload": true,
+    "paused": false,
+    "type": "GlbRenderComponent"
+   },
+   {
+    "guid": "136c4ca6-934b-4f98-882e-c7995022f474",
+    "type": "PrefabEntityShadow",
+    "enabled": true
+   }
+  ],
+  "enabled": true,
+  "forbid": true,
+  "id": 0,
+  "name": "facemask_far(prefab)"
+ },
+ "initialized": true
+}

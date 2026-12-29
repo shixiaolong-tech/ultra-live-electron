@@ -22,15 +22,17 @@
     "upload-server": "npm --prefix ./upload-server run start",
     "upload-server:standalone": "npm --prefix ./upload-server run start",
     "upload-server:bootstrap": "npm --prefix ./upload-server install",
-    "start:with-upload-server": "concurrently \"npm run serve\" \"npm run upload-server\" \"npm run electron\""
+    "start:with-upload-server": "concurrently \"npm run serve\" \"npm run upload-server\" \"npm run electron\"",
+    "xmagic:res": "node scripts/generate-xmagic-res-package.js",
+    "xmagic:res:check": "node scripts/check-xmagic-res-package.js"
   },
   "dependencies": {
     "@tencentcloud/tuiroom-engine-electron": "~4.2.2",
     "@tencentcloud/uikit-base-component-vue3": "1.5.0",
     "core-js": "^3.36.1",
     "pinia": "^2.1.7",
+    "trtc-electron-plugin-xmagic": "^2.1.0-beta.1",
     "trtc-electron-sdk": "13.4.802-beta.4",
-    "trtc-electron-plugin-xmagic": "2.0.0-beta.2",
     "tuikit-atomicx-vue3-electron": "6.5.1",
     "vue": "^3.4.0",
     "vue-router": "^4.3.1"

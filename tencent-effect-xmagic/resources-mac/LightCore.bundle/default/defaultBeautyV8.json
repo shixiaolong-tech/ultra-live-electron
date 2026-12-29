@@ -1,0 +1,992 @@
+{
+   "root": {
+      "id": -1016,
+      "name": "拍摄模板",
+      "children": [
+         {
+            "id": -1024,
+            "name": "摄像头",
+            "children": [
+               {
+                  "id": -1028,
+                  "name": "美体",
+                  "children": [],
+                  "enabled": true,
+                  "version": 0,
+                  "components": [
+                     {
+                        "type": "ScreenTransform",
+                        "position": {
+                           "x": 0,
+                           "y": 0,
+                           "z": 0
+                        },
+                        "rotation": {
+                           "x": 0,
+                           "y": 0,
+                           "z": 0,
+                           "w": 1
+                        },
+                        "scale": {
+                           "x": 1,
+                           "y": 1,
+                           "z": 1
+                        },
+                        "anchor": {
+                           "left": 0,
+                           "right": 0,
+                           "top": 0,
+                           "bottom": 0
+                        },
+                        "offset": {
+                           "left": -360,
+                           "right": 360,
+                           "top": 640,
+                           "bottom": -640
+                        },
+                        "pivot": {
+                           "x": 0,
+                           "y": 0
+                        },
+                        "ePinToEdge": 0,
+                        "eFixSize": 3,
+                        "eEditingMode": 0,
+                        "eKeepRatio": true,
+                        "objectEnabled": true,
+                        "enabled": true,
+                        "entityId": -1028,
+                        "componentID": -1208
+                     },
+                     {
+                        "alignPoints": [
+                           0
+                        ],
+                        "isBodyDetectSmooth": true,
+                        "scalePivotPoint1": 0,
+                        "scalePivotPoint2": 1,
+                        "type": "BodyTracking",
+                        "enabled": false,
+                        "version": 1,
+                        "entityId": -1028,
+                        "componentID": -1209
+                     },
+                     {
+                        "longLegStrength": 0,
+                        "slimWaistStrength": 0,
+                        "thinBodyStrength": 0,
+                        "thinShoulderStrength": 0,
+                        "type": "BeautyBody",
+                        "enabled": true,
+                        "version": 1,
+                        "entityId": -1028,
+                        "componentID": -1210
+                     },
+                     {
+                        "type": "EntityIdentifier",
+                        "name": "美体",
+                        "id": -1028
+                     }
+                  ]
+               },
+               {
+                  "id": -1029,
+                  "name": "滤镜",
+                  "children": [],
+                  "enabled": true,
+                  "version": 0,
+                  "components": [
+                     {
+                        "type": "ScreenTransform",
+                        "position": {
+                           "x": 0,
+                           "y": 0,
+                           "z": 0
+                        },
+                        "rotation": {
+                           "x": 0,
+                           "y": 0,
+                           "z": 0,
+                           "w": 1
+                        },
+                        "scale": {
+                           "x": 1,
+                           "y": 1,
+                           "z": 1
+                        },
+                        "eEuler": {
+                           "x": 0,
+                           "y": 0,
+                           "z": 0
+                        },
+                        "anchor": {
+                           "left": 0,
+                           "right": 0,
+                           "top": 0,
+                           "bottom": 0
+                        },
+                        "offset": {
+                           "left": -360,
+                           "right": 360,
+                           "top": 640,
+                           "bottom": -640
+                        },
+                        "pivot": {
+                           "x": 0,
+                           "y": 0
+                        },
+                        "ePinToEdge": 0,
+                        "eFixSize": 3,
+                        "eEditingMode": 0,
+                        "eKeepRatio": true,
+                        "objectEnabled": true,
+                        "enabled": true,
+                        "entityId": -1029,
+                        "componentID": -1211
+                     },
+                     {
+                        "enabled": true,
+                        "entityId": -1029,
+                        "src": "",
+                        "type": "LUTFilter",
+                        "version": 2,
+                        "componentID": -1212,
+                        "intensity": 1
+                     },
+                     {
+                        "type": "EntityIdentifier",
+                        "name": "滤镜",
+                        "id": -1029
+                     }
+                  ]
+               },
+               {
+                  "id": -1030,
+                  "name": "美颜",
+                  "children": [],
+                  "enabled": true,
+                  "version": 0,
+                  "components": [
+                     {
+                        "type": "ScreenTransform",
+                        "position": {
+                           "x": 0,
+                           "y": 0,
+                           "z": 0
+                        },
+                        "rotation": {
+                           "x": 0,
+                           "y": 0,
+                           "z": 0,
+                           "w": 1
+                        },
+                        "scale": {
+                           "x": 1,
+                           "y": 1,
+                           "z": 1
+                        },
+                        "eEuler": {
+                           "x": 0,
+                           "y": 0,
+                           "z": 0
+                        },
+                        "anchor": {
+                           "left": 0,
+                           "right": 0,
+                           "top": 0,
+                           "bottom": 0
+                        },
+                        "offset": {
+                           "left": -360,
+                           "right": 360,
+                           "top": 640,
+                           "bottom": -640
+                        },
+                        "pivot": {
+                           "x": 0,
+                           "y": 0
+                        },
+                        "ePinToEdge": 0,
+                        "eFixSize": 3,
+                        "eEditingMode": 0,
+                        "eKeepRatio": true,
+                        "objectEnabled": true,
+                        "enabled": true,
+                        "entityId": -1030,
+                        "componentID": -1213
+                     },
+                     {
+                        "alignPoints": [
+                           64
+                        ],
+                        "scalePivotPoint1": 0,
+                        "scalePivotPoint2": 18,
+                        "faceIndex": [
+                           0,
+                           1,
+                           2,
+                           3,
+                           4
+                        ],
+                        "isRefine": true,
+                        "isWaitFirstFrameDetect": false,
+                        "isAllFrameFaceDetect": false,
+                        "type": "FaceTracking",
+                        "enabled": true,
+                        "entityId": -1030,
+                        "componentID": -1214
+                     },
+                     {
+                        "componentID": -1215,
+                        "deepSmoothAlpha": 0,
+                        "beautyVersion": "v8",
+                        "eBuiltInMode": "custom",
+                        "enabled": true,
+                        "entityId": -1030,
+                        "eyeLightenAlpha": 0,
+                        "eyePouchAlpha": 0.5,
+                        "beautySmooth": 0.6,
+                        "beautySharpen": 0.05,
+                        "beautyExposure": 50,
+                        "eyebrowContrastAlpha": 0,
+                        "faceFeatureBlendFaceAlpha": 0,
+                        "faceFeatureTeethLutAlpha": 0.0,
+                        "faceFeatureBlendFaceAlphaSoftlight": 0.0,
+                        "lipsType": 2,
+                        "lipsMaskPath": "",
+                        "beautyMultiplyPath": "",
+                        "softLightPath": "",
+                        "faceFeatureBlendFaceAlphaRedCheek": 0.0,
+                        "faceFeatureLipsLutAlpha": 0.0,
+                        "imageContrastAlpha": 0,
+                        "lutClearAlpha": 0.2,
+                        "lutFoundationAlpha": 0,
+                        "skinColorSlider": 0,
+                        "type": "Beauty",
+                        "wrinkleAlpha": 0.35,
+                        "version": 16
+                     },
+                     {
+                        "type": "EntityIdentifier",
+                        "name": "美颜",
+                        "id": -1030
+                     }
+                  ]
+               },
+               {
+                  "id": -1026,
+                  "name": "美型",
+                  "children": [],
+                  "enabled": true,
+                  "version": 0,
+                  "components": [
+                     {
+                        "type": "ScreenTransform",
+                        "position": {
+                           "x": 0,
+                           "y": 0,
+                           "z": 0
+                        },
+                        "rotation": {
+                           "x": 0,
+                           "y": 0,
+                           "z": 0,
+                           "w": 1
+                        },
+                        "scale": {
+                           "x": 1,
+                           "y": 1,
+                           "z": 1
+                        },
+                        "anchor": {
+                           "left": 0,
+                           "right": 0,
+                           "top": 0,
+                           "bottom": 0
+                        },
+                        "offset": {
+                           "left": -360,
+                           "right": 360,
+                           "top": 640,
+                           "bottom": -640
+                        },
+                        "pivot": {
+                           "x": 0,
+                           "y": 0
+                        },
+                        "ePinToEdge": 0,
+                        "eFixSize": 3,
+                        "eEditingMode": 0,
+                        "eKeepRatio": false,
+                        "enabled": true,
+                        "entityId": -1026,
+                        "componentID": -1219,
+                        "objectEnabled": true
+                     },
+                     {
+                        "alignPoints": [
+                           64
+                        ],
+                        "faceIndex": [
+                           0,
+                           1,
+                           2,
+                           3,
+                           4
+                        ],
+                        "isAllFrameFaceDetect": false,
+                        "isRefine": true,
+                        "isWaitFirstFrameDetect": false,
+                        "scalePivotPoint1": 0,
+                        "scalePivotPoint2": 18,
+                        "type": "FaceTracking",
+                        "enabled": true,
+                        "version": 1,
+                        "entityId": -1026,
+                        "componentID": -1220
+                     },
+                     {
+                        "basicFace": 0,
+                        "chin": 0,
+                        "componentID": -1221,
+                        "enabled": true,
+                        "enlargeEye": 0,
+                        "entityId": -1026,
+                        "eyeAngle": 0,
+                        "eyeDistance": 0,
+                        "foreHead": 0,
+                        "mouthHeight": 0,
+                        "mouthSize": 0,
+                        "mouthWidth": 0,
+                        "cheekboneThin": 0,
+                        "noseHeight": 0,
+                        "noseSize": 0,
+                        "noseWing": 0,
+                        "shortFace": 0,
+                        "thinFace": 0,
+                        "type": "Stretch",
+                        "vFace": 0,
+                        "version": 91
+                     },
+                     {
+                        "type": "EntityIdentifier",
+                        "name": "美型",
+                        "id": -1026
+                     }
+                  ]
+               },
+               {
+                  "id": -1027,
+                  "name": "形变",
+                  "children": [],
+                  "enabled": true,
+                  "version": 0,
+                  "components": [
+                     {
+                        "type": "ScreenTransform",
+                        "position": {
+                           "x": 0,
+                           "y": 0,
+                           "z": 0
+                        },
+                        "rotation": {
+                           "x": 0,
+                           "y": 0,
+                           "z": 0,
+                           "w": 1
+                        },
+                        "scale": {
+                           "x": 1,
+                           "y": 1,
+                           "z": 1
+                        },
+                        "anchor": {
+                           "left": 0,
+                           "right": 0,
+                           "top": 0,
+                           "bottom": 0
+                        },
+                        "offset": {
+                           "left": -360,
+                           "right": 360,
+                           "top": 640,
+                           "bottom": -640
+                        },
+                        "pivot": {
+                           "x": 0,
+                           "y": 0
+                        },
+                        "ePinToEdge": 0,
+                        "eFixSize": 3,
+                        "eEditingMode": 0,
+                        "eKeepRatio": false,
+                        "enabled": true,
+                        "entityId": -1027,
+                        "componentID": -1222,
+                        "objectEnabled": true
+                     },
+                     {
+                        "alignPoints": [
+                           64
+                        ],
+                        "faceIndex": [
+                           0,
+                           1,
+                           2,
+                           3,
+                           4
+                        ],
+                        "isAllFrameFaceDetect": false,
+                        "isRefine": true,
+                        "isWaitFirstFrameDetect": false,
+                        "scalePivotPoint1": 0,
+                        "scalePivotPoint2": 18,
+                        "type": "FaceTracking",
+                        "enabled": true,
+                        "version": 1,
+                        "entityId": -1027,
+                        "componentID": -1223
+                     },
+                     {
+                        "componentID": -1224,
+                        "enabled": true,
+                        "entityId": -1027,
+                        "resourcePath": "",
+                        "strength": 1,
+                        "type": "Liquefaction",
+                        "version": 3
+                     },
+                     {
+                        "type": "EntityIdentifier",
+                        "name": "形变",
+                        "id": -1027
+                     }
+                  ]
+               },
+               {
+                  "id": -1050,
+                  "name": "美瞳",
+                  "children": [],
+                  "enabled": true,
+                  "version": 0,
+                  "components": [
+                     {
+                        "type": "ScreenTransform",
+                        "position": {
+                           "x": 0,
+                           "y": 0,
+                           "z": 0
+                        },
+                        "rotation": {
+                           "x": 0,
+                           "y": 0,
+                           "z": 0,
+                           "w": 1
+                        },
+                        "scale": {
+                           "x": 1,
+                           "y": 1,
+                           "z": 1,
+                           "eKeepRatio": true
+                        },
+                        "eEuler": {
+                           "x": 0,
+                           "y": 0,
+                           "z": 0
+                        },
+                        "anchor": {
+                           "left": 0,
+                           "right": 0,
+                           "top": 0,
+                           "bottom": 0
+                        },
+                        "offset": {
+                           "left": -360,
+                           "right": 360,
+                           "top": 640,
+                           "bottom": -640
+                        },
+                        "pivot": {
+                           "x": 0,
+                           "y": 0
+                        },
+                        "ePinToEdge": 0,
+                        "eFixSize": 3,
+                        "eEditingMode": 0,
+                        "eKeepRatio": true,
+                        "objectEnabled": true,
+                        "enabled": true,
+                        "entityId": -1050,
+                        "componentID": 98001
+                     },
+                     {
+                        "componentID": 98002,
+                        "enableRadiusScale": false,
+                        "enabled": false,
+                        "entityId": -1050,
+                        "extraFlag": 1,
+                        "irisImage": "",
+                        "liquifyOffsetX": 0.2,
+                        "liquifyOffsetY": 0.1,
+                        "liquifyStrength": 0.2,
+                        "maxRadiusFactor": 0.45,
+                        "minVisibility": 0,
+                        "radiusScale": 2,
+                        "type": "MakeupIrisV6",
+                        "visMethod": 0,
+                        "version": 2
+                     },
+                     {
+                        "alpha": 0.3,
+                        "componentID": 98003,
+                        "enabled": false,
+                        "entityId": -1050,
+                        "mode": "normal",
+                        "type": "BlendMode",
+                        "version": 66
+                     },
+                     {
+                        "alignPoints": [
+                           64
+                        ],
+                        "scalePivotPoint1": 0,
+                        "scalePivotPoint2": 18,
+                        "faceIndex": [
+                           0,
+                           1,
+                           2,
+                           3,
+                           4
+                        ],
+                        "isRefine": true,
+                        "isWaitFirstFrameDetect": false,
+                        "isAllFrameFaceDetect": false,
+                        "xAxisTrack": true,
+                        "yAxisTrack": true,
+                        "xAxisRotateTrack": true,
+                        "yAxisRotateTrack": true,
+                        "zAxisRotateTrack": true,
+                        "xAxisScale": true,
+                        "yAxisScale": true,
+                        "type": "FaceTracking",
+                        "enabled": true,
+                        "entityId": -1050,
+                        "componentID": 98004
+                     },
+                     {
+                        "type": "EntityIdentifier",
+                        "name": "美瞳",
+                        "id": -1050,
+                        "enabled": true
+                     }
+                  ]
+               },
+               {
+                  "id": -1053,
+                  "name": "眼妆",
+                  "children": [],
+                  "enabled": true,
+                  "version": 0,
+                  "components": [
+                     {
+                        "type": "ScreenTransform",
+                        "position": {
+                           "x": 0,
+                           "y": 0,
+                           "z": 0
+                        },
+                        "rotation": {
+                           "x": 0,
+                           "y": 0,
+                           "z": 0,
+                           "w": 1
+                        },
+                        "scale": {
+                           "x": 1,
+                           "y": 1,
+                           "z": 1,
+                           "eKeepRatio": true
+                        },
+                        "eEuler": {
+                           "x": 0,
+                           "y": 0,
+                           "z": 0
+                        },
+                        "anchor": {
+                           "left": 0,
+                           "right": 0,
+                           "top": 0,
+                           "bottom": 0
+                        },
+                        "offset": {
+                           "left": -360,
+                           "right": 360,
+                           "top": 640,
+                           "bottom": -640
+                        },
+                        "pivot": {
+                           "x": 0,
+                           "y": 0
+                        },
+                        "ePinToEdge": 0,
+                        "eFixSize": 3,
+                        "eEditingMode": 0,
+                        "eKeepRatio": true,
+                        "objectEnabled": true,
+                        "interactive": false,
+                        "enabled": true,
+                        "entityId": -1053,
+                        "componentID": 66001,
+                        "level": 350
+                     },
+                     {
+                        "componentID": 66002,
+                        "cropRect": {
+                           "bottom": 2048,
+                           "left": 0,
+                           "right": 1536,
+                           "top": 0
+                        },
+                        "enabled": false,
+                        "entityId": -1053,
+                        "extraFlag": 0,
+                        "eyeCropImageName": "",
+                        "eyeImageName": "",
+                        "eyeMeshOptType": 0,
+                        "level": 2,
+                        "minVisibility": 0,
+                        "type": "MakeupEyeV6",
+                        "version": 9,
+                        "visMethod": 0
+                     },
+                     {
+                        "alpha": 1.0,
+                        "componentID": 66003,
+                        "enabled": true,
+                        "entityId": -1053,
+                        "level": 2,
+                        "mode": "multiply",
+                        "type": "BlendMode",
+                        "version": 123
+                     },
+                     {
+                        "alignPoints": [
+                           64
+                        ],
+                        "componentID": 66004,
+                        "enabled": true,
+                        "entityId": -1053,
+                        "faceIndex": [
+                           0,
+                           1,
+                           2,
+                           3,
+                           4
+                        ],
+                        "genderBinding": "",
+                        "isAllFrameFaceDetect": false,
+                        "isRefine": true,
+                        "isWaitFirstFrameDetect": false,
+                        "level": 2,
+                        "maxTrackingNum": 5,
+                        "scalePivotPoint1": 0,
+                        "scalePivotPoint2": 18,
+                        "type": "FaceTracking",
+                        "xAxisRotateTrack": true,
+                        "xAxisScale": true,
+                        "xAxisTrack": true,
+                        "yAxisRotateTrack": true,
+                        "yAxisScale": true,
+                        "yAxisTrack": true,
+                        "zAxisRotateTrack": true,
+                        "zOffset": 0,
+                        "version": 2
+                     },
+                     {
+                        "type": "EntityIdentifier",
+                        "name": "眼妆",
+                        "id": -1053,
+                        "originID": -1053,
+                        "enabled": true
+                     }
+                  ]
+               },
+               {
+                  "id": -1054,
+                  "name": "眉妆",
+                  "children": [],
+                  "enabled": true,
+                  "version": 0,
+                  "components": [
+                     {
+                        "type": "ScreenTransform",
+                        "position": {
+                           "x": 0,
+                           "y": 0,
+                           "z": 0
+                        },
+                        "rotation": {
+                           "x": 0,
+                           "y": 0,
+                           "z": 0,
+                           "w": 1
+                        },
+                        "scale": {
+                           "x": 1,
+                           "y": 1,
+                           "z": 1,
+                           "eKeepRatio": true
+                        },
+                        "eEuler": {
+                           "x": 0,
+                           "y": 0,
+                           "z": 0
+                        },
+                        "anchor": {
+                           "left": 0,
+                           "right": 0,
+                           "top": 0,
+                           "bottom": 0
+                        },
+                        "offset": {
+                           "left": -360,
+                           "right": 360,
+                           "top": 640,
+                           "bottom": -640
+                        },
+                        "pivot": {
+                           "x": 0,
+                           "y": 0
+                        },
+                        "ePinToEdge": 0,
+                        "eFixSize": 3,
+                        "eEditingMode": 0,
+                        "eKeepRatio": true,
+                        "objectEnabled": true,
+                        "interactive": false,
+                        "enabled": true,
+                        "entityId": -1054,
+                        "componentID": 27001,
+                        "level": 350
+                     },
+                     {
+                        "componentID": 27002,
+                        "cropRect": {
+                           "bottom": 2048,
+                           "left": 0,
+                           "right": 1536,
+                           "top": 0
+                        },
+                        "enabled": false,
+                        "entityId": -1054,
+                        "extraFlag": 1,
+                        "eyebrowCropImageName": "",
+                        "eyebrowImageName": "",
+                        "level": 2,
+                        "minVisibility": 0,
+                        "type": "MakeupEyebrowV6",
+                        "visMethod": 0,
+                        "version": 3
+                     },
+                     {
+                        "alpha": 1,
+                        "componentID": 27003,
+                        "enabled": true,
+                        "entityId": -1054,
+                        "level": 2,
+                        "mode": "multiply",
+                        "type": "BlendMode",
+                        "version": 63
+                     },
+                     {
+                        "alignPoints": [
+                           64
+                        ],
+                        "componentID": 27004,
+                        "enabled": true,
+                        "entityId": -1054,
+                        "faceIndex": [
+                           0,
+                           1,
+                           2,
+                           3,
+                           4
+                        ],
+                        "genderBinding": "",
+                        "isAllFrameFaceDetect": false,
+                        "isRefine": true,
+                        "isWaitFirstFrameDetect": false,
+                        "level": 2,
+                        "maxTrackingNum": 5,
+                        "scalePivotPoint1": 0,
+                        "scalePivotPoint2": 18,
+                        "type": "FaceTracking",
+                        "xAxisRotateTrack": true,
+                        "xAxisScale": true,
+                        "xAxisTrack": true,
+                        "yAxisRotateTrack": true,
+                        "yAxisScale": true,
+                        "yAxisTrack": true,
+                        "zAxisRotateTrack": true,
+                        "zOffset": 0,
+                        "version": 2
+                     },
+                     {
+                        "type": "EntityIdentifier",
+                        "name": "眉妆",
+                        "id": -1054,
+                        "originID": -1054,
+                        "enabled": true
+                     }
+                  ]
+               }
+            ],
+            "enabled": true,
+            "version": 0,
+            "components": [
+               {
+                  "type": "ScreenTransform",
+                  "position": {
+                     "x": 0,
+                     "y": 0,
+                     "z": 0
+                  },
+                  "rotation": {
+                     "x": 0,
+                     "y": 0,
+                     "z": 0,
+                     "w": 1
+                  },
+                  "scale": {
+                     "x": 1,
+                     "y": 1,
+                     "z": 1
+                  },
+                  "anchor": {
+                     "left": 0,
+                     "right": 0,
+                     "top": 0,
+                     "bottom": 0
+                  },
+                  "offset": {
+                     "left": -360,
+                     "right": 360,
+                     "top": 640,
+                     "bottom": -640
+                  },
+                  "pivot": {
+                     "x": 0,
+                     "y": 0
+                  },
+                  "ePinToEdge": 0,
+                  "eFixSize": 3,
+                  "eEditingMode": 0,
+                  "eKeepRatio": false,
+                  "enabled": true,
+                  "entityId": -1024,
+                  "componentID": -1301,
+                  "objectEnabled": true
+               },
+               {
+                  "componentID": -1302,
+                  "enabled": true,
+                  "entityId": -1024,
+                  "renderTargetKey": "RenderTarget",
+                  "type": "Camera",
+                  "version": 8
+               },
+               {
+                  "type": "EntityIdentifier",
+                  "name": "摄像头",
+                  "id": -1024
+               }
+            ]
+         }
+      ],
+      "components": [
+         {
+            "anchor": {
+               "bottom": 0,
+               "left": 0,
+               "right": 0,
+               "top": 0
+            },
+            "offset": {
+               "bottom": 0,
+               "left": 0,
+               "right": 0,
+               "top": 0
+            },
+            "pivot": {
+               "x": 0,
+               "y": 0
+            },
+            "ePinToEdge": 0,
+            "eFixSize": 3,
+            "eEditingMode": 0,
+            "eKeepRatio": false,
+            "position": {
+               "x": 0,
+               "y": 0,
+               "z": 0
+            },
+            "scale": {
+               "x": 1,
+               "y": 1,
+               "z": 1
+            },
+            "rotation": {
+               "w": 0,
+               "x": 0,
+               "y": 0,
+               "z": 0
+            },
+            "entityId": -1016,
+            "componentID": -1303,
+            "type": "ScreenTransform",
+            "enabled": true,
+            "version": 2,
+            "objectEnabled": true
+         },
+         {
+            "enabled": true,
+            "entityId": -1016,
+            "tips": "提示语",
+            "type": "Tips",
+            "version": 17,
+            "image": "",
+            "componentID": -1304
+         },
+         {
+            "type": "EntityIdentifier",
+            "name": "拍摄模板",
+            "id": -1016
+         }
+      ],
+      "enabled": true,
+      "version": 0,
+      "inputFormats": [
+         {
+            "key": "DeviceCameraTexture",
+            "type": "TextureData",
+            "properties": {}
+         }
+      ]
+   },
+   "inputSources": {
+      "RenderTarget": {
+         "key": "RenderTarget",
+         "path": "RenderTarget.rdt",
+         "hash": "1007a798a17b0b0b3b7e21c6a2e8b805",
+         "label": "RenderTarget.rdt",
+         "type": "RenderTarget",
+         "inputKey": "DeviceCameraTexture"
+      },
+      "DeviceCameraTexture": {
+         "key": "DeviceCameraTexture",
+         "path": "DeviceCameraTexture.tex",
+         "hash": "18167426118cbf6da2972283f3318e72",
+         "label": "DeviceCameraTexture.tex",
+         "type": "TextureData"
+      }
+   }
+}

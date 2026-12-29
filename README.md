@@ -144,3 +144,4 @@ Note:
 ## Learn more about TUI-LiveKit-Electron and TRTC
 1. [Our web site](https://trtc.io/)
 2. [Online API document](https://trtc.io/document)
+3. [XMagic beauty resource package (customer integration & template.json fields)](docs/xmagic-resource-package.md)

@@ -184,6 +184,7 @@ import {
   LiveEndedReason,
   LiveListEventInfo,
   BattleEvent,
+  useBarrageState,
 } from 'tuikit-atomicx-vue3-electron';
 import { useElectronLogin, type ForceLogoutNoticePayload } from '../TUILiveKit/hooks/useElectronLogin';
 import { releaseBeautyResourcesOnLogout } from '../TUILiveKit/utils/beautyLogoutCleanup';
@@ -225,6 +226,8 @@ import { mapToRoomEngineLanguage } from '../TUILiveKit/utils/common';
 import { LIVE_NAME_MAX_UTF8_BYTES } from '../TUILiveKit/constants/tuiConstant';
 
 console.log('TRTC SDK version:', trtcCloud.getSDKVersion());
+
+const { sendCustomMessage, sendTextMessage, sendGiftMessage } = useBarrageState();
 
 const nativeId = ref<number | Uint8Array | null>(null);
 
@@ -1052,11 +1055,11 @@ onBeforeUnmount(() => {
   --live-empty-slot-bg: #0e1728;
   --live-placeholder-text: rgba(255, 255, 255, 0.74);
 
-  // Scoped dark-theme contrast tuning for Electron main view.
-  --bg-color-topbar: var(--live-shell-bg);
-  --bg-color-operate: var(--live-panel-bg);
-  --bg-color-bubble-reciprocal: rgba(255, 255, 255, 0.08);
-  --stroke-color-primary: var(--live-panel-border);
+  // // Scoped dark-theme contrast tuning for Electron main view.
+  // --bg-color-topbar: var(--live-shell-bg);
+  // --bg-color-operate: var(--live-panel-bg);
+  // --bg-color-bubble-reciprocal: rgba(255, 255, 255, 0.08);
+  // --stroke-color-primary: var(--live-panel-border);
 
   &.is-logout-transitioning {
     pointer-events: none;

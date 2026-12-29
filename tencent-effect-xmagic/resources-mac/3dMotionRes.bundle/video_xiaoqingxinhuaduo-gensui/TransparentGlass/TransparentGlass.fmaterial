@@ -1,0 +1,74 @@
+{
+    "renderState": {
+        "colorWrite": true,
+        "depthWrite": false,
+        "depthCulling": true,
+        "doubleSided": false,
+        "cullingMode": "BACK"
+    },
+    "shaderResourceKey": "01ad42aa-5b05-4216-a875-2c74d87a094d",
+    "values": {
+        "baseColorFactor": [
+            1,
+            1,
+            1,
+            1
+        ],
+        "AlbedoColorEnable": false,
+        "AlbedoTexture": "",
+        "NormalTextureEnable": false,
+        "NormalIntensity": 1,
+        "NormalTexture": "",
+        "Metallic": 0,
+        "Roughness": 0,
+        "RadianceTexture": "",
+        "FBOTexture": "",
+        "IBLRotation": 0.20000000298023224,
+        "IBLExposure": 1,
+        "ReflectionLimit": 5,
+        "vertexAnimation": false,
+        "AnimationSpeed": 1,
+        "AnimationAmplitude": 0.05000000074505806,
+        "AnimationFrequency": 5,
+        "emissiveEnable": false,
+        "EmissiveColor": [
+            1,
+            1,
+            1,
+            1
+        ],
+        "EmissiveTexture": "",
+        "EmissiveIntensity": 1,
+        "RimLightEnable": false,
+        "RimColor": [
+            0.6666659712791443,
+            0.9882299900054932,
+            0.24706000089645386,
+            1
+        ],
+        "RimFallOff": 10,
+        "IridescenceEnable": false,
+        "IridescenceIntensity": 0.10000000149011612,
+        "IridescenceFalloff": 0,
+        "IridescenceSaturation": 1,
+        "refractionEnabled": true,
+        "EdgeThickness": 0.10000000149011612,
+        "ChromaticAberration": 0,
+        "RefractionOffset": 0,
+        "RefractionIndex": 1,
+        "RefractionIntensityX": -1,
+        "RefractionIntensityY": -1,
+        "FresnelColor": [
+            0.3568600118160248,
+            0.37646999955177307,
+            0.4039199948310852,
+            1
+        ],
+        "FresnelFalloff": 4,
+        "FresnelIntensity": 3.799999952316284,
+        "blurEnable": false,
+        "BlurRadius": 0,
+        "noiseEnable": false,
+        "NoiseTexture": ""
+    }
+}

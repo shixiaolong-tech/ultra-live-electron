@@ -1,0 +1,1251 @@
+{
+ "object_tree_root": {
+  "children": [
+   {
+    "children": [
+     {
+      "children": [
+       {
+        "children": [],
+        "components": [
+         {
+          "componentID": 0,
+          "enabled": true,
+          "entityId": 0,
+          "needReload": true,
+          "objectEnabled": true,
+          "paused": false,
+          "position": {
+           "x": 1.0468989610671997,
+           "y": 2.34651780128479,
+           "z": 10.574397087097168
+          },
+          "rotation": {
+           "w": 0.049803849309682846,
+           "x": 0.05926976725459099,
+           "y": -0.6413912177085876,
+           "z": 0.7632980942726135
+          },
+          "scale": {
+           "x": 0.009999999776482582,
+           "y": 0.009999999776482582,
+           "z": 0.009999999776482582
+          },
+          "skipUpdate": false,
+          "type": "BasicTransform",
+          "visible": true,
+          "eEuler": {
+           "x": 80.19655590026682,
+           "y": 1.5238751500074506,
+           "z": 171.25055771673104
+          }
+         },
+         {
+          "guid": "639ddb8f-af33-418d-8956-0d90ab79e13f",
+          "type": "PrefabEntityShadow",
+          "enabled": true
+         }
+        ],
+        "enabled": true,
+        "forbid": false,
+        "id": 0,
+        "name": "Cinema_4D_编辑器"
+       },
+       {
+        "children": [
+         {
+          "children": [],
+          "components": [
+           {
+            "componentID": 0,
+            "enabled": true,
+            "entityId": 0,
+            "needReload": true,
+            "objectEnabled": true,
+            "paused": false,
+            "position": {
+             "x": 0,
+             "y": 0,
+             "z": 0
+            },
+            "rotation": {
+             "w": 1,
+             "x": 0,
+             "y": 0,
+             "z": 0
+            },
+            "scale": {
+             "x": 1,
+             "y": 1,
+             "z": 1
+            },
+            "skipUpdate": false,
+            "type": "BasicTransform",
+            "visible": true,
+            "eEuler": {
+             "x": 0,
+             "y": 0,
+             "z": 0
+            }
+           },
+           {
+            "componentID": 0,
+            "enabled": true,
+            "entityId": 0,
+            "layers": 1,
+            "needReload": true,
+            "paused": false,
+            "type": "LayerSetComponent"
+           },
+           {
+            "castShadow": true,
+            "componentID": 0,
+            "enabled": true,
+            "entityId": 0,
+            "frustumCulling": true,
+            "meshIndex": 0,
+            "meshName": "网格",
+            "needReload": true,
+            "paused": false,
+            "primitiveConfigs": [
+             {
+              "materialResourceKey": "dd0999c7-6743-4c60-8c5f-85fa611abeee",
+              "meshResourceKey": "d8ff4186-54a6-4c51-934e-f75d8cb0a6d9"
+             }
+            ],
+            "priority": 4,
+            "receiveShadow": true,
+            "skinned": true,
+            "type": "MeshRenderer3DComponentV2"
+           },
+           {
+            "guid": "def8e38c-0929-4ed2-9ef7-6cb705e248dd",
+            "type": "PrefabEntityShadow",
+            "enabled": true
+           }
+          ],
+          "enabled": true,
+          "forbid": false,
+          "id": 0,
+          "name": "SHEET_HAT_Baked"
+         },
+         {
+          "children": [
+           {
+            "children": [
+             {
+              "children": [
+               {
+                "children": [
+                 {
+                  "children": [],
+                  "components": [
+                   {
+                    "componentID": 0,
+                    "enabled": true,
+                    "entityId": 0,
+                    "needReload": true,
+                    "objectEnabled": true,
+                    "paused": false,
+                    "position": {
+                     "x": -0.0000044434618757804856,
+                     "y": 23.624242782592773,
+                     "z": -3.3946423530578613
+                    },
+                    "rotation": {
+                     "w": 7.244990829491371e-9,
+                     "x": -3.8067568652877526e-8,
+                     "y": 0.0959627702832222,
+                     "z": -0.9953849911689758
+                    },
+                    "scale": {
+                     "x": 1,
+                     "y": 1,
+                     "z": 0.999999463558197
+                    },
+                    "skipUpdate": false,
+                    "type": "BasicTransform",
+                    "visible": true,
+                    "eEuler": {
+                     "x": 11.01347436064491,
+                     "y": 0.000004421760978540701,
+                     "z": -180.00003704017206
+                    }
+                   },
+                   {
+                    "componentID": 0,
+                    "enabled": true,
+                    "entityId": 0,
+                    "needReload": true,
+                    "paused": false,
+                    "type": "Bone3DComponent"
+                   },
+                   {
+                    "guid": "0ceaa77a-5145-4c17-ad46-b9937edcf61c",
+                    "type": "PrefabEntityShadow",
+                    "enabled": true
+                   }
+                  ],
+                  "enabled": true,
+                  "forbid": false,
+                  "id": 0,
+                  "name": "关节_5"
+                 }
+                ],
+                "components": [
+                 {
+                  "componentID": 0,
+                  "enabled": true,
+                  "entityId": 0,
+                  "needReload": true,
+                  "objectEnabled": true,
+                  "paused": false,
+                  "position": {
+                   "x": -25.757272720336914,
+                   "y": -0.29854992032051086,
+                   "z": 8.836809115564392e-7
+                  },
+                  "rotation": {
+                   "w": 0.5177924633026123,
+                   "x": 0.4815506041049957,
+                   "y": -0.5177924633026123,
+                   "z": 0.4815506041049957
+                  },
+                  "scale": {
+                   "x": 0.9999999403953552,
+                   "y": 0.9999998807907104,
+                   "z": 0.9999999403953552
+                  },
+                  "skipUpdate": false,
+                  "type": "BasicTransform",
+                  "visible": true,
+                  "eEuler": {
+                   "x": 90.00002094909811,
+                   "y": -4.153921774362004,
+                   "z": 90.00002094909811
+                  }
+                 },
+                 {
+                  "componentID": 0,
+                  "enabled": true,
+                  "entityId": 0,
+                  "needReload": true,
+                  "paused": false,
+                  "type": "Bone3DComponent"
+                 },
+                 {
+                  "guid": "c10094da-0497-40a3-b93b-f0462e027d77",
+                  "type": "PrefabEntityShadow",
+                  "enabled": true
+                 }
+                ],
+                "enabled": true,
+                "forbid": false,
+                "id": 0,
+                "name": "关节"
+               },
+               {
+                "children": [
+                 {
+                  "children": [],
+                  "components": [
+                   {
+                    "componentID": 0,
+                    "enabled": true,
+                    "entityId": 0,
+                    "needReload": true,
+                    "objectEnabled": true,
+                    "paused": false,
+                    "position": {
+                     "x": -0.00000681437131788698,
+                     "y": 24.078384399414062,
+                     "z": 1.2906778579235834e-7
+                    },
+                    "rotation": {
+                     "w": 1,
+                     "x": -1.30385160446167e-8,
+                     "y": -2.7612122366349467e-8,
+                     "z": -5.960479332323132e-10
+                    },
+                    "scale": {
+                     "x": 1,
+                     "y": 1,
+                     "z": 1
+                    },
+                    "skipUpdate": false,
+                    "type": "BasicTransform",
+                    "visible": true,
+                    "eEuler": {
+                     "x": -0.0000014941041936658078,
+                     "y": -0.0000031641168073664705,
+                     "z": -6.830211738864538e-8
+                    }
+                   },
+                   {
+                    "componentID": 0,
+                    "enabled": true,
+                    "entityId": 0,
+                    "needReload": true,
+                    "paused": false,
+                    "type": "Bone3DComponent"
+                   },
+                   {
+                    "guid": "0cb16f59-dd53-4b5e-8b86-1da47ff94587",
+                    "type": "PrefabEntityShadow",
+                    "enabled": true
+                   }
+                  ],
+                  "enabled": true,
+                  "forbid": false,
+                  "id": 0,
+                  "name": "关节_5_3"
+                 }
+                ],
+                "components": [
+                 {
+                  "componentID": 0,
+                  "enabled": true,
+                  "entityId": 0,
+                  "needReload": true,
+                  "objectEnabled": true,
+                  "paused": false,
+                  "position": {
+                   "x": 22.809146881103516,
+                   "y": 0.4992748498916626,
+                   "z": -6.373730911946041e-7
+                  },
+                  "rotation": {
+                   "w": 0.52901691198349,
+                   "x": 0.46919193863868713,
+                   "y": 0.5290170311927795,
+                   "z": -0.46919193863868713
+                  },
+                  "scale": {
+                   "x": 1.0000001192092896,
+                   "y": 0.9999999403953552,
+                   "z": 1
+                  },
+                  "skipUpdate": false,
+                  "type": "BasicTransform",
+                  "visible": true,
+                  "eEuler": {
+                   "x": 90.00002963966904,
+                   "y": 6.8595413514198444,
+                   "z": -90.00002963966904
+                  }
+                 },
+                 {
+                  "componentID": 0,
+                  "enabled": true,
+                  "entityId": 0,
+                  "needReload": true,
+                  "paused": false,
+                  "type": "Bone3DComponent"
+                 },
+                 {
+                  "guid": "ccbca000-c238-437a-8d2a-b631a3ecf018",
+                  "type": "PrefabEntityShadow",
+                  "enabled": true
+                 }
+                ],
+                "enabled": true,
+                "forbid": false,
+                "id": 0,
+                "name": "关节_5_2"
+               },
+               {
+                "children": [
+                 {
+                  "children": [],
+                  "components": [
+                   {
+                    "componentID": 0,
+                    "enabled": true,
+                    "entityId": 0,
+                    "needReload": true,
+                    "objectEnabled": true,
+                    "paused": false,
+                    "position": {
+                     "x": 10.957834243774414,
+                     "y": 25.529619216918945,
+                     "z": 15.317412376403809
+                    },
+                    "rotation": {
+                     "w": 7.095074749940977e-8,
+                     "x": -2.11135304795107e-8,
+                     "y": 0.9953304529190063,
+                     "z": 0.09652627259492874
+                    },
+                    "scale": {
+                     "x": 1,
+                     "y": 1.000000238418579,
+                     "z": 0.9999999403953552
+                    },
+                    "skipUpdate": false,
+                    "type": "BasicTransform",
+                    "visible": true,
+                    "eEuler": {
+                     "x": -168.92169055542448,
+                     "y": 0.000007858854532418073,
+                     "z": 180.00003425501626
+                    }
+                   },
+                   {
+                    "componentID": 0,
+                    "enabled": true,
+                    "entityId": 0,
+                    "needReload": true,
+                    "paused": false,
+                    "type": "Bone3DComponent"
+                   },
+                   {
+                    "guid": "1822a50f-2f58-4df6-8f8d-33efbc0ab535",
+                    "type": "PrefabEntityShadow",
+                    "enabled": true
+                   }
+                  ],
+                  "enabled": true,
+                  "forbid": false,
+                  "id": 0,
+                  "name": "关节_5_5"
+                 }
+                ],
+                "components": [
+                 {
+                  "componentID": 0,
+                  "enabled": true,
+                  "entityId": 0,
+                  "needReload": true,
+                  "objectEnabled": true,
+                  "paused": false,
+                  "position": {
+                   "x": -15.993010520935059,
+                   "y": 22.78915023803711,
+                   "z": -9.788840293884277
+                  },
+                  "rotation": {
+                   "w": 0.7066379189491272,
+                   "x": -0.025747276842594147,
+                   "y": -0.7066378593444824,
+                   "z": -0.025747252628207207
+                  },
+                  "scale": {
+                   "x": 1,
+                   "y": 0.9999998211860657,
+                   "z": 0.9999999403953552
+                  },
+                  "skipUpdate": false,
+                  "type": "BasicTransform",
+                  "visible": true,
+                  "eEuler": {
+                   "x": -89.99999750455804,
+                   "y": -85.8266165485341,
+                   "z": -89.999995541201
+                  }
+                 },
+                 {
+                  "componentID": 0,
+                  "enabled": true,
+                  "entityId": 0,
+                  "needReload": true,
+                  "paused": false,
+                  "type": "Bone3DComponent"
+                 },
+                 {
+                  "guid": "1f9dba0b-a589-4cae-86a2-e633d2e347a1",
+                  "type": "PrefabEntityShadow",
+                  "enabled": true
+                 }
+                ],
+                "enabled": true,
+                "forbid": false,
+                "id": 0,
+                "name": "关节_5_4"
+               },
+               {
+                "children": [
+                 {
+                  "children": [],
+                  "components": [
+                   {
+                    "componentID": 0,
+                    "enabled": true,
+                    "entityId": 0,
+                    "needReload": true,
+                    "objectEnabled": true,
+                    "paused": false,
+                    "position": {
+                     "x": -14.876404762268066,
+                     "y": 24.283573150634766,
+                     "z": 0.7158869504928589
+                    },
+                    "rotation": {
+                     "w": 1,
+                     "x": -2.60770320892334e-8,
+                     "y": -2.823448319588806e-8,
+                     "z": 2.609024107869118e-15
+                    },
+                    "scale": {
+                     "x": 1,
+                     "y": 1,
+                     "z": 1
+                    },
+                    "skipUpdate": false,
+                    "type": "BasicTransform",
+                    "visible": true,
+                    "eEuler": {
+                     "x": -0.000002988208383559678,
+                     "y": -0.000003235434120827826,
+                     "z": 2.1460168286554382e-13
+                    }
+                   },
+                   {
+                    "componentID": 0,
+                    "enabled": true,
+                    "entityId": 0,
+                    "needReload": true,
+                    "paused": false,
+                    "type": "Bone3DComponent"
+                   },
+                   {
+                    "guid": "3416ee9c-b8ab-4eae-9f83-120c25f24a02",
+                    "type": "PrefabEntityShadow",
+                    "enabled": true
+                   }
+                  ],
+                  "enabled": true,
+                  "forbid": false,
+                  "id": 0,
+                  "name": "关节_5_7"
+                 }
+                ],
+                "components": [
+                 {
+                  "componentID": 0,
+                  "enabled": true,
+                  "entityId": 0,
+                  "needReload": true,
+                  "objectEnabled": true,
+                  "paused": false,
+                  "position": {
+                   "x": 18.389982223510742,
+                   "y": 19.990711212158203,
+                   "z": 2.622985363006592
+                  },
+                  "rotation": {
+                   "w": 0.7058234810829163,
+                   "x": -0.042581990361213684,
+                   "y": 0.7058234810829163,
+                   "z": 0.04258199408650398
+                  },
+                  "scale": {
+                   "x": 1,
+                   "y": 0.9999999403953552,
+                   "z": 1
+                  },
+                  "skipUpdate": false,
+                  "type": "BasicTransform",
+                  "visible": true,
+                  "eEuler": {
+                   "x": -90.00003049670492,
+                   "y": 83.0951443156002,
+                   "z": 90.00003079910836
+                  }
+                 },
+                 {
+                  "componentID": 0,
+                  "enabled": true,
+                  "entityId": 0,
+                  "needReload": true,
+                  "paused": false,
+                  "type": "Bone3DComponent"
+                 },
+                 {
+                  "guid": "b505b1f4-4dee-4af6-b6c9-c5ea794cb19d",
+                  "type": "PrefabEntityShadow",
+                  "enabled": true
+                 }
+                ],
+                "enabled": true,
+                "forbid": false,
+                "id": 0,
+                "name": "关节_5_6"
+               }
+              ],
+              "components": [
+               {
+                "componentID": 0,
+                "enabled": true,
+                "entityId": 0,
+                "needReload": true,
+                "objectEnabled": true,
+                "paused": false,
+                "position": {
+                 "x": 33.4688835144043,
+                 "y": 68.10454559326172,
+                 "z": -0.7501049041748047
+                },
+                "rotation": {
+                 "w": 0.7070994973182678,
+                 "x": -0.003224118845537305,
+                 "y": -0.707099437713623,
+                 "z": 0.003224149812012911
+                },
+                "scale": {
+                 "x": 0.9999999403953552,
+                 "y": 0.9999999403953552,
+                 "z": 0.9999999403953552
+                },
+                "skipUpdate": false,
+                "type": "BasicTransform",
+                "visible": true,
+                "eEuler": {
+                 "x": -0.5224952798383944,
+                 "y": -90.00001872397223,
+                 "z": 0
+                }
+               },
+               {
+                "componentID": 0,
+                "enabled": true,
+                "entityId": 0,
+                "needReload": true,
+                "paused": false,
+                "type": "Bone3DComponent"
+               },
+               {
+                "guid": "5b6d6650-4dc3-4508-af3e-4b26e7fc9ed7",
+                "type": "PrefabEntityShadow",
+                "enabled": true
+               }
+              ],
+              "enabled": true,
+              "forbid": false,
+              "id": 0,
+              "name": "关节_3"
+             }
+            ],
+            "components": [
+             {
+              "componentID": 0,
+              "enabled": true,
+              "entityId": 0,
+              "needReload": true,
+              "objectEnabled": true,
+              "paused": false,
+              "position": {
+               "x": 0.000003824116447503911,
+               "y": 0.2866515517234802,
+               "z": -0.21548594534397125
+              },
+              "rotation": {
+               "w": 7.096064846834338e-10,
+               "x": -1.1925031628834404e-8,
+               "y": 0.005924521014094353,
+               "z": 0.999982476234436
+              },
+              "scale": {
+               "x": 1,
+               "y": 0.9999993443489075,
+               "z": 0.997040331363678
+              },
+              "skipUpdate": false,
+              "type": "BasicTransform",
+              "visible": true,
+              "eEuler": {
+               "x": -0.6789042302495624,
+               "y": -0.0000013660025516949367,
+               "z": 180.00003735853505
+              }
+             },
+             {
+              "componentID": 0,
+              "enabled": true,
+              "entityId": 0,
+              "needReload": true,
+              "paused": false,
+              "type": "Bone3DComponent"
+             },
+             {
+              "guid": "1c1aebca-3e22-4f84-9185-0178b047df1a",
+              "type": "PrefabEntityShadow",
+              "enabled": true
+             }
+            ],
+            "enabled": true,
+            "forbid": false,
+            "id": 0,
+            "name": "关节_2"
+           },
+           {
+            "children": [
+             {
+              "children": [
+               {
+                "children": [],
+                "components": [
+                 {
+                  "componentID": 0,
+                  "enabled": true,
+                  "entityId": 0,
+                  "needReload": true,
+                  "objectEnabled": true,
+                  "paused": false,
+                  "position": {
+                   "x": -0.0000017401166587660555,
+                   "y": 66.95789337158203,
+                   "z": 15.378119468688965
+                  },
+                  "rotation": {
+                   "w": 0.9841917157173157,
+                   "x": 0.17710654437541962,
+                   "y": 3.4002758941831246e-11,
+                   "z": 7.731960849355346e-9
+                  },
+                  "scale": {
+                   "x": 1,
+                   "y": 1.0000001192092896,
+                   "z": 1
+                  },
+                  "skipUpdate": false,
+                  "type": "BasicTransform",
+                  "visible": true,
+                  "eEuler": {
+                   "x": 20.402543525620032,
+                   "y": 1.607543552241919e-7,
+                   "z": 8.713211305281729e-7
+                  }
+                 },
+                 {
+                  "componentID": 0,
+                  "enabled": true,
+                  "entityId": 0,
+                  "needReload": true,
+                  "paused": false,
+                  "type": "Bone3DComponent"
+                 },
+                 {
+                  "guid": "14be6f15-df48-45d3-a21d-ae9066924281",
+                  "type": "PrefabEntityShadow",
+                  "enabled": true
+                 }
+                ],
+                "enabled": true,
+                "forbid": false,
+                "id": 0,
+                "name": "关节_4"
+               }
+              ],
+              "components": [
+               {
+                "componentID": 0,
+                "enabled": true,
+                "entityId": 0,
+                "needReload": true,
+                "objectEnabled": true,
+                "paused": false,
+                "position": {
+                 "x": -0.000004853010977967642,
+                 "y": 36.74319839477539,
+                 "z": 35.569515228271484
+                },
+                "rotation": {
+                 "w": 0.8931874632835388,
+                 "x": 0.4496845006942749,
+                 "y": 7.107813643214556e-11,
+                 "z": 1.9580630450377612e-8
+                },
+                "scale": {
+                 "x": 0.9999999403953552,
+                 "y": 0.9999998807907104,
+                 "z": 0.9999998807907104
+                },
+                "skipUpdate": false,
+                "type": "BasicTransform",
+                "visible": true,
+                "eEuler": {
+                 "x": 53.446898319747746,
+                 "y": 0.0000010162660097121114,
+                 "z": 0.000002000449430054073
+                }
+               },
+               {
+                "componentID": 0,
+                "enabled": true,
+                "entityId": 0,
+                "needReload": true,
+                "paused": false,
+                "type": "Bone3DComponent"
+               },
+               {
+                "guid": "3573d74d-b22d-42cf-bc0a-dfe04ab13b80",
+                "type": "PrefabEntityShadow",
+                "enabled": true
+               }
+              ],
+              "enabled": true,
+              "forbid": false,
+              "id": 0,
+              "name": "关节_3_2"
+             }
+            ],
+            "components": [
+             {
+              "componentID": 0,
+              "enabled": true,
+              "entityId": 0,
+              "needReload": true,
+              "objectEnabled": true,
+              "paused": false,
+              "position": {
+               "x": -4.850746790907579e-7,
+               "y": 92.91122436523438,
+               "z": -76.1728744506836
+              },
+              "rotation": {
+               "w": 0.0027822440024465322,
+               "x": 0.9999961256980896,
+               "y": -3.508665526088389e-13,
+               "z": 4.358689764671908e-8
+              },
+              "scale": {
+               "x": 1,
+               "y": 0.9999998807907104,
+               "z": 0.9943277835845947
+              },
+              "skipUpdate": false,
+              "type": "BasicTransform",
+              "visible": true,
+              "eEuler": {
+               "x": 179.6812152887698,
+               "y": 0.000004994672130760424,
+               "z": 1.393665692814003e-8
+              }
+             },
+             {
+              "componentID": 0,
+              "enabled": true,
+              "entityId": 0,
+              "needReload": true,
+              "paused": false,
+              "type": "Bone3DComponent"
+             },
+             {
+              "guid": "3ec6f6a7-637b-4b88-b530-3ea1f389edcf",
+              "type": "PrefabEntityShadow",
+              "enabled": true
+             }
+            ],
+            "enabled": true,
+            "forbid": false,
+            "id": 0,
+            "name": "关节_2_2"
+           },
+           {
+            "children": [
+             {
+              "children": [
+               {
+                "children": [],
+                "components": [
+                 {
+                  "componentID": 0,
+                  "enabled": true,
+                  "entityId": 0,
+                  "needReload": true,
+                  "objectEnabled": true,
+                  "paused": false,
+                  "position": {
+                   "x": -0.0000010131888075193274,
+                   "y": 68.85423278808594,
+                   "z": 18.124788284301758
+                  },
+                  "rotation": {
+                   "w": 0.9840860366821289,
+                   "x": 0.17769268155097961,
+                   "y": 3.128066694557674e-8,
+                   "z": -1.3415418997908546e-8
+                  },
+                  "scale": {
+                   "x": 1,
+                   "y": 1.000000238418579,
+                   "z": 1.000000238418579
+                  },
+                  "skipUpdate": false,
+                  "type": "BasicTransform",
+                  "visible": true,
+                  "eEuler": {
+                   "x": 20.470791984537666,
+                   "y": 0.000003254291608208855,
+                   "z": -0.000002149769275209531
+                  }
+                 },
+                 {
+                  "componentID": 0,
+                  "enabled": true,
+                  "entityId": 0,
+                  "needReload": true,
+                  "paused": false,
+                  "type": "Bone3DComponent"
+                 },
+                 {
+                  "guid": "e8e9661a-a405-460d-8bc8-8da14722c65d",
+                  "type": "PrefabEntityShadow",
+                  "enabled": true
+                 }
+                ],
+                "enabled": true,
+                "forbid": false,
+                "id": 0,
+                "name": "关节_4_2"
+               }
+              ],
+              "components": [
+               {
+                "componentID": 0,
+                "enabled": true,
+                "entityId": 0,
+                "needReload": true,
+                "objectEnabled": true,
+                "paused": false,
+                "position": {
+                 "x": -0.0000011908000487892423,
+                 "y": 35.65168380737305,
+                 "z": 33.30473709106445
+                },
+                "rotation": {
+                 "w": 5.789177137671686e-8,
+                 "x": -3.147769689348934e-8,
+                 "y": 0.9491227269172668,
+                 "z": 0.31490638852119446
+                },
+                "scale": {
+                 "x": 1,
+                 "y": 0.9999997615814209,
+                 "z": 0.9999999403953552
+                },
+                "skipUpdate": false,
+                "type": "BasicTransform",
+                "visible": true,
+                "eEuler": {
+                 "x": -143.28970367607013,
+                 "y": 0.000005160502224439366,
+                 "z": 180.000031935323
+                }
+               },
+               {
+                "componentID": 0,
+                "enabled": true,
+                "entityId": 0,
+                "needReload": true,
+                "paused": false,
+                "type": "Bone3DComponent"
+               },
+               {
+                "guid": "2e517234-d23b-4065-a4fe-08f7063d3e57",
+                "type": "PrefabEntityShadow",
+                "enabled": true
+               }
+              ],
+              "enabled": true,
+              "forbid": false,
+              "id": 0,
+              "name": "关节_3_3"
+             }
+            ],
+            "components": [
+             {
+              "componentID": 0,
+              "enabled": true,
+              "entityId": 0,
+              "needReload": true,
+              "objectEnabled": true,
+              "paused": false,
+              "position": {
+               "x": -0.0000033070352856157115,
+               "y": 93.33243560791016,
+               "z": 75.65615844726562
+              },
+              "rotation": {
+               "w": 0.7071068286895752,
+               "x": 0.7071068286895752,
+               "y": 5.0242962053173926e-15,
+               "z": 3.090862321641907e-8
+              },
+              "scale": {
+               "x": 1,
+               "y": 1,
+               "z": 1
+              },
+              "skipUpdate": false,
+              "type": "BasicTransform",
+              "visible": true,
+              "eEuler": {
+               "x": 90.00002642216822,
+               "y": 0.000002504479497655139,
+               "z": 0.000002504478683432864
+              }
+             },
+             {
+              "componentID": 0,
+              "enabled": true,
+              "entityId": 0,
+              "needReload": true,
+              "paused": false,
+              "type": "Bone3DComponent"
+             },
+             {
+              "guid": "fa9940ad-c912-490a-9922-f4d0b4fea549",
+              "type": "PrefabEntityShadow",
+              "enabled": true
+             }
+            ],
+            "enabled": true,
+            "forbid": false,
+            "id": 0,
+            "name": "关节_2_3"
+           }
+          ],
+          "components": [
+           {
+            "componentID": 0,
+            "enabled": true,
+            "entityId": 0,
+            "needReload": true,
+            "objectEnabled": true,
+            "paused": false,
+            "position": {
+             "x": 1.667485594047946e-13,
+             "y": 53.811973571777344,
+             "z": 8.881784197001252e-16
+            },
+            "rotation": {
+             "w": 0.500693142414093,
+             "x": -0.49930596351623535,
+             "y": 0.49930599331855774,
+             "z": -0.5006932020187378
+            },
+            "scale": {
+             "x": 1,
+             "y": 0.9999999403953552,
+             "z": 0.9999999403953552
+            },
+            "skipUpdate": false,
+            "type": "BasicTransform",
+            "visible": true,
+            "eEuler": {
+             "x": 0.0018457012235600437,
+             "y": 89.84578678665912,
+             "z": -90.00652449114384
+            }
+           },
+           {
+            "componentID": 0,
+            "enabled": true,
+            "entityId": 0,
+            "needReload": true,
+            "paused": false,
+            "type": "Bone3DComponent"
+           },
+           {
+            "guid": "9020dbf2-0853-4fcc-9fd8-1c93cec0be48",
+            "type": "PrefabEntityShadow",
+            "enabled": true
+           }
+          ],
+          "enabled": true,
+          "forbid": false,
+          "id": 0,
+          "name": "关节_1"
+         }
+        ],
+        "components": [
+         {
+          "componentID": 0,
+          "enabled": true,
+          "entityId": 0,
+          "needReload": true,
+          "objectEnabled": true,
+          "paused": false,
+          "position": {
+           "x": 0.004395873285830021,
+           "y": -0.010358765721321106,
+           "z": -0.04312872886657715
+          },
+          "rotation": {
+           "w": 0.7071067094802856,
+           "x": 0.7071068286895752,
+           "y": 0,
+           "z": 0
+          },
+          "scale": {
+           "x": 0.009999999776482582,
+           "y": 0.009999999776482582,
+           "z": 0.009999999776482582
+          },
+          "skipUpdate": false,
+          "type": "BasicTransform",
+          "visible": true,
+          "eEuler": {
+           "x": 90.00002642216951,
+           "y": 0,
+           "z": 0
+          }
+         },
+         {
+          "guid": "c61c3ce2-62b3-4dc6-9f94-906b3b371c71",
+          "type": "PrefabEntityShadow",
+          "enabled": true
+         }
+        ],
+        "enabled": true,
+        "forbid": false,
+        "id": 0,
+        "name": "bones"
+       }
+      ],
+      "components": [
+       {
+        "componentID": 0,
+        "enabled": true,
+        "entityId": 0,
+        "needReload": true,
+        "objectEnabled": true,
+        "paused": false,
+        "position": {
+         "x": 0,
+         "y": 0,
+         "z": 0
+        },
+        "rotation": {
+         "w": 1,
+         "x": 0,
+         "y": 0,
+         "z": 0
+        },
+        "scale": {
+         "x": 1,
+         "y": 1,
+         "z": 1
+        },
+        "skipUpdate": false,
+        "type": "BasicTransform",
+        "visible": true,
+        "eEuler": {
+         "x": 0,
+         "y": 0,
+         "z": 0
+        }
+       },
+       {
+        "guid": "86534ba9-2d4c-44fa-b694-bce7186f511e",
+        "type": "PrefabEntityShadow",
+        "enabled": true
+       }
+      ],
+      "enabled": true,
+      "forbid": false,
+      "id": 0,
+      "name": "Scene"
+     }
+    ],
+    "components": [
+     {
+      "componentID": 0,
+      "enabled": true,
+      "entityId": 0,
+      "needReload": true,
+      "objectEnabled": true,
+      "paused": false,
+      "position": {
+       "x": 0,
+       "y": 0,
+       "z": 0
+      },
+      "rotation": {
+       "w": 1,
+       "x": 0,
+       "y": 0,
+       "z": 0
+      },
+      "scale": {
+       "x": 1,
+       "y": 1,
+       "z": 1
+      },
+      "skipUpdate": false,
+      "type": "BasicTransform",
+      "visible": true,
+      "eEuler": {
+       "x": 0,
+       "y": 0,
+       "z": 0
+      }
+     },
+     {
+      "guid": "9425e5a2-5b3f-496e-acb2-4446d2b43fd5",
+      "type": "PrefabEntityShadow",
+      "enabled": true
+     }
+    ],
+    "enabled": true,
+    "forbid": false,
+    "id": 0,
+    "name": "scenes"
+   }
+  ],
+  "components": [
+   {
+    "componentID": 0,
+    "enabled": true,
+    "entityId": 0,
+    "needReload": true,
+    "objectEnabled": true,
+    "paused": false,
+    "position": {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    "rotation": {
+     "w": 1,
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    "scale": {
+     "x": 1,
+     "y": 1,
+     "z": 1
+    },
+    "skipUpdate": false,
+    "type": "BasicTransform",
+    "visible": true,
+    "eEuler": {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    }
+   },
+   {
+    "componentID": 0,
+    "enabled": true,
+    "entityId": 0,
+    "gltfResourceKey": "cb9ba115-e946-46c6-808a-02698854f257",
+    "needReload": true,
+    "paused": false,
+    "type": "GlbRenderComponent"
+   },
+   {
+    "guid": "2d3c652a-3526-4b8a-ba84-a625d8c9be30",
+    "type": "PrefabEntityShadow",
+    "enabled": true
+   }
+  ],
+  "enabled": true,
+  "forbid": true,
+  "id": 0,
+  "name": "hat2(prefab)"
+ },
+ "initialized": true
+}

@@ -10,6 +10,19 @@ const platform = os.platform();
 module.exports = defineConfig({
   transpileDependencies: true,
   publicPath: './',
+  // Dev-only: serve resource-package icons so the http://localhost page can
+  // load them (file:// would be blocked). Keep vue-cli's default static (public)
+  // intact, so builtin ./assets/... icons keep working.
+  devServer: {
+    setupMiddlewares(middlewares, devServer) {
+      devServer.app.use('/xmagic-icons', require('express').static(
+        path.resolve(__dirname, './tencent-effect-xmagic',
+          process.platform === 'darwin' ? 'resources-mac' : 'resources-win',
+          'beauty_panel', 'panel_icon')
+      ));
+      return middlewares;
+    },
+  },
   configureWebpack: {
     devtool: isProduction ? 'source-map' : 'inline-source-map',
     target: 'electron-renderer',

@@ -1,0 +1,477 @@
+{
+ "initialized": true,
+ "object_tree_root": {
+  "children": [
+   {
+    "children": [
+     {
+      "children": [
+       {
+        "children": [
+         {
+          "children": [
+           {
+            "children": [],
+            "components": [
+             {
+              "componentID": 0,
+              "enabled": true,
+              "entityId": 0,
+              "needReload": true,
+              "objectEnabled": true,
+              "paused": false,
+              "position": {
+               "x": 0,
+               "y": 0,
+               "z": 0
+              },
+              "rotation": {
+               "w": 1,
+               "x": 0,
+               "y": 0,
+               "z": 0
+              },
+              "scale": {
+               "x": 1,
+               "y": 1,
+               "z": 1
+              },
+              "skipUpdate": false,
+              "type": "BasicTransform",
+              "visible": true,
+              "eEuler": {
+               "x": 0,
+               "y": 0,
+               "z": 0
+              }
+             },
+             {
+              "castShadow": true,
+              "componentID": 0,
+              "enabled": true,
+              "entityId": 0,
+              "frustumCulling": true,
+              "meshResourceKey": "c576617c-2161-4c1c-87e3-e4f8162ea67c",
+              "needReload": true,
+              "paused": false,
+              "priority": 4,
+              "receiveShadow": true,
+              "skinInfoResourceKey": "",
+              "subMeshConfigs": [
+               {
+                "materialResourceKeys": [
+                 "7c12c48a-2458-48fc-ab12-62d784cb2398"
+                ]
+               }
+              ],
+              "syncAppearance": false,
+              "type": "MeshRenderer3DComponentV3"
+             },
+             {
+              "componentID": 0,
+              "enabled": true,
+              "entityId": 0,
+              "layers": 1,
+              "needReload": true,
+              "paused": false,
+              "type": "LayerSetComponent"
+             },
+             {
+              "blendShapeGroup": [
+               {
+                "blendShapeName": "Eye_BiaoQingJi.Eyes_LookDownLeft",
+                "blendShapeValue": 0
+               },
+               {
+                "blendShapeName": "Eye_BiaoQingJi.Eyes_LookDownRight",
+                "blendShapeValue": 0
+               },
+               {
+                "blendShapeName": "Eye_BiaoQingJi.Eyes_LookInLeft",
+                "blendShapeValue": 0
+               },
+               {
+                "blendShapeName": "Eye_BiaoQingJi.Eyes_LookInRight",
+                "blendShapeValue": 0
+               },
+               {
+                "blendShapeName": "Eye_BiaoQingJi.Eyes_LookOutLeft",
+                "blendShapeValue": 0
+               },
+               {
+                "blendShapeName": "Eye_BiaoQingJi.Eyes_LookOutRight",
+                "blendShapeValue": 0
+               },
+               {
+                "blendShapeName": "Eye_BiaoQingJi.Eyes_LookUpLeft",
+                "blendShapeValue": 0
+               },
+               {
+                "blendShapeName": "Eye_BiaoQingJi.Eyes_LookUpRight",
+                "blendShapeValue": 0
+               },
+               {
+                "blendShapeName": "Eye_BiaoQingJi.Eyes_WideLeft",
+                "blendShapeValue": 0
+               },
+               {
+                "blendShapeName": "Eye_BiaoQingJi.Eyes_WideRight",
+                "blendShapeValue": 0
+               }
+              ],
+              "componentID": 0,
+              "enabled": true,
+              "entityId": 0,
+              "meshMorphModel": 0,
+              "morphName": "Eyes_Geo",
+              "needReload": true,
+              "paused": false,
+              "type": "MeshMorphComponent"
+             },
+             {
+              "animojiConfig": [
+               {
+                "blendShapeName": "Eye_BiaoQingJi.Eyes_LookDownLeft",
+                "expressionName": ""
+               },
+               {
+                "blendShapeName": "Eye_BiaoQingJi.Eyes_LookDownRight",
+                "expressionName": ""
+               },
+               {
+                "blendShapeName": "Eye_BiaoQingJi.Eyes_LookInLeft",
+                "expressionName": ""
+               },
+               {
+                "blendShapeName": "Eye_BiaoQingJi.Eyes_LookInRight",
+                "expressionName": ""
+               },
+               {
+                "blendShapeName": "Eye_BiaoQingJi.Eyes_LookOutLeft",
+                "expressionName": ""
+               },
+               {
+                "blendShapeName": "Eye_BiaoQingJi.Eyes_LookOutRight",
+                "expressionName": ""
+               },
+               {
+                "blendShapeName": "Eye_BiaoQingJi.Eyes_LookUpLeft",
+                "expressionName": ""
+               },
+               {
+                "blendShapeName": "Eye_BiaoQingJi.Eyes_LookUpRight",
+                "expressionName": ""
+               },
+               {
+                "blendShapeName": "Eye_BiaoQingJi.Eyes_WideLeft",
+                "expressionName": ""
+               },
+               {
+                "blendShapeName": "Eye_BiaoQingJi.Eyes_WideRight",
+                "expressionName": ""
+               }
+              ],
+              "componentID": 0,
+              "enableProMode": false,
+              "enabled": true,
+              "entityId": 0,
+              "eyeBoneId": -1,
+              "eyeSetting": {
+               "eyeType": 0,
+               "innerCanthusTilt": 0,
+               "leftLimit": -0.36000001430511475,
+               "lookingDownBoost": 2,
+               "lowerLimit": -0.6000000238418579,
+               "outerCanthusTilt": 0,
+               "pitchYawRollAxis": [
+                1,
+                2,
+                3
+               ],
+               "rightLimit": 0.36000001430511475,
+               "upperLimit": 0.6000000238418579,
+               "xSensitivity": 2,
+               "yOffset": 0,
+               "ySensitivity": 3
+              },
+              "morphName": "Eyes_Geo",
+              "needReload": true,
+              "paused": false,
+              "smoothStrength": 0,
+              "trackEyeRoll": false,
+              "type": "QQAnimoji3DComponent"
+             },
+             {
+              "animation_channels_": [
+               {
+                "channel_name_": "DefaultAnimation0",
+                "sampler_path_": "29c618f6-c76d-4b96-904e-9a2cddb69432",
+                "transform_target_": 2,
+                "transform_type_": 4
+               }
+              ],
+              "componentID": 0,
+              "enabled": true,
+              "entityId": 0,
+              "needReload": true,
+              "paused": false,
+              "type": "AnimationChannelComponent"
+             },
+             {
+              "guid": "1c0849e7-b8e3-4097-954f-1b52efae838c",
+              "type": "PrefabEntityShadow",
+              "enabled": true
+             }
+            ],
+            "enabled": true,
+            "forbid": false,
+            "id": 0,
+            "name": "Eyes_Geo"
+           }
+          ],
+          "components": [
+           {
+            "componentID": 0,
+            "enabled": true,
+            "entityId": 0,
+            "needReload": true,
+            "objectEnabled": true,
+            "paused": false,
+            "position": {
+             "x": 0,
+             "y": 0,
+             "z": 0
+            },
+            "rotation": {
+             "w": 1,
+             "x": 0,
+             "y": 0,
+             "z": 0
+            },
+            "scale": {
+             "x": 1,
+             "y": 1,
+             "z": 1
+            },
+            "skipUpdate": false,
+            "type": "BasicTransform",
+            "visible": true,
+            "eEuler": {
+             "x": 0,
+             "y": 0,
+             "z": 0
+            }
+           },
+           {
+            "guid": "32aa3d57-43fd-4870-888c-ba61c6f78d07",
+            "type": "PrefabEntityShadow",
+            "enabled": true
+           }
+          ],
+          "enabled": true,
+          "forbid": false,
+          "id": 0,
+          "name": "Eye_Grp"
+         }
+        ],
+        "components": [
+         {
+          "componentID": 0,
+          "enabled": true,
+          "entityId": 0,
+          "needReload": true,
+          "objectEnabled": true,
+          "paused": false,
+          "position": {
+           "x": 0,
+           "y": 0,
+           "z": 0
+          },
+          "rotation": {
+           "w": 1,
+           "x": 0,
+           "y": 0,
+           "z": 0
+          },
+          "scale": {
+           "x": 1,
+           "y": 1,
+           "z": 1
+          },
+          "skipUpdate": false,
+          "type": "BasicTransform",
+          "visible": true,
+          "eEuler": {
+           "x": 0,
+           "y": 0,
+           "z": 0
+          }
+         },
+         {
+          "guid": "f07af04d-4059-400d-90ff-bb4deeee6215",
+          "type": "PrefabEntityShadow",
+          "enabled": true
+         }
+        ],
+        "enabled": true,
+        "forbid": false,
+        "id": 0,
+        "name": "TuDou_Grp"
+       }
+      ],
+      "components": [
+       {
+        "componentID": 0,
+        "enabled": true,
+        "entityId": 0,
+        "needReload": true,
+        "objectEnabled": true,
+        "paused": false,
+        "position": {
+         "x": 0,
+         "y": 0,
+         "z": 0
+        },
+        "rotation": {
+         "w": 1,
+         "x": 0,
+         "y": 0,
+         "z": 0
+        },
+        "scale": {
+         "x": 1,
+         "y": 1,
+         "z": 1
+        },
+        "skipUpdate": false,
+        "type": "BasicTransform",
+        "visible": true,
+        "eEuler": {
+         "x": 0,
+         "y": 0,
+         "z": 0
+        }
+       },
+       {
+        "guid": "a37c94cb-60e8-433d-af00-c691fdc8c96c",
+        "type": "PrefabEntityShadow",
+        "enabled": true
+       }
+      ],
+      "enabled": true,
+      "forbid": false,
+      "id": 0,
+      "name": "Scene"
+     }
+    ],
+    "components": [
+     {
+      "componentID": 0,
+      "enabled": true,
+      "entityId": 0,
+      "needReload": true,
+      "objectEnabled": true,
+      "paused": false,
+      "position": {
+       "x": 0,
+       "y": 0,
+       "z": 0
+      },
+      "rotation": {
+       "w": 1,
+       "x": 0,
+       "y": 0,
+       "z": 0
+      },
+      "scale": {
+       "x": 1,
+       "y": 1,
+       "z": 1
+      },
+      "skipUpdate": false,
+      "type": "BasicTransform",
+      "visible": true,
+      "eEuler": {
+       "x": 0,
+       "y": 0,
+       "z": 0
+      }
+     },
+     {
+      "guid": "ff0a5981-be06-43dc-ba99-c49af6e47db6",
+      "type": "PrefabEntityShadow",
+      "enabled": true
+     }
+    ],
+    "enabled": true,
+    "forbid": false,
+    "id": 0,
+    "name": "Scenes"
+   }
+  ],
+  "components": [
+   {
+    "componentID": 0,
+    "enabled": true,
+    "entityId": 0,
+    "needReload": true,
+    "objectEnabled": true,
+    "paused": false,
+    "position": {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    "rotation": {
+     "w": 1,
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    "scale": {
+     "x": 1,
+     "y": 1,
+     "z": 1
+    },
+    "skipUpdate": false,
+    "type": "BasicTransform",
+    "visible": true,
+    "eEuler": {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    }
+   },
+   {
+    "clips": [
+     {
+      "clipIndex": 0,
+      "duration": 8291667,
+      "name": "DefaultAnimation0",
+      "progress": 0,
+      "resourceKey": "UselessResourceKey",
+      "resourceVersion": 0,
+      "startTime": 0,
+      "state": 0,
+      "type": 1
+     }
+    ],
+    "componentID": 0,
+    "enabled": true,
+    "entityId": 0,
+    "needReload": true,
+    "paused": false,
+    "type": "AnimationController"
+   },
+   {
+    "guid": "1bb384f5-8955-4046-8108-ded7200decf1",
+    "type": "PrefabEntityShadow",
+    "enabled": true
+   }
+  ],
+  "enabled": true,
+  "forbid": false,
+  "id": 0,
+  "name": "Eyes01(prefab)"
+ }
+}

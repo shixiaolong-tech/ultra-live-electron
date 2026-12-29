@@ -1,0 +1,156 @@
+{
+  "category": "makeup",
+  "categoryEnum": 0,
+  "label": "单点美妆",
+  "label_en": "Point Makeup",
+  "items": [
+    {
+      "key": "BEAUTY_MOUTH_LIPSTICK", "label": "口红", "label_en": "Lip stick",
+      "effKey": "beauty.faceFeatureLipsLut", "valueType": 1, "extraKey": "beauty.lips.lipsMask",
+      "icon": "beauty/beauty_lips.png",
+      "options": [
+        { "label": "复古红", "label_en": "Retrored", "extraValue": "images/beauty/lips_fuguhong.png", "icon": "beauty/beauty_lips.png" },
+        { "label": "蜜桃色", "label_en": "Peachy", "extraValue": "images/beauty/lips_mitaose.png", "icon": "beauty/beauty_lips.png" },
+        { "label": "珊瑚橘", "label_en": "Coral", "extraValue": "images/beauty/lips_shanhuju.png", "icon": "beauty/beauty_lips.png" },
+        { "label": "温柔粉", "label_en": "Pink", "extraValue": "images/beauty/lips_wenroufen.png", "icon": "beauty/beauty_lips.png" },
+        { "label": "活力橙", "label_en": "Orange", "extraValue": "images/beauty/lips_huolicheng.png", "icon": "beauty/beauty_lips.png" }
+      ]
+    },
+    {
+      "key": "BEAUTY_FACE_RED_CHEEK", "label": "腮红", "label_en": "Blush",
+      "effKey": "beauty.faceFeatureRedCheek", "valueType": 1, "extraKey": "beauty.makeupMultiply.multiplyMask",
+      "icon": "beauty/beauty_redcheeks.png",
+      "options": [
+        { "label": "简约", "label_en": "Simple", "extraValue": "images/beauty/saihong_jianyue.png", "icon": "beauty/beauty_redcheeks.png" },
+        { "label": "盛夏", "label_en": "Summer", "extraValue": "images/beauty/saihong_shengxia.png", "icon": "beauty/beauty_redcheeks.png" },
+        { "label": "害羞", "label_en": "Shy", "extraValue": "images/beauty/saihong_haixiu.png", "icon": "beauty/beauty_redcheeks.png" },
+        { "label": "成熟", "label_en": "Mature", "extraValue": "images/beauty/saihong_chengshu.png", "icon": "beauty/beauty_redcheeks.png" },
+        { "label": "雀斑", "label_en": "Freckles", "extraValue": "images/beauty/saihong_queban.png", "icon": "beauty/beauty_redcheeks.png" }
+      ]
+    },
+    {
+      "key": "BEAUTY_FACE_SOFTLIGHT", "label": "立体", "label_en": "Contour",
+      "effKey": "beauty.faceFeatureSoftlight", "valueType": 1, "extraKey": "beauty.softLight.softLightMask",
+      "icon": "beauty/beauty_liti.png",
+      "options": [
+        { "label": "自然", "label_en": "Natural", "extraValue": "images/beauty/liti_ziran.png", "icon": "beauty/beauty_liti.png" },
+        { "label": "俊朗", "label_en": "Smart", "extraValue": "images/beauty/liti_junlang.png", "icon": "beauty/beauty_liti.png" },
+        { "label": "光芒", "label_en": "Glow", "extraValue": "images/beauty/liti_guangmang.png", "icon": "beauty/beauty_liti.png" },
+        { "label": "清新", "label_en": "Fresh", "extraValue": "images/beauty/liti_qingxin.png", "icon": "beauty/beauty_liti.png" }
+      ]
+    },
+    {
+      "key": "BEAUTY_FACE_MAKEUP_EYE_SHADOW", "label": "眼影", "label_en": "Eye shadow",
+      "effKey": "beauty.faceFeatureEyesMakeup.eyeShadow", "valueType": 1, "extraKey": "beauty.eyesMakeup.mask.eyeShadow",
+      "icon": "beauty/eyes_makeup/eyes_makeup_eye_shadow_0-albatross.png",
+      "options": [
+        { "label": "裸色", "label_en": "Nude color", "extraValue": "images/beauty/eyes_makeup_eye_shadow_0-albatross.png", "icon": "beauty/eyes_makeup/eyes_makeup_eye_shadow_0-albatross.png" },
+        { "label": "C位", "label_en": "C position", "extraValue": "images/beauty/eyes_makeup_eye_shadow_1-falcon.png", "icon": "beauty/eyes_makeup/eyes_makeup_eye_shadow_1-falcon.png" },
+        { "label": "日常", "label_en": "Daily", "extraValue": "images/beauty/eyes_makeup_eye_shadow_2-flamingo.png", "icon": "beauty/eyes_makeup/eyes_makeup_eye_shadow_2-flamingo.png" },
+        { "label": "橘棕", "label_en": "Orange Brown", "extraValue": "images/beauty/eyes_makeup_eye_shadow_3-hawk.png", "icon": "beauty/eyes_makeup/eyes_makeup_eye_shadow_3-hawk.png" },
+        { "label": "哭包", "label_en": "Crying", "extraValue": "images/beauty/eyes_makeup_eye_shadow_4-kingfisher.png", "icon": "beauty/eyes_makeup/eyes_makeup_eye_shadow_4-kingfisher.png" },
+        { "label": "扩眼", "label_en": "Eye-widening", "extraValue": "images/beauty/eyes_makeup_eye_shadow_5-owl.png", "icon": "beauty/eyes_makeup/eyes_makeup_eye_shadow_5-owl.png" },
+        { "label": "钓系", "label_en": "Fishing series", "extraValue": "images/beauty/eyes_makeup_eye_shadow_6-parrot.png", "icon": "beauty/eyes_makeup/eyes_makeup_eye_shadow_6-parrot.png" },
+        { "label": "莫兰迪", "label_en": "Morandi", "extraValue": "images/beauty/eyes_makeup_eye_shadow_7-peacock.png", "icon": "beauty/eyes_makeup/eyes_makeup_eye_shadow_7-peacock.png" },
+        { "label": "温柔", "label_en": "Tenderness", "extraValue": "images/beauty/eyes_makeup_eye_shadow_8-robin.png", "icon": "beauty/eyes_makeup/eyes_makeup_eye_shadow_8-robin.png" },
+        { "label": "浅粉", "label_en": "Light pink", "extraValue": "images/beauty/eyes_makeup_eye_shadow_9-swan.png", "icon": "beauty/eyes_makeup/eyes_makeup_eye_shadow_9-swan.png" },
+        { "label": "紫韵", "label_en": "Purple", "extraValue": "images/beauty/eyes_makeup_eye_shadow_10-grapes.png", "icon": "beauty/eyes_makeup/eyes_makeup_eye_shadow_10-grapes.png" },
+        { "label": "绽放", "label_en": "Blossom", "extraValue": "images/beauty/eyes_makeup_eye_shadow_11-blossom.png", "icon": "beauty/eyes_makeup/eyes_makeup_eye_shadow_11-blossom.png" },
+        { "label": "日初", "label_en": "Sunrise", "extraValue": "images/beauty/eyes_makeup_eye_shadow_12-raised.png", "icon": "beauty/eyes_makeup/eyes_makeup_eye_shadow_12-raised.png" },
+        { "label": "日落", "label_en": "Sunset", "extraValue": "images/beauty/eyes_makeup_eye_shadow_13-sunset.png", "icon": "beauty/eyes_makeup/eyes_makeup_eye_shadow_13-sunset.png" },
+        { "label": "烟熏", "label_en": "Smudging", "extraValue": "images/beauty/eyes_makeup_eye_shadow_14-smudging.png", "icon": "beauty/eyes_makeup/eyes_makeup_eye_shadow_14-smudging.png" },
+        { "label": "醉意", "label_en": "Tipsy", "extraValue": "images/beauty/eyes_makeup_eye_shadow_15-tipsy.png", "icon": "beauty/eyes_makeup/eyes_makeup_eye_shadow_15-tipsy.png" }
+      ]
+    },
+    {
+      "key": "BEAUTY_FACE_MAKEUP_EYE_LINER", "label": "眼线", "label_en": "Eye liner",
+      "effKey": "beauty.faceFeatureEyesMakeup.eyeLiner", "valueType": 1, "extraKey": "beauty.eyesMakeup.mask.eyeLiner",
+      "icon": "beauty/eyes_makeup/eyes_makeup_eye_liner_0.png",
+      "options": [
+        { "label": "御姐", "label_en": "Queen", "extraValue": "images/beauty/eyes_makeup_eye_liner_0.png", "icon": "beauty/eyes_makeup/eyes_makeup_eye_liner_0.png" },
+        { "label": "猫眼", "label_en": "Cat Eyes", "extraValue": "images/beauty/eyes_makeup_eye_liner_1.png", "icon": "beauty/eyes_makeup/eyes_makeup_eye_liner_1.png" },
+        { "label": "狗狗眼", "label_en": "Dog Eyes", "extraValue": "images/beauty/eyes_makeup_eye_liner_2.png", "icon": "beauty/eyes_makeup/eyes_makeup_eye_liner_2.png" }
+      ]
+    },
+    {
+      "key": "BEAUTY_FACE_MAKEUP_EYELASH", "label": "睫毛", "label_en": "Eyelash",
+      "effKey": "beauty.faceFeatureEyesMakeup.eyelash", "valueType": 1, "extraKey": "beauty.eyesMakeup.mask.eyelash",
+      "icon": "beauty/eyes_makeup/eyes_makeup_eyelash_0.png",
+      "options": [
+        { "label": "甜心", "label_en": "Sweetheart", "extraValue": "images/beauty/eyes_makeup_eyelash_0.png", "icon": "beauty/eyes_makeup/eyes_makeup_eyelash_0.png" },
+        { "label": "无辜眼", "label_en": "Innocent", "extraValue": "images/beauty/eyes_makeup_eyelash_1.png", "icon": "beauty/eyes_makeup/eyes_makeup_eyelash_1.png" },
+        { "label": "下睫毛", "label_en": "Lower Eyelashes", "extraValue": "images/beauty/eyes_makeup_eyelash_2.png", "icon": "beauty/eyes_makeup/eyes_makeup_eyelash_2.png" },
+        { "label": "自然", "label_en": "Natural", "extraValue": "images/beauty/eyes_makeup_eyelash_3.png", "icon": "beauty/eyes_makeup/eyes_makeup_eyelash_3.png" },
+        { "label": "异域", "label_en": "Exotic", "extraValue": "images/beauty/eyes_makeup_eyelash_4.png", "icon": "beauty/eyes_makeup/eyes_makeup_eyelash_4.png" },
+        { "label": "纯欲", "label_en": "Pure desire", "extraValue": "images/beauty/eyes_makeup_eyelash_5.png", "icon": "beauty/eyes_makeup/eyes_makeup_eyelash_5.png" },
+        { "label": "二次元", "label_en": "Second Dimension", "extraValue": "images/beauty/eyes_makeup_eyelash_6.png", "icon": "beauty/eyes_makeup/eyes_makeup_eyelash_6.png" },
+        { "label": "倒置", "label_en": "Inverted", "extraValue": "images/beauty/eyes_makeup_eyelash_7.png", "icon": "beauty/eyes_makeup/eyes_makeup_eyelash_7.png" },
+        { "label": "婴儿弯", "label_en": "Baby Bend", "extraValue": "images/beauty/eyes_makeup_eyelash_8.png", "icon": "beauty/eyes_makeup/eyes_makeup_eyelash_8.png" },
+        { "label": "毛绒", "label_en": "Fluffy", "extraValue": "images/beauty/eyes_makeup_eyelash_9.png", "icon": "beauty/eyes_makeup/eyes_makeup_eyelash_9.png" },
+        { "label": "狐系", "label_en": "Fox", "extraValue": "images/beauty/eyes_makeup_eyelash_10.png", "icon": "beauty/eyes_makeup/eyes_makeup_eyelash_10.png" }
+      ]
+    },
+    {
+      "key": "BEAUTY_FACE_MAKEUP_EYEBROW", "label": "眉毛", "label_en": "Eyebrow",
+      "effKey": "beauty.faceFeatureEyesMakeup.eyebrow", "valueType": 1, "extraKey": "beauty.eyesMakeup.mask.eyebrow",
+      "icon": "beauty/eyes_makeup/eyes_makeup_eyebrow_0.png",
+      "options": [
+        { "label": "素眉", "label_en": "Plain", "extraValue": "images/beauty/eyes_makeup_eyebrow_0.png", "icon": "beauty/eyes_makeup/eyes_makeup_eyebrow_0.png" },
+        { "label": "粗平眉", "label_en": "Thick flat", "extraValue": "images/beauty/eyes_makeup_eyebrow_1.png", "icon": "beauty/eyes_makeup/eyes_makeup_eyebrow_1.png" },
+        { "label": "落尾眉", "label_en": "Falling", "extraValue": "images/beauty/eyes_makeup_eyebrow_2.png", "icon": "beauty/eyes_makeup/eyes_makeup_eyebrow_2.png" },
+        { "label": "远山眉", "label_en": "Distant mountain", "extraValue": "images/beauty/eyes_makeup_eyebrow_3.png", "icon": "beauty/eyes_makeup/eyes_makeup_eyebrow_3.png" }
+      ]
+    },
+    {
+      "key": "BEAUTY_FACE_MAKEUP_EYEBALL", "label": "美瞳", "label_en": "Eyeball",
+      "effKey": "beauty.faceFeatureEyesMakeup.eyeball", "valueType": 1, "extraKey": "beauty.eyesMakeup.mask.eyeball",
+      "icon": "beauty/eyes_makeup/eyes_makeup_eyeball_0.png",
+      "options": [
+        { "label": "琥珀流", "label_en": "Amber Flow", "extraValue": "images/beauty/eyes_makeup_eyeball_0.png", "icon": "beauty/eyes_makeup/eyes_makeup_eyeball_0.png" },
+        { "label": "树影棕", "label_en": "Tree Shadow Brown", "extraValue": "images/beauty/eyes_makeup_eyeball_1.png", "icon": "beauty/eyes_makeup/eyes_makeup_eyeball_1.png" },
+        { "label": "焦糖奶咖", "label_en": "Caramel Milk Coffee", "extraValue": "images/beauty/eyes_makeup_eyeball_2.png", "icon": "beauty/eyes_makeup/eyes_makeup_eyeball_2.png" },
+        { "label": "榛子脆", "label_en": "Hazelnut Crisp", "extraValue": "images/beauty/eyes_makeup_eyeball_3.png", "icon": "beauty/eyes_makeup/eyes_makeup_eyeball_3.png" },
+        { "label": "暮色漫", "label_en": "Twilight Manga", "extraValue": "images/beauty/eyes_makeup_eyeball_4.png", "icon": "beauty/eyes_makeup/eyes_makeup_eyeball_4.png" },
+        { "label": "蓝宝石", "label_en": "Sapphire", "extraValue": "images/beauty/eyes_makeup_eyeball_5.png", "icon": "beauty/eyes_makeup/eyes_makeup_eyeball_5.png" },
+        { "label": "可可碎冰", "label_en": "Cocoa Crushed Ice", "extraValue": "images/beauty/eyes_makeup_eyeball_6.png", "icon": "beauty/eyes_makeup/eyes_makeup_eyeball_6.png" },
+        { "label": "灰瞳", "label_en": "Gray", "extraValue": "images/beauty/eyes_makeup_eyeball_7.png", "icon": "beauty/eyes_makeup/eyes_makeup_eyeball_7.png" },
+        { "label": "棕糖雾", "label_en": "Brown Sugar Mist", "extraValue": "images/beauty/eyes_makeup_eyeball_8.png", "icon": "beauty/eyes_makeup/eyes_makeup_eyeball_8.png" },
+        { "label": "栗木浅棕", "label_en": "Chestnut Light Brown", "extraValue": "images/beauty/eyes_makeup_eyeball_9.png", "icon": "beauty/eyes_makeup/eyes_makeup_eyeball_9.png" }
+      ]
+    },
+    {
+      "key": "BEAUTY_FACE_MAKEUP_EYELIDS", "label": "双眼皮", "label_en": "Eyelids",
+      "effKey": "beauty.faceFeatureEyesMakeup.eyelids", "valueType": 1, "extraKey": "beauty.eyesMakeup.mask.eyelids",
+      "icon": "beauty/eyes_makeup/eyelids.png",
+      "options": [
+        { "label": "开扇", "label_en": "Folded", "extraValue": "images/beauty/eyes_makeup_eyelids_kaishan.png", "icon": "beauty/eyes_makeup/eyes_makeup_eyelids_kaishan_icon.png" },
+        { "label": "平扇", "label_en": "Flat", "extraValue": "images/beauty/eyes_makeup_eyelids_pingshan.png", "icon": "beauty/eyes_makeup/eyes_makeup_eyelids_pingshan_icon.png" },
+        { "label": "新月", "label_en": "Crescent", "extraValue": "images/beauty/eyes_makeup_eyelids_xinyue.png", "icon": "beauty/eyes_makeup/eyes_makeup_eyelids_xinyue_icon.png" }
+      ]
+    },
+    {
+      "key": "BEAUTY_FACE_MAKEUP_EYEWOCAN", "label": "卧蚕", "label_en": "Lower Eyelids",
+      "effKey": "beauty.faceFeatureEyesMakeup.eyewocan", "valueType": 1, "extraKey": "beauty.eyesMakeup.mask.eyewocan",
+      "icon": "beauty/eyes_makeup/wocan.png",
+      "options": [
+        { "label": "可爱", "label_en": "Cute", "extraValue": "images/beauty/eyes_makeup_eye_wocan_keai.png", "icon": "beauty/eyes_makeup/eyes_makeup_eye_wocan_keai_icon.png" },
+        { "label": "素颜", "label_en": "Plain", "extraValue": "images/beauty/eyes_makeup_eye_wocan_suyan.png", "icon": "beauty/eyes_makeup/eyes_makeup_eye_wocan_suyan_icon.png" },
+        { "label": "甜丧", "label_en": "Pitiful", "extraValue": "images/beauty/eyes_makeup_eye_wocan_tiansang.png", "icon": "beauty/eyes_makeup/eyes_makeup_eye_wocan_tiansang_icon.png" },
+        { "label": "自然", "label_en": "Natural", "extraValue": "images/beauty/eyes_makeup_eye_wocan_ziran.png", "icon": "beauty/eyes_makeup/eyes_makeup_eye_wocan_ziran_icon.png" }
+      ]
+    },
+    {
+      "key": "BEAUTY_HAIR_COLOR", "label": "染发", "label_en": "Hair Color",
+      "effKey": "beauty.hairColorLut", "valueType": 1,
+      "icon": "beauty/hair_color.png",
+      "options": [
+        { "label": "红色", "label_en": "Red", "extraValue": "images/hair_color/red.png", "icon": "beauty/hair_color_red.png" },
+        { "label": "紫色", "label_en": "Purple", "extraValue": "images/hair_color/purple.png", "icon": "beauty/hair_color_purple.png" },
+        { "label": "蓝色", "label_en": "Blue", "extraValue": "images/hair_color/blue.png", "icon": "beauty/hair_color_blue.png" },
+        { "label": "黄色", "label_en": "Yellow", "extraValue": "images/hair_color/yellow.png", "icon": "beauty/hair_color_yellow.png" },
+        { "label": "灰色", "label_en": "Gray", "extraValue": "images/hair_color/gray.png", "icon": "beauty/hair_color_gray.png" },
+        { "label": "绿色", "label_en": "Green", "extraValue": "images/hair_color/green.png", "icon": "beauty/hair_color_green.png" }
+      ]
+    }
+  ]
+}

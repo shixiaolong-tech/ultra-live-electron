@@ -1,0 +1,312 @@
+{
+  "accessors": [
+    {
+      "bufferView": 0,
+      "byteOffset": 0,
+      "componentType": 5123,
+      "count": 2970,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "count": 593,
+      "max": [
+        0.0203311014920473,
+        0.0539836548268795,
+        0.0203311126679182
+      ],
+      "min": [
+        -0.0203311126679182,
+        -0.00104478932917118,
+        -0.0203311014920473
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "count": 593,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 3,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "count": 593,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "byteOffset": 0,
+      "componentType": 5123,
+      "count": 593,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "count": 593,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 6,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "count": 4,
+      "type": "MAT4"
+    }
+  ],
+  "asset": {
+    "generator": "FBX2glTF v0.9.7",
+    "version": "2.0"
+  },
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 5940,
+      "byteOffset": 0,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteLength": 7116,
+      "byteOffset": 5940,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 7116,
+      "byteOffset": 13056,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 4744,
+      "byteOffset": 20172,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 4744,
+      "byteOffset": 24916,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 9488,
+      "byteOffset": 29660,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 256,
+      "byteOffset": 39148
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 39404,
+      "uri": "b3b67c54-4197-4120-a045-b31b518bca46"
+    }
+  ],
+  "materials": [
+    {
+      "alphaMode": "OPAQUE",
+      "extras": {
+        "fromFBX": {
+          "isTruePBR": false,
+          "shadingModel": "Lambert"
+        }
+      },
+      "name": "DefaultMaterial",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ],
+        "metallicFactor": 0.200000002980232,
+        "roughnessFactor": 0.800000011920929
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Strawberry_Strawberry_0",
+      "primitives": [
+        {
+          "attributes": {
+            "JOINTS_0": 4,
+            "NORMAL": 2,
+            "POSITION": 1,
+            "TEXCOORD_0": 3,
+            "WEIGHTS_0": 5
+          },
+          "indices": 0,
+          "material": 0,
+          "mode": 4
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "children": [
+        1,
+        5
+      ],
+      "name": "RootNode",
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "children": [
+        2
+      ],
+      "name": "关节",
+      "rotation": [
+        -0.0420066602528095,
+        -0.00811561942100525,
+        0.189516976475716,
+        0.980944871902466
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        -0.0929939448833466,
+        0.0388836599886417,
+        0.111354440450668
+      ]
+    },
+    {
+      "children": [
+        3
+      ],
+      "name": "关节_2",
+      "rotation": [
+        -0.70710676908493,
+        -6.59461802424021e-17,
+        4.97933049516544e-17,
+        0.70710676908493
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        0.000120357784908265,
+        -0.00722146686166525,
+        -3.55271359939116e-17
+      ]
+    },
+    {
+      "children": [
+        4
+      ],
+      "name": "关节_1",
+      "rotation": [
+        6.93889390390723e-18,
+        1.54501704711328e-18,
+        -4.12884928009159e-18,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        1.77635679969558e-17,
+        0.0,
+        -0.0156499426811934
+      ]
+    },
+    {
+      "name": "关节_3",
+      "rotation": [
+        1.38777878078145e-17,
+        1.33867736029981e-18,
+        1.74541561257467e-18,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "translation": [
+        -1.77635679969558e-17,
+        0.0,
+        -0.0157972071319818
+      ]
+    },
+    {
+      "mesh": 0,
+      "name": "Strawberry_Strawberry_0",
+      "rotation": [
+        -0.0420066602528095,
+        -0.00811561942100525,
+        0.189516976475716,
+        0.980944871902466
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "skin": 0,
+      "translation": [
+        -0.0758824720978737,
+        -0.00372953643091023,
+        0.11529453843832
+      ]
+    }
+  ],
+  "samplers": [
+    {}
+  ],
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Root Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "skins": [
+    {
+      "inverseBindMatrices": 6,
+      "joints": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "skeleton": 1
+    }
+  ]
+}

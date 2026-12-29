@@ -1,0 +1,223 @@
+{
+   "name": "自定义模板",
+   "author": "dannylee",
+   "category": 2,
+   "scene": {
+      "id": 1,
+      "name": "自定义模板",
+      "children": [
+         {
+            "id": 17,
+            "name": "用户素材",
+            "children": [],
+            "enabled": true,
+            "version": 0,
+            "components": [
+               {
+                  "type": "ScreenTransform",
+                  "position": {
+                     "x": 0,
+                     "y": 0,
+                     "z": 0
+                  },
+                  "rotation": {
+                     "x": 0,
+                     "y": 0,
+                     "z": 0,
+                     "w": 1
+                  },
+                  "scale": {
+                     "x": 1,
+                     "y": 1,
+                     "z": 1,
+                     "eKeepRatio": true
+                  },
+                  "eEuler": {
+                     "x": 0,
+                     "y": 0,
+                     "z": 0
+                  },
+                  "anchor": {
+                     "top": 1,
+                     "bottom": -1,
+                     "left": -1,
+                     "right": 1
+                  },
+                  "offset": {
+                     "top": 0,
+                     "bottom": 0,
+                     "left": 0,
+                     "right": 0
+                  },
+                  "pivot": {
+                     "x": 0,
+                     "y": 0
+                  },
+                  "ePinToEdge": 15,
+                  "eFixSize": 0,
+                  "eEditingMode": 1,
+                  "eKeepRatio": true,
+                  "objectEnabled": true,
+                  "enabled": true,
+                  "entityId": 17,
+                  "componentID": 17001,
+                  "level": 1
+               },
+               {
+                  "src": "videoSource",
+                  "size": {
+                     "width": 720,
+                     "height": 1280
+                  },
+                  "scaleMode": 2,
+                  "backgroundFillMode": 0,
+                  "imageEffect": true,
+                  "fillScale": 0.5625,
+                  "volume": 1,
+                  "speed": 1,
+                  "eHasVolumeEffects": false,
+                  "volumeEffects": [],
+                  "backgroundColor": "#ffffffff",
+                  "fixedBackground": false,
+                  "type": "MultiMedia",
+                  "enabled": true,
+                  "entityId": 17,
+                  "componentID": 17002,
+                  "level": 1
+               }
+            ]
+         }
+      ],
+      "components": [
+         {
+            "anchor": {
+               "bottom": -1,
+               "left": -1,
+               "right": 1,
+               "top": 1
+            },
+            "offset": {
+               "bottom": 0,
+               "left": 0,
+               "right": 0,
+               "top": 0
+            },
+            "pivot": {
+               "x": 0,
+               "y": 0
+            },
+            "ePinToEdge": 15,
+            "eFixSize": 0,
+            "eEditingMode": 1,
+            "position": {
+               "x": 0,
+               "y": 0,
+               "z": 0
+            },
+            "scale": {
+               "x": 1,
+               "y": 1,
+               "z": 1
+            },
+            "rotation": {
+               "w": 1,
+               "x": 0,
+               "y": 0,
+               "z": 0
+            },
+            "entityId": 1,
+            "componentID": 1001,
+            "type": "ScreenTransform",
+            "enabled": true,
+            "version": 2,
+            "level": 1
+         },
+         {
+            "componentID": 1002,
+            "entityId": 1,
+            "type": "ExtraSetting",
+            "enabled": true,
+            "version": 1,
+            "enableRotation": true,
+            "resetWhenStartRecord": true,
+            "defaultCameraPosition": 0,
+            "supportCameraPosition": 0,
+            "sync3dRenderEnable": false,
+            "needVoiceDecibel": false,
+            "needAutoBeauty": false,
+            "enableDowngradeAsset": true,
+            "level": 4
+         },
+         {
+            "coverTime": 1000000,
+            "entityId": 1,
+            "type": "PreferredCoverTime",
+            "version": 2,
+            "enabled": true,
+            "componentID": 1003,
+            "level": 1
+         },
+         {
+            "enabled": true,
+            "entityId": 1,
+            "renderTargetKey": "RenderTarget",
+            "type": "Camera",
+            "version": 3,
+            "componentID": 1004,
+            "level": 2
+         }
+      ],
+      "enabled": true,
+      "version": 0
+   },
+   "resources": {
+      "items": [
+         {
+            "type": "folder",
+            "commandMap": {},
+            "key": "87578706-706e-4c05-8940-0f0d81adcd47",
+            "label": "root",
+            "path": "./",
+            "level": 2
+         },
+         {
+            "type": "TextureData",
+            "commandMap": {},
+            "key": "DeviceCameraTexture",
+            "path": "DeviceCameraTexture.tex",
+            "label": "DeviceCameraTexture.tex",
+            "level": 2
+         },
+         {
+            "type": "RenderTarget",
+            "commandMap": {},
+            "inputColor": "#ffffffff",
+            "sizeType": 0,
+            "compatibilityMode": true,
+            "depthType": "DEPTH24",
+            "textureOptions": {
+               "wrapS": "REPEAT",
+               "wrapT": "REPEAT",
+               "magFilter": "NEAREST",
+               "minFilter": "NEAREST",
+               "sRGB": false,
+               "mipmap": false,
+               "samplerType": "SAMPLER_2D"
+            },
+            "key": "RenderTarget",
+            "path": "RenderTarget.rdt",
+            "label": "RenderTarget.rdt",
+            "inputKey": "DeviceCameraTexture",
+            "input": "DeviceCameraTexture",
+            "level": 2,
+            "width": 0,
+            "height": 0
+         }
+      ]
+   },
+   "cloudResourceData": [],
+   "componentLevel": 4,
+   "creationTime": "2021-12-27 20:33:16",
+   "updateTime": "2021-12-27 20:33:50",
+   "path": "/private/var/folders/f0/zm5_32yx7cs_27kh9r_qwp3c0000gn/T/light-studio-temp/empty-editing/"
+}

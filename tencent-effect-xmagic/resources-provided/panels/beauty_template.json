@@ -1,0 +1,234 @@
+{
+  "category": "beautyTemplate",
+  "categoryEnum": 0,
+  "label": "美颜模板",
+  "label_en": "Template",
+  "items": [
+    { "key": "TEMPLATE_NONE", "label": "原图", "label_en": "Original", "icon": "beauty/none.png", "effects": [] },
+    {
+      "key": "TEMPLATE_NATURE", "label": "自然", "label_en": "Nature",
+      "icon": "beauty_template/nature.png",
+      "effects": [
+        { "effKey": "beauty.lutFoundationAlpha", "effValue": 30 },
+        { "effKey": "smooth.smooth", "effValue": 50 },
+        { "effKey": "smooth.sharpen", "effValue": 30 },
+        { "effKey": "basicV7.natureFace", "effValue": 35 },
+        { "effKey": "basicV7.enlargeEye", "effValue": 35 }
+      ]
+    },
+    {
+      "key": "TEMPLATE_GODDESS", "label": "女神", "label_en": "Goddess",
+      "icon": "beauty_template/gloddess.png",
+      "effects": [
+        { "effKey": "beauty.lutFoundationAlpha", "effValue": 30 },
+        { "effKey": "smooth.smooth", "effValue": 60 },
+        { "effKey": "beauty.lutClearAlpha", "effValue": 30 },
+        { "effKey": "smooth.sharpen", "effValue": 40 },
+        { "effKey": "basicV7.natureFace", "effValue": 20 },
+        { "effKey": "basicV7.enlargeEye", "effValue": 20 },
+        { "effKey": "basicV7.forehead", "effValue": -60 },
+        { "effKey": "basicV7.faceJaw", "effValue": 40 },
+        { "effKey": "basicV7.noseWing", "effValue": 20 },
+        { "effKey": "basicV7.mouthSize", "effValue": 30 },
+        { "effKey": "beauty.removeEyeBags", "effValue": 80 },
+        { "effKey": "beauty.removeLawLine", "effValue": 80 },
+        { "effKey": "beauty.toothWhiten", "effValue": 20 },
+        { "effKey": "basicV7.cheekboneThin", "effValue": 40 }
+      ]
+    },
+    {
+      "key": "TEMPLATE_VITALITY", "label": "元气", "label_en": "Vitality",
+      "icon": "beauty_template/energetic.png",
+      "effects": [
+        { "effKey": "beauty.lutFoundationAlpha", "effValue": 30 },
+        { "effKey": "smooth.smooth", "effValue": 75 },
+        { "effKey": "smooth.rosy", "effValue": 30 },
+        { "effKey": "smooth.sharpen", "effValue": 10 },
+        { "effKey": "basicV7.vFace", "effValue": 50 },
+        { "effKey": "basicV7.enlargeEye", "effValue": 40 },
+        { "effKey": "basicV7.chin", "effValue": 20 },
+        { "effKey": "basicV7.forehead", "effValue": -20 },
+        { "effKey": "basicV7.thinNose", "effValue": 50 },
+        { "effKey": "basicV7.mouthSize", "effValue": -10 }
+      ]
+    },
+    {
+      "key": "TEMPLATE_CLASSIC_LIVE", "label": "经典直播", "label_en": "Classic Live",
+      "icon": "beauty_template/energetic.png",
+      "effects": [
+        { "effKey": "beauty.lutFoundationAlpha", "effValue": 50 },
+        { "effKey": "smooth.smooth", "effValue": 60 },
+        { "effKey": "beauty.lutClearAlpha", "effValue": 20 },
+        { "effKey": "basicV7.natureFace", "effValue": 30 },
+        { "effKey": "basicV7.enlargeEye", "effValue": 30 },
+        { "effKey": "beauty.removeEyeBags", "effValue": 50 },
+        { "effKey": "basicV7.thinNose", "effValue": 10 },
+        { "effKey": "basicV7.smileFace", "effValue": 20 },
+        { "effKey": "beauty.removeLawLine", "effValue": 35 }
+      ]
+    },
+    {
+      "key": "TEMPLATE_EXOTIC", "label": "异域", "label_en": "Exotic",
+      "icon": "beauty_template/energetic.png",
+      "effects": [
+        { "effKey": "beauty.lutFoundationAlpha", "effValue": 80 },
+        { "effKey": "smooth.smooth", "effValue": 75 },
+        { "effKey": "basicV7.thinFace", "effValue": 20 },
+        { "effKey": "basicV7.natureFace", "effValue": 35 },
+        { "effKey": "basicV7.vFace", "effValue": 30 },
+        { "effKey": "basicV7.thinNose", "effValue": 40 },
+        { "effKey": "basicV7.noseWing", "effValue": 10 },
+        { "effKey": "beauty.toothWhiten", "effValue": 40 },
+        { "effKey": "beauty.lutClearAlpha", "effValue": 60 },
+        { "effKey": "smooth.sharpen", "effValue": 15 }
+      ]
+    },
+    {
+      "key": "TEMPLATE_BEGINNER", "label": "初级", "label_en": "Beginner",
+      "icon": "beauty_template/nature.png",
+      "effects": [
+        { "effKey": "beauty.lutFoundationAlpha2", "effValue": 40 },
+        { "effKey": "smooth.smooth", "effValue": 40 },
+        { "effKey": "beauty.lutClearAlpha", "effValue": 70 },
+        { "effKey": "smooth.sharpen", "effValue": 30 },
+        { "effKey": "basicV7.enlargeEye", "effValue": 10 },
+        { "effKey": "beauty.eyeLighten", "effValue": 40 },
+        { "effKey": "beauty.removeEyeBags", "effValue": 50 },
+        { "effKey": "basicV7.thinNose", "effValue": 20 },
+        { "effKey": "beauty.toothWhiten", "effValue": 40 },
+        { "effKey": "basicV7.thinFace", "effValue": 20 },
+        { "effKey": "beauty.removeLawLine", "effValue": 80 },
+        { "effKey": "basicV7.cheekboneThin", "effValue": 10 },
+        { "effKey": "basicV7.natureFace", "effValue": 30 },
+        { "effKey": "basicV7.vFace", "effValue": 20 },
+        { "effKey": "beauty.faceFeatureLipsLut", "effValue": 20, "resPath": "LightCore.bundle/images/beauty/lips_wenroufen.png" },
+        { "effKey": "beauty.faceFeatureSoftlight", "effValue": 40, "resPath": "LightCore.bundle/images/beauty/liti_ziran.png" }
+      ]
+    },
+    {
+      "key": "TEMPLATE_INTERMEDIATE", "label": "中级", "label_en": "Intermediate",
+      "icon": "beauty_template/gloddess.png",
+      "effects": [
+        { "effKey": "beauty.lutFoundationAlpha2", "effValue": 50 },
+        { "effKey": "smooth.smooth", "effValue": 50 },
+        { "effKey": "beauty.lutClearAlpha", "effValue": 70 },
+        { "effKey": "smooth.sharpen", "effValue": 30 },
+        { "effKey": "basicV7.enlargeEye", "effValue": 20 },
+        { "effKey": "beauty.eyeLighten", "effValue": 40 },
+        { "effKey": "beauty.removeEyeBags", "effValue": 80 },
+        { "effKey": "basicV7.thinNose", "effValue": 20 },
+        { "effKey": "beauty.toothWhiten", "effValue": 40 },
+        { "effKey": "basicV7.thinFace", "effValue": 30 },
+        { "effKey": "beauty.removeLawLine", "effValue": 80 },
+        { "effKey": "basicV7.cheekboneThin", "effValue": 10 },
+        { "effKey": "basicV7.natureFace", "effValue": 40 },
+        { "effKey": "basicV7.vFace", "effValue": 30 },
+        { "effKey": "basicV7.faceJaw", "effValue": 10 },
+        { "effKey": "beauty.faceFeatureLipsLut", "effValue": 20, "resPath": "LightCore.bundle/images/beauty/lips_wenroufen.png" },
+        { "effKey": "beauty.faceFeatureSoftlight", "effValue": 50, "resPath": "LightCore.bundle/images/beauty/liti_ziran.png" }
+      ]
+    },
+    {
+      "key": "TEMPLATE_ADVANCED", "label": "高级", "label_en": "Advanced",
+      "icon": "beauty_template/gloddess.png",
+      "effects": [
+        { "effKey": "beauty.lutFoundationAlpha2", "effValue": 60 },
+        { "effKey": "smooth.smooth", "effValue": 80 },
+        { "effKey": "beauty.lutClearAlpha", "effValue": 70 },
+        { "effKey": "smooth.sharpen", "effValue": 30 },
+        { "effKey": "basicV7.enlargeEye", "effValue": 35 },
+        { "effKey": "beauty.eyeLighten", "effValue": 40 },
+        { "effKey": "beauty.removeEyeBags", "effValue": 100 },
+        { "effKey": "basicV7.thinNose", "effValue": 40 },
+        { "effKey": "beauty.toothWhiten", "effValue": 40 },
+        { "effKey": "basicV7.thinFace", "effValue": 40 },
+        { "effKey": "beauty.removeLawLine", "effValue": 100 },
+        { "effKey": "basicV7.cheekboneThin", "effValue": 10 },
+        { "effKey": "basicV7.natureFace", "effValue": 60 },
+        { "effKey": "basicV7.vFace", "effValue": 40 },
+        { "effKey": "basicV7.faceJaw", "effValue": 10 },
+        { "effKey": "beauty.faceFeatureLipsLut", "effValue": 20, "resPath": "LightCore.bundle/images/beauty/lips_wenroufen.png" },
+        { "effKey": "beauty.faceFeatureSoftlight", "effValue": 50, "resPath": "LightCore.bundle/images/beauty/liti_ziran.png" }
+      ]
+    },
+    {
+      "key": "TEMPLATE_HANDSOME", "label": "英俊", "label_en": "Handsome",
+      "icon": "beauty_template/handsome.png",
+      "effects": [
+        { "effKey": "beauty.lutFoundationAlpha", "effValue": 20 },
+        { "effKey": "smooth.smooth", "effValue": 30 },
+        { "effKey": "smooth.rosy", "effValue": 5 },
+        { "effKey": "basicV7.maleGodFace", "effValue": 60 },
+        { "effKey": "liquefaction.basic3", "effValue": 20 },
+        { "effKey": "basicV7.forehead", "effValue": -20 },
+        { "effKey": "beauty.faceFeatureSoftlight", "effValue": 60, "resPath": "LightCore.bundle/images/beauty/liti_junlang.png" },
+        { "effKey": "basicV7.thinNose", "effValue": 60 }
+      ]
+    },
+    {
+      "key": "TEMPLATE_CLASSIC_1", "label": "经典1", "label_en": "Classic 1",
+      "icon": "beauty_template/nature.png",
+      "effects": [
+        { "effKey": "beauty.lutFoundationAlpha", "effValue": 30 },
+        { "effKey": "smooth.smooth", "effValue": 30 },
+        { "effKey": "beauty.imageContrastAlpha", "effValue": -30 },
+        { "effKey": "smooth.saturation", "effValue": -70 },
+        { "effKey": "beauty.lutClearAlpha", "effValue": 15 },
+        { "effKey": "smooth.sharpen", "effValue": 25 },
+        { "effKey": "basicV7.enlargeEye", "effValue": 20 },
+        { "effKey": "beauty.eyeLighten", "effValue": 50 },
+        { "effKey": "beauty.removeEyeBags", "effValue": 5 },
+        { "effKey": "basicV7.thinNose", "effValue": 10 },
+        { "effKey": "beauty.toothWhiten", "effValue": 10 },
+        { "effKey": "basicV7.thinFace", "effValue": 10 },
+        { "effKey": "basicV7.natureFace", "effValue": 20 },
+        { "effKey": "beauty.removeLawLine", "effValue": 30 },
+        { "effKey": "basicV7.vFace", "effValue": 10 },
+        { "effKey": "beauty.faceFeatureLipsLut", "effValue": 30, "resPath": "LightCore.bundle/images/beauty/lips_fuguhong.png" },
+        { "effKey": "beauty.faceFeatureSoftlight", "effValue": 50, "resPath": "LightCore.bundle/images/beauty/liti_ziran.png" }
+      ]
+    },
+    {
+      "key": "TEMPLATE_CLASSIC_2", "label": "经典2", "label_en": "Classic 2",
+      "icon": "beauty_template/nature.png",
+      "effects": [
+        { "effKey": "beauty.lutFoundationAlpha", "effValue": 30 },
+        { "effKey": "smooth.smooth", "effValue": 40 },
+        { "effKey": "smooth.rosy", "effValue": 20 },
+        { "effKey": "basicV7.enlargeEye", "effValue": 20 },
+        { "effKey": "basicV7.natureFace", "effValue": 30 }
+      ]
+    },
+    {
+      "key": "TEMPLATE_CLASSIC_3", "label": "经典3", "label_en": "Classic 3",
+      "icon": "beauty_template/gloddess.png",
+      "effects": [
+        { "effKey": "beauty.lutFoundationAlpha", "effValue": 60 },
+        { "effKey": "smooth.smooth", "effValue": 70 },
+        { "effKey": "smooth.rosy", "effValue": 35 },
+        { "effKey": "basicV7.enlargeEye", "effValue": 40 },
+        { "effKey": "basicV7.natureFace", "effValue": 40 },
+        { "effKey": "beauty.faceFeatureSoftlight", "effValue": 50, "resPath": "LightCore.bundle/images/beauty/liti_ziran.png" },
+        { "effKey": "beauty.eyeLighten", "effValue": 30 },
+        { "effKey": "basicV7.thinNose", "effValue": 10 }
+      ]
+    },
+    {
+      "key": "TEMPLATE_CLASSIC_4", "label": "经典4", "label_en": "Classic 4",
+      "icon": "beauty_template/energetic.png",
+      "effects": [
+        { "effKey": "beauty.lutFoundationAlpha", "effValue": 60 },
+        { "effKey": "smooth.smooth", "effValue": 65 },
+        { "effKey": "smooth.rosy", "effValue": 30 },
+        { "effKey": "beauty.imageContrastAlpha", "effValue": 28 },
+        { "effKey": "basicV7.enlargeEye", "effValue": 50 },
+        { "effKey": "beauty.eyeLighten", "effValue": 60 },
+        { "effKey": "basicV7.thinNose", "effValue": 35 },
+        { "effKey": "basicV7.godnessFace", "effValue": 50 },
+        { "effKey": "basicV7.thinFace", "effValue": 25 },
+        { "effKey": "basicV7.vFace", "effValue": 40 },
+        { "effKey": "beauty.faceFeatureLipsLut", "effValue": 30, "resPath": "LightCore.bundle/images/beauty/lips_fuguhong.png" }
+      ]
+    }
+  ]
+}

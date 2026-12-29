@@ -1,0 +1,74 @@
+--------Filters 滤镜--------
+Name                                English Name                        Resource                            Icon                                
+白嫩                                Fair                                bainen_lf.png                       bainen_lf.png                       
+复古                                Harajuku                            fugu_lf.png                         fugu_lf.png                         
+微风                                Breeze                              weifeng_lf.png                      weifeng_lf.png                      
+清透                                Clear                               qingtou_lf.png                      qingtou_lf.png                      
+日系                                Japanese                            rixi_lf.png                         rixi_lf.png                         
+清澈                                Lucid                               qingche_lf.png                      qingche_lf.png                      
+心动                                Allure                              xindong_lf.png                      xindong_lf.png                      
+黑白                                BW                                  heibai_lf.png                       heibai_lf.png                       
+胶片                                Film                                jiaopian_lf.png                     jiaopian_lf.png                     
+轻胶片                              Light Film                          qingjiaopian_lf.png                 qingjiaopian_lf.png                 
+旧调                                Old Tune                            jiudiao_lf.png                      jiudiao_lf.png                      
+樱桃布丁                            Cherry                              yingtaobuding_lf.png                yingtaobuding_lf.png                
+水果                                Fruit                               shuiguo_lf.png                      shuiguo_lf.png                      
+甜薄荷                              Minty                               tianbohe_lf.png                     tianbohe_lf.png                     
+气泡                                Bubble                              qipao_lf.png                        qipao_lf.png                        
+清逸                                Crystal                             qingyi_lf.png                       qingyi_lf.png                       
+悦动                                Delight                             yuedong_lf.png                      yuedong_lf.png                      
+暖心                                Heart Warming                       nuanxin_lf.png                      nuanxin_lf.png                      
+粉嫩                                Rosy                                fennen_lf.png                       fennen_lf.png                       
+嫩芽                                Sprout                              nenya_lf.png                        nenya_lf.png                        
+
+
+
+--------Motions 动效--------
+Name                                English Name                        Resource                            Icon                                
+
+------ 2D动效 ------
+桶装狗                              Bucket Dog                          video_tongzhuanggou_260819          video_tongzhuanggou_260819.png      
+乖萌脸                              Cute Face                           video_shejiao_toutouxuexi           video_shejiao_toutouxuexi.png       
+考拉厨师                            Koala chef                          video_kaolachushi_260528            video_kaolachushi_260528.png        
+猫猫头像                            Cat profile picture                 video_maomaotouxiang_260528         video_maomaotouxiang_260528.png     
+天使光环                            Angel halo                          video_tianshiguanghuan_260528       video_tianshiguanghuan_260528.png   
+小猪玩偶                            Piggy plushie                       video_xiaozhuwanou_260528           video_xiaozhuwanou_260528.png       
+兔兔酱                              Bunny 1                             video_tutujiang                     video_tutujiang.png                 
+摇摇乐                              Shake                               video_yaogunyue                     video_yaogunyue.png                 
+流泪                                Crying                              video_liulei_260528                 video_liulei_260528.png             
+贝雷小羊                            Bailey The Lamb                     video_beileixiaoyang                video_beileixiaoyang.png            
+像素猫耳                            Pixel Cat Ears                      video_XiangSuMaoErDuo               video_XiangSuMaoErDuo.png           
+柯基                                Corgi                               video_GouTou                        video_GouTou.png                    
+像素仓鼠                            Pixel hamster                       video_xiangsucangshu_260528         video_xiangsucangshu_260528.png     
+粉色猪头                            Cute Piggy                          video_keaixiaozhu_260819            video_keaixiaozhu_260819.png        
+蓝色蝴蝶                            Blue butterfly                      video_lansehudie_260528             video_lansehudie_260528.png         
+闪光猫咪                            Glitter Cat                         video_starear                       video_starear.png                   
+爱心装饰                            Love Decoration                     video_te_aixinzhuangshi             video_te_aixinzhuangshi.png         
+小熊                                Little bear                         video_xiaoxiong_260528              video_xiaoxiong_260528.png          
+可爱表情                            Cute expression                     video_lovely_260528                 video_lovely_260528.png             
+叫地主                              Farmer Makeup Look                  video_nongminfangzhuang_260819      video_nongminfangzhuang_260819.png  
+动漫脸                              Anime Face                          video_tonghualian                   video_tonghualian.png               
+恐怖夜                              Night of Terror                     video_KongBuTeXiaoTieZi             video_KongBuTeXiaoTieZi.png         
+阳光少女                            Sunshine Girl                       video_RWFGH_ziseyanjing             video_RWFGH_ziseyanjing.png         
+恶女                                Villain                             video_emv_gan_hudeijie              video_emv_gan_hudeijie.png          
+太生气了                            So angry                            video_gan_ShengQi                   video_gan_ShengQi.png               
+
+------ 3D动效 ------
+汉堡                                Hamburger                           video_hanbao                        video_hanbao.png                    
+幽灵床单                            Ghost sheet                         video_3D_youlingchuangdan_0410sc    video_3D_youlingchuangdan_0410sc.png  
+东北大棉袄                          Dongbei                             video_dongbeidamianao               video_dongbeidamianao.png           
+飞天猫咪                            Flying Cat                          video_xiaomao                       video_xiaomao.png                   
+粉色小猪                            Pink Pig                            video_xiaozhu                       video_xiaozhu.png                   
+圆脸土豆                            Round-faced Potato                  video_TuDou_261110                  video_TuDou_261110.png              
+星星光环                            Star Halo                           video_XingXingZhuanQuan             video_XingXingZhuanQuan.png         
+熊猫头套                            Panda Hood                          video_PandaHead                     video_PandaHead.png                 
+发卡小狗                            Puppy                               video_faqiaxiaogou-gensui           video_faqiaxiaogou-gensui.png       
+蘑菇头                              Mushroom                            video_diejia_te_mogutou1            video_diejia_te_mogutou1.png        
+小羊头套                            Lamb                                video_diejia_xiaoyangtoutao         video_diejia_xiaoyangtoutao.png     
+耳边花朵                            Ear Flowers                         video_xiaoqingxinhuaduo-gensui      video_xiaoqingxinhuaduo-gensui.png  
+时尚浴帽                            shower cap                          video_ganfamaoyanjing               video_ganfamaoyanjing.png           
+民族银冠                            Ethnic headpiece                    video_3D_miaozutoushi_0418sc        video_3D_miaozutoushi_0418sc.png    
+猫系女孩                            Kitty Girl                          video_maoxinvhai                    video_maoxinvhai.png                
+
+
+

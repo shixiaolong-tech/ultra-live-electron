@@ -1,0 +1,67 @@
+{
+    "isExternal": false,
+    "isInnerRes": false,
+    "type": "Fur",
+    "version": 160,
+    "shadingModel": 0,
+    "baseColor": "#fff7d7ff",
+    "furTexturePath": "b92ebe42-5d88-4298-b937-090236795615",
+    "uvOffset": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "noiseTexturePath": "997c39a2-a0e7-49a0-8814-cb23d23a9f48",
+    "subTexUV": [
+        1,
+        1,
+        0,
+        0
+    ],
+    "furLayerCount": 20,
+    "furLength": 0.11,
+    "spacing": 1,
+    "tming": 1,
+    "dming": 0.7,
+    "gravityDirection": [
+        0,
+        0,
+        0
+    ],
+    "gravityWeight": 0.1,
+    "wind": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "fresnelLV": 0.2,
+    "shadowColor": "#ffffffff",
+    "SHL": "#ffffffff",
+    "dirLightColor": "#fffef7ff",
+    "furDirLightExposure": 2,
+    "dirLightDirection": [
+        0,
+        -1,
+        0
+    ],
+    "lightFilter": 0,
+    "specularColor1": "#ffffffff",
+    "glossiness1": 50,
+    "specularColor2": "#ffffffff",
+    "glossiness2": 50,
+    "specOff": 0,
+    "shiftTexTilingOffset": [
+        1,
+        1,
+        0,
+        0
+    ],
+    "key": "ad94bbac-8565-4e2d-a848-69f301cd95c5",
+    "label": "3d-fur.fur",
+    "path": "3d-fur.fur",
+    "date": 1630571132434,
+    "size": 1302,
+    "hash": "eee5ad3310b15bf01cf09a7f288a8dda"
+}

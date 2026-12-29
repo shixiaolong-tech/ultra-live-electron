@@ -52,6 +52,7 @@ import PickGrid from './PickGrid.vue';
 import IntensityRow from './IntensityRow.vue';
 import { useUIKit } from '@tencentcloud/uikit-base-component-vue3';
 import { useEffectLabel } from './useEffectLabel';
+import { getBeautyIconUrl } from '../../../utils/beauty';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 
@@ -106,7 +107,7 @@ function optionsWithClear(part: Record<string, any>): Array<Record<string, any>>
   const opts = Array.isArray(part?.options) ? part.options : [];
   const clearTile: Record<string, any> = {
     label: t('No Effect'),
-    icon: './assets/beauty_panel/panel_icon/beauty/none.png',
+    icon: getBeautyIconUrl('beauty/none.png'),
     isSelected: clearedParts.has(partKeyOf(part)) && !pickedOption(part),
   };
   return [clearTile, ...opts];

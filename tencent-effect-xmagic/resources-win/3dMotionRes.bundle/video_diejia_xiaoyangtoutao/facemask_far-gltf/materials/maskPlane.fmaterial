@@ -1,0 +1,15 @@
+{
+    "renderState": {
+        "colorWrite": true,
+        "depthWrite": true,
+        "depthCulling": true,
+        "doubleSided": false,
+        "cullingMode": "BACK"
+    },
+    "shaderResourceKey": "12910309-e2b6-4982-bc76-108f998f779a",
+    "values": {
+        "baseColorMap": {
+            "uri": "RenderTarget"
+        }
+    }
+}

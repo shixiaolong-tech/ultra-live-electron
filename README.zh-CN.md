@@ -144,3 +144,4 @@ import { useLiveAudienceState } from 'tuikit-atomicx-vue3-electron'
 ## 更多资料
 1. [直通官网](https://cloud.tencent.com/document/product/647/105438)
 2. [在线体验](https://cloud.tencent.com/document/product/647/17021)
+3. [XMagic 美颜资源包接入说明（客户资源替换与 template.json 字段说明）](docs/xmagic-resource-package.md)

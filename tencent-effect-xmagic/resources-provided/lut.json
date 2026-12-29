@@ -1,0 +1,237 @@
+{
+    "name": {
+        "zh": "滤镜",
+        "en": "Filters"
+    },
+    "downloadPath": "light_material/lut/",
+    "uiCategory": "LUT",
+    "propertyList": [
+        {
+            "name": {
+                "zh": "无",
+                "en": "None"
+            },
+            "icon": "beauty_panel/panel_icon/beauty/none.png"
+        },
+        {
+            "name": {
+                "zh": "白嫩",
+                "en": "Fair"
+            },
+            "icon": "beauty_panel/panel_icon/lut_icon/bainen_lf.png",
+            "resourceUri": "light_material/lut/bainen_lf.png",
+            "sdkParam": {
+                "effectValue": 60
+            }
+        },
+        {
+            "name": {
+                "zh": "复古",
+                "en": "Harajuku"
+            },
+            "icon": "beauty_panel/panel_icon/lut_icon/fugu_lf.png",
+            "resourceUri": "light_material/lut/fugu_lf.png",
+            "sdkParam": {
+                "effectValue": 60
+            }
+        },
+        {
+            "name": {
+                "zh": "微风",
+                "en": "Breeze"
+            },
+            "icon": "beauty_panel/panel_icon/lut_icon/weifeng_lf.png",
+            "resourceUri": "light_material/lut/weifeng_lf.png",
+            "sdkParam": {
+                "effectValue": 60
+            }
+        },
+        {
+            "name": {
+                "zh": "清透",
+                "en": "Clear"
+            },
+            "icon": "beauty_panel/panel_icon/lut_icon/qingtou_lf.png",
+            "resourceUri": "light_material/lut/qingtou_lf.png",
+            "sdkParam": {
+                "effectValue": 60
+            }
+        },
+        {
+            "name": {
+                "zh": "日系",
+                "en": "Japanese"
+            },
+            "icon": "beauty_panel/panel_icon/lut_icon/rixi_lf.png",
+            "resourceUri": "light_material/lut/rixi_lf.png",
+            "sdkParam": {
+                "effectValue": 60
+            }
+        },
+        {
+            "name": {
+                "zh": "清澈",
+                "en": "Lucid"
+            },
+            "icon": "beauty_panel/panel_icon/lut_icon/qingche_lf.png",
+            "resourceUri": "light_material/lut/qingche_lf.png",
+            "sdkParam": {
+                "effectValue": 60
+            }
+        },
+        {
+            "name": {
+                "zh": "心动",
+                "en": "Allure"
+            },
+            "icon": "beauty_panel/panel_icon/lut_icon/xindong_lf.png",
+            "resourceUri": "light_material/lut/xindong_lf.png",
+            "sdkParam": {
+                "effectValue": 60
+            }
+        },
+        {
+            "name": {
+                "zh": "黑白",
+                "en": "BW"
+            },
+            "icon": "beauty_panel/panel_icon/lut_icon/heibai_lf.png",
+            "resourceUri": "light_material/lut/heibai_lf.png",
+            "sdkParam": {
+                "effectValue": 60
+            }
+        },
+        {
+            "name": {
+                "zh": "胶片",
+                "en": "Film"
+            },
+            "icon": "beauty_panel/panel_icon/lut_icon/jiaopian_lf.png",
+            "resourceUri": "light_material/lut/jiaopian_lf.png",
+            "sdkParam": {
+                "effectValue": 60
+            }
+        },
+        {
+            "name": {
+                "zh": "轻胶片",
+                "en": "Light Film"
+            },
+            "icon": "beauty_panel/panel_icon/lut_icon/qingjiaopian_lf.png",
+            "resourceUri": "light_material/lut/qingjiaopian_lf.png",
+            "sdkParam": {
+                "effectValue": 60
+            }
+        },
+        {
+            "name": {
+                "zh": "旧调",
+                "en": "Old Tune"
+            },
+            "icon": "beauty_panel/panel_icon/lut_icon/jiudiao_lf.png",
+            "resourceUri": "light_material/lut/jiudiao_lf.png",
+            "sdkParam": {
+                "effectValue": 60
+            }
+        },
+        {
+            "name": {
+                "zh": "樱桃布丁",
+                "en": "Cherry"
+            },
+            "icon": "beauty_panel/panel_icon/lut_icon/yingtaobuding_lf.png",
+            "resourceUri": "light_material/lut/yingtaobuding_lf.png",
+            "sdkParam": {
+                "effectValue": 60
+            }
+        },
+        {
+            "name": {
+                "zh": "水果",
+                "en": "Fruit"
+            },
+            "icon": "beauty_panel/panel_icon/lut_icon/shuiguo_lf.png",
+            "resourceUri": "light_material/lut/shuiguo_lf.png",
+            "sdkParam": {
+                "effectValue": 60
+            }
+        },
+        {
+            "name": {
+                "zh": "甜薄荷",
+                "en": "Minty"
+            },
+            "icon": "beauty_panel/panel_icon/lut_icon/tianbohe_lf.png",
+            "resourceUri": "light_material/lut/tianbohe_lf.png",
+            "sdkParam": {
+                "effectValue": 60
+            }
+        },
+        {
+            "name": {
+                "zh": "气泡",
+                "en": "Bubble"
+            },
+            "icon": "beauty_panel/panel_icon/lut_icon/qipao_lf.png",
+            "resourceUri": "light_material/lut/qipao_lf.png",
+            "sdkParam": {
+                "effectValue": 60
+            }
+        },
+        {
+            "name": {
+                "zh": "清逸",
+                "en": "Crystal"
+            },
+            "icon": "beauty_panel/panel_icon/lut_icon/qingyi_lf.png",
+            "resourceUri": "light_material/lut/qingyi_lf.png",
+            "sdkParam": {
+                "effectValue": 60
+            }
+        },
+        {
+            "name": {
+                "zh": "悦动",
+                "en": "Delight"
+            },
+            "icon": "beauty_panel/panel_icon/lut_icon/yuedong_lf.png",
+            "resourceUri": "light_material/lut/yuedong_lf.png",
+            "sdkParam": {
+                "effectValue": 60
+            }
+        },
+        {
+            "name": {
+                "zh": "暖心",
+                "en": "Heart Warming"
+            },
+            "icon": "beauty_panel/panel_icon/lut_icon/nuanxin_lf.png",
+            "resourceUri": "light_material/lut/nuanxin_lf.png",
+            "sdkParam": {
+                "effectValue": 60
+            }
+        },
+        {
+            "name": {
+                "zh": "粉嫩",
+                "en": "Rosy"
+            },
+            "icon": "beauty_panel/panel_icon/lut_icon/fennen_lf.png",
+            "resourceUri": "light_material/lut/fennen_lf.png",
+            "sdkParam": {
+                "effectValue": 60
+            }
+        },
+        {
+            "name": {
+                "zh": "嫩芽",
+                "en": "Sprout"
+            },
+            "icon": "beauty_panel/panel_icon/lut_icon/nenya_lf.png",
+            "resourceUri": "light_material/lut/nenya_lf.png",
+            "sdkParam": {
+                "effectValue": 60
+            }
+        }
+    ]
+}

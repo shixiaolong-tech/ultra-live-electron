@@ -1,0 +1,118 @@
+{
+  "entityId": 39,
+  "version": 1,
+  "clips": [
+    {
+      "name": "动画",
+      "clipType": 0,
+      "duration": 3990000,
+      "fps": 30,
+      "propertyTracks": [
+        {
+          "keyframes": [
+            [
+              0,
+              0.0009270211947815755,
+              0
+            ]
+          ],
+          "propertyPath": "39/BasicTransform/position/x",
+          "valueType": 0
+        },
+        {
+          "keyframes": [
+            [
+              0,
+              -0.004538113162631099,
+              0
+            ]
+          ],
+          "propertyPath": "39/BasicTransform/position/y",
+          "valueType": 0
+        },
+        {
+          "keyframes": [
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "propertyPath": "39/BasicTransform/position/z",
+          "valueType": 0
+        },
+        {
+          "keyframes": [
+            [
+              0,
+              -5,
+              0
+            ]
+          ],
+          "propertyPath": "39/BasicTransform/eEuler/x",
+          "valueType": 0
+        },
+        {
+          "keyframes": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              3990000,
+              360,
+              0
+            ]
+          ],
+          "propertyPath": "39/BasicTransform/eEuler/y",
+          "valueType": 0
+        },
+        {
+          "keyframes": [
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "propertyPath": "39/BasicTransform/eEuler/z",
+          "valueType": 0
+        },
+        {
+          "keyframes": [
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "propertyPath": "39/BasicTransform/scale/x",
+          "valueType": 0
+        },
+        {
+          "keyframes": [
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "propertyPath": "39/BasicTransform/scale/y",
+          "valueType": 0
+        },
+        {
+          "keyframes": [
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "propertyPath": "39/BasicTransform/scale/z",
+          "valueType": 0
+        }
+      ]
+    }
+  ]
+}
